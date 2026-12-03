@@ -3,7 +3,7 @@ title: Estrategia de contenido — Absadev
 type: concept
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-11-23
+updated: 2026-12-03
 sources:
   - path: conversation (advisor session with the user, 2026-07-16)
     fact_date: 2026-07-16
@@ -3100,3 +3100,26 @@ n=1").
 
 **Vigencia:** la regla de leerlo con cuidado es de vida larga; los números, cuando lleguen, serán de
 vida corta.
+
+## [2026-12-03] Carruseles: dos de iOS seguidos y una paleta nueva
+
+[[carrusel-ios-2030]] se publicó el 2026-12-03. Es de opinión y predicciones (no trae una herramienta oficial) y es el
+primero con una paleta amarilla, roja y verde que el usuario tomó de un logo. Un día después (4-dic) sale
+[[carrusel-app-ios-10k]], también de iOS y de opinión, pero con la paleta morada original: sirve como
+comparación de paleta, aunque no es limpia porque la audiencia ya habrá visto el primero.
+Igual que con [[carrusel-mcp-nuevos]], cambian el tema y el diseño a la vez, así que un resultado distinto
+no dirá cuál de los dos lo causó. Sigue en n bajo.
+
+**Vigencia:** la regla de leerlo con cuidado es de vida larga; los números, cuando lleguen, serán de vida
+corta.
+
+## [2026-12-03] Carruseles: dos el mismo día, los dos con paleta nueva
+
+[[carrusel-skills-no-agentes]] también se publicó el 2026-12-03, el mismo día que [[carrusel-ios-2030]]. En
+el tema vuelve a la fórmula del de AWS (herramienta oficial, Claude Code, comando de instalación), pero estrena
+otra paleta, azul marino con lavanda, tomada de los íconos de Premiere Pro y Obsidian. Ya van tres paletas
+distintas en una semana (monocromática, amarilla y azul/lavanda), y dos publicaciones el mismo día pueden
+quitarse alcance entre sí. Para leer los números habrá que saber la hora y la red de cada uno.
+
+**Vigencia:** la advertencia es de vida corta (aplica a esta semana); la regla de no cambiar varias cosas a la
+vez es de vida larga.

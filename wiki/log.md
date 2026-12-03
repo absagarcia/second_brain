@@ -3298,3 +3298,29 @@ El papá confirmó que la base de los licores de fruta es licor de agave, no mez
 Fuentes nuevas (raw, sin tocar): `raw/freelance/app-nueva-sistema-mp-reporte-investigacion-2026-11-12.txt` (informe de IA, íntegro) y `raw/freelance/app-nueva-sistema-mp-conversacion-2026-11-12.md` (lo que dijo el usuario, separado de la evaluación y las propuestas de Claude).
 Páginas nuevas: [[app-nueva-sistema-mp]], [[motor-dietocalculo-mp]], [[escaner-corporal-optico-validacion]], [[sincronizacion-healthkit-health-connect]], [[sistema-mp-vs-avena-vs-avocado]]. Actualizadas: [[sistema-mp-app]], [[margarita-posada]], [[plan-alimenticio-mp-2026]].
 Ángulo de compresión asumido (no se preguntó): qué decidir y construir para cotizar un MVP; quedaron fuera la fisiología del sueño y la bibliografía. Hallazgo para confirmar con Margarita: el candado de 30 kcal/kg MLG marcaría su propio plan como insuficiente (derivación). Sin datos de pacientes en el wiki; la base de producción no se tocó.
+
+## [2026-11-27] ingest | Serie de carruseles "27 trucos de Claude Code" y su calendario — blackicelabs, swe
+Fuentes nuevas: `raw/blackicelabs/medium-27-trucos-claude-code-2026-06-04.md` (artículo pegado por el usuario, confianza baja) y `raw/blackicelabs/claude-code-27-trucos-verificacion-docs-2026-11-27.md` (doc oficial de Claude Code).
+Página nueva: [[carrusel-claude-code-27-trucos]], con 3 partes en paleta monocromática, correcciones al artículo, captions y calendario. El usuario fija la publicación: parte 1 el domingo 29-nov, parte 2 el lunes 30-nov y parte 3 el martes 1-dic. Queda anotado programarlas antes de la boda del 28-nov.
+
+## [2026-12-03] ingest | Carrusel "App de iOS de $10K al mes" y su fecha — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-app-ios-10k-2027-2026-11-17.md` (artículo pegado por el usuario, confianza baja).
+Página nueva: [[carrusel-app-ios-10k]], con la estructura, los ajustes al artículo (la cuenta hecha por nosotros, sin "iOS 18", sin prometer resultados), el caption y lo pendiente. El usuario fija la publicación para el jueves 4-dic-2026.
+
+## [2026-12-03] ingest | Carrusel @absa.ai "iOS en 2030", publicado — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-ios-2030-predicciones-2026-11-10.md` (artículo de opinión pegado por el usuario el 2-dic, confianza baja).
+Página nueva: [[carrusel-ios-2030]], con las 9 slides, las decisiones al adaptar el artículo (no se cita y las anécdotas no se atribuyen al usuario), el caption y la paleta tomada del último logo. El usuario confirma que **se publicó el 2026-12-03 en Instagram, TikTok y YouTube**; faltan los números.
+Actualizada: [[estrategia-contenido-absadev]] (nota: primer carrusel de opinión y con paleta nueva; tema y diseño cambian a la vez).
+
+## [2026-12-03] ingest | Carrusel "10 repos de GitHub geniales" y su fecha — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-10-repos-github-geniales-2026-11-30.md` (artículo pegado por el usuario el 2-dic, confianza media tras verificar los repos).
+Página nueva: [[carrusel-github-10-repos]], con la estructura en formato lista, la verificación en GitHub (Sunshine cambió de ruta), el caption y lo pendiente. El usuario fija la publicación para el **sábado 5-dic-2026 en las 3 redes**.
+
+## [2026-12-03] ingest | Carrusel "10 habilidades para antes de 2027" y su fecha — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-10-skills-antes-2027-2026-11-28.md` (artículo pegado por el usuario el 2-dic, confianza baja).
+Página nueva: [[carrusel-habilidades-10-2027]], con la estructura en 3 bloques, los cursos verificados ("THINK" no existe, quitado), el caption y el parecido con el carrusel de "5 habilidades de IA" del 24-nov. El usuario fija la publicación para el **lunes 7-dic-2026**.
+
+## [2026-12-03] ingest | Carrusel @absa.ai "Skills, no agentes", publicado — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-anthropic-skills-no-agentes-2026-11-30.md` (artículo de Nick Babich pegado por el usuario, confianza media; la charla de Anthropic y el comando de Skill Creator se verificaron por búsqueda).
+Página nueva: [[carrusel-skills-no-agentes]], con las 9 slides, la paleta Premiere/Obsidian, lo que quedó fuera, el caption y lo pendiente. El usuario confirma que **se publicó en redes el 2026-12-03**, el mismo día que [[carrusel-ios-2030]].
+Actualizada: [[estrategia-contenido-absadev]] (nota: dos carruseles el mismo día, ambos con paleta nueva).
