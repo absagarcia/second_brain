@@ -3324,3 +3324,46 @@ Página nueva: [[carrusel-habilidades-10-2027]], con la estructura en 3 bloques,
 Fuente nueva: `raw/blackicelabs/medium-anthropic-skills-no-agentes-2026-11-30.md` (artículo de Nick Babich pegado por el usuario, confianza media; la charla de Anthropic y el comando de Skill Creator se verificaron por búsqueda).
 Página nueva: [[carrusel-skills-no-agentes]], con las 9 slides, la paleta Premiere/Obsidian, lo que quedó fuera, el caption y lo pendiente. El usuario confirma que **se publicó en redes el 2026-12-03**, el mismo día que [[carrusel-ios-2030]].
 Actualizada: [[estrategia-contenido-absadev]] (nota: dos carruseles el mismo día, ambos con paleta nueva).
+
+## [2026-12-10] ingest | Carrusel "8 repos de GitHub para lo aburrido del trabajo" — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-8-repos-github-tareas-aburridas-2026-12-04.md` (artículo pegado por el usuario el 10-dic, confianza media tras verificar los 9 repos y sus comandos en GitHub).
+Página nueva: [[carrusel-github-8-repos-aburrido]], con la estructura de lista, la verificación (Browser Use cambió de versión fijada), el caption y lo pendiente. Sin fecha de publicación todavía.
+
+## [2026-12-10] ingest | Carrusel "Nano Banana 3 para los assets de tu app" — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-nano-banana-3-product-designers-2026-12-09.md` (artículo para product designers que pegó el usuario el 10-dic, confianza media; el modelo, la CLI, la skill y los precios se verificaron en la doc de Google y en GitHub).
+Página nueva: [[carrusel-nano-banana-3-devs]], reenfocada a developers por pedido del usuario. Lleva la verificación (no hay free tier, la CLI está en beta, el comando de la skill viene de la CLI y no de npx), el aviso de que cambian dos variables y el caption. Sin fecha de publicación.
+
+## [2026-12-10] ingest | Carrusel "¿Solo sobreviven Rust, Go y C++?" — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-only-rust-go-cpp-survive-2026-12-05.md` (artículo de opinión pegado por el usuario el 10-dic, confianza baja; la tesis se contrastó con Octoverse 2025, Stack Overflow 2026 y el blog de seguridad de Google).
+Página nueva: [[carrusel-rust-go-cpp]], con el ángulo de debate (no repetir la tesis como hecho), las afirmaciones del artículo que se dejaron fuera, la verificación, el caption y lo pendiente. Sin fecha de publicación.
+
+## [2026-12-13] ingest | Cinco consejos de Daniel para el canal (chat del 12-dic) — blackicelabs, reflections
+Raw nuevo `raw/blackicelabs/chat-daniel-feedback-canal-2026-12-12.md`. Sección nueva en [[estrategia-contenido-absadev]] con los 5 puntos contra lo ya registrado: el 2 y el 5 lo confirman, el 1 y el 4 son nuevos, y el 3 (chamba gringa) choca con las tres señales de agosto. Se anota así y no se resuelve.
+Actualizados [[daniel]] (el prefijo 😎 apunta a otra persona de IA, no confirmado), [[patron-de-terminacion]] (la regla aplicada a series) e [[ingles-de-trabajo]] (las frases del standup como material).
+
+## [2026-12-14] decision | La chamba gringa vuelve como prueba de 3 shorts en tono confesión — blackicelabs
+Creada [[prueba-chamba-gringa-desde-adentro]] con 3 guiones en beats, armados con frases reales de [[ingles-de-trabajo]]. Los detalles personales que no constan quedan como `[RELLENAR]`.
+Decisión registrada en [[estrategia-contenido-absadev]]. Siguen pendientes el youtuber que te invite y las playlists por temporada.
+
+## [2026-12-17] ingest | Carrusel "¿Flutter está muerto? Ni cerca." — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-why-i-keep-choosing-flutter-2026-12-08.pdf` (artículo de opinión de Medium, 8-dic, confianza media).
+Página nueva: [[carrusel-flutter-sigo-eligiendo]], con la estructura, el caption y el choque con el carrusel Flutter vs Nativo del 7-dic. Es el primero con la paleta de Claude Code (terracota), que pidió el usuario. Sin fecha de publicación.
+
+## [2026-12-17] ingest | Carrusel "iOS 27.3: Siri por fin hace cosas" — blackicelabs
+Fuente nueva: `raw/blackicelabs/medium-ios-27-3-17-novedades-2026-12-15.pdf` (reseña de Medium de iOS 27.3, ~15-dic, confianza media), contrastada con las notas de versión de Apple y MacRumors/9to5Mac.
+Página nueva: [[carrusel-ios-27-3]], con la estructura, el caption y lo que falta verificar (multiplicadores de iCloud+). Es el primero con paleta Apple, que pidió el usuario. Sin fecha de publicación.
+
+## [2026-12-17] ingest | Carrusel "¿No sabes nada de evals? No hace falta." — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-ai-evals-full-course-2026-12-06.pdf` (guía de Medium de 43 min, 6-dic, confianza media) + búsqueda web sobre qué hace que un carrusel se guarde (confianza baja).
+Página nueva: [[carrusel-ai-evals]], con la estructura en formato chuleta pensada para guardados, lo que se dejó fuera del artículo (posible parte 2), el caption y la relación con [[prs-a-la-primera]]. Sin fecha de publicación.
+
+## [2026-12-17] decision | El carrusel de iOS 27.3 se publica el 2026-12-18 — blackicelabs
+[[carrusel-ios-27-3]] ya tiene fecha: mañana, en redes sociales. Antes se confirmaron los multiplicadores de iCloud+ de la slide 5 en la página de soporte de Apple (2x/5x/10x/20x), y se agregó lo que aplica por región: México sí tiene el acceso extra.
+
+## [2026-12-17] ingest | Carrusel "¿No sabes qué es un harness? No hace falta." (Harness²) — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-recursive-agent-harness2-2026-11-15.pdf` (artículo de Medium, 15-nov, confianza media), contrastado con el paper arXiv 2610.14224 y el README de google-research/harness2.
+Página nueva: [[carrusel-harness2]], con lo verificado, lo que se descartó del artículo ("10x", "99%"), la estructura sin slide de instalación y el caption. **Se publica el 2026-12-19.**
+
+## [2026-12-17] ingest | Video "Deja de subir Shorts…" (Juanchivox) + serie de evals — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/youtube-juanchivox-shorts-1000-vistas-2026-12-07.md` (metadatos y transcripción automática traducida al inglés, confianza baja).
+Páginas nuevas: [[anatomia-del-short]] (patrones reutilizables y checklist, cruzados con los datos del canal) y [[serie-evals]] (5 shorts en formato journey). Actualizados [[carrusel-ai-evals]] (publicación fijada el 18-dic; el usuario dijo sábado y cae en viernes) y [[estrategia-contenido-absadev]] (sección nueva).

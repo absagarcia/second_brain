@@ -3,7 +3,7 @@ title: "Empiezo muchas y termino pocas" — el patrón real, según sus propios 
 type: concept
 domain: [reflections, blackicelabs, fitness, swe, books]
 created: 2026-08-26
-updated: 2026-11-14
+updated: 2026-12-13
 sources:
   - path: raw/fitness/strava-historial-completo-2026-11-10/
     fact_date: 2024-10-27 → 2026-11-10
@@ -13,6 +13,10 @@ sources:
     fact_date: 2026-08-26
     ingest_date: 2026-08-26
     confidence: medium   # autodiagnóstico; el expediente lo matiza en ambas direcciones
+  - path: raw/blackicelabs/chat-daniel-feedback-canal-2026-12-12.md
+    fact_date: 2026-12-12
+    ingest_date: 2026-12-13
+    confidence: low   # consejo de un par, sin datos
   - path: el expediente completo (running, composición corporal, ahorro, podcast, canal, FitExe)
     fact_date: 2026-03-27 → 2026-08-26
     ingest_date: 2026-08-26
@@ -249,6 +253,14 @@ abierto: el mensaje al suegro para la sesión de Claude (ver
 
 El usuario contestó que el patrón real era otro: "al patrón sí le hablas
 diferente, y hasta con miedo". Queda anotado sin resolver.
+
+## 2026-12-12 — la regla aplicada a las series
+
+[[daniel]] (😎) lo dice como regla de canal: **si anuncias la parte 1, la parte 2 ya tiene
+que estar grabada antes de subirla.** "Tu gente se acuerda de las series que dejaste a
+medias mejor que tú." Es la regla de diseño de arriba aplicada a una serie: el testigo es
+el público y lo que ya está grabado hace de cadencia externa. Ver
+[[estrategia-contenido-absadev]].
 
 ## Vida útil
 

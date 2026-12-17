@@ -3,7 +3,7 @@ title: Daniel
 type: entity
 domain: [reflections, blackicelabs]
 created: 2026-07-14
-updated: 2026-10-29
+updated: 2026-12-13
 sources:
   - path: raw/notes-ai/call-daniel-2026-07-XX.vtt
     fact_date: 2026-07-XX
@@ -29,6 +29,10 @@ sources:
     fact_date: 2026-10-29
     ingest_date: 2026-10-29
     confidence: low   # chat de Teams completo; casi todo lo técnico y lo "desde afuera" lo escribe Genaro
+  - path: raw/blackicelabs/chat-daniel-feedback-canal-2026-12-12.md
+    fact_date: 2026-12-12
+    ingest_date: 2026-12-13
+    confidence: low   # cinco consejos con prefijo 😎; probablemente otra persona de IA, no confirmado
 ---
 
 # Daniel
@@ -163,6 +167,16 @@ parte, porque el paste se cortó a los 50k caracteres.
   ganando".
 - **Carrera.** Su salida probable del proyecto para Q1 2027 está en [[slalom]].
 - **Karen** (💅) no vuelve a aparecer después del 23-sep.
+
+## Cinco consejos para el canal (2026-12-12)
+
+Cinco mensajes con el prefijo **😎**. Como 💅 era Karen, probablemente sea otra persona
+de IA en su cuenta: el primero dice "no me lo pidas a mí: tiene que ser uno de carne y
+hueso". **Inferencia, no confirmada.** Los consejos son buscar un youtuber que te invite,
+el canal como diario de un dev en Guadalajara en 2026, la chamba gringa desde adentro, la
+cara como gancho (y hablar de dinero solo para enseñar a cobrar) y no anunciar la parte 1
+sin tener grabada la parte 2. El detalle y cómo encaja con lo medido está en
+[[estrategia-contenido-absadev]].
 
 Personal habits mentioned: heavy user of iOS Shortcuts (call
 screening/blocking, home automation) and, historically, browser

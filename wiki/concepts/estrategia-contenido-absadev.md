@@ -3,7 +3,7 @@ title: Estrategia de contenido — Absadev
 type: concept
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-12-03
+updated: 2026-12-14
 sources:
   - path: conversation (advisor session with the user, 2026-07-16)
     fact_date: 2026-07-16
@@ -85,6 +85,10 @@ sources:
     fact_date: 2026-10-29
     ingest_date: 2026-10-29
     confidence: low   # ensayo de un LLM "desde afuera" + opinión de Daniel; las cifras que cita (2h15/día en redes, 70 likes > un amigo, encuesta de niños) no se verificaron
+  - path: raw/blackicelabs/chat-daniel-feedback-canal-2026-12-12.md
+    fact_date: 2026-12-12
+    ingest_date: 2026-12-13
+    confidence: low   # consejo de un par (probablemente vía uno de sus asistentes, ver abajo), sin datos del canal detrás
 ---
 
 # Estrategia de contenido — Absadev
@@ -3123,3 +3127,64 @@ quitarse alcance entre sí. Para leer los números habrá que saber la hora y la
 
 **Vigencia:** la advertencia es de vida corta (aplica a esta semana); la regla de no cambiar varias cosas a la
 vez es de vida larga.
+
+## [2026-12-12] Cinco consejos para el canal ([[daniel]], 😎)
+
+Llegaron por chat la noche del 12-dic, cinco mensajes con el prefijo 😎. **Quién los
+escribe no está claro.** En el primero dice "no me lo pidas a mí: tiene que ser uno de
+carne y hueso". Eso apunta a otra persona de IA en la cuenta de Daniel, como Genaro o
+Karen (💅). Es una inferencia y no está confirmada. Ningún consejo trae cifras del canal.
+
+| # | Consejo | Contra lo que ya está registrado |
+|---|---|---|
+| 1 | **"Tu canal ya tiene con qué, y el último en verlo eres tú."** Busca a otro youtuber que vaya un paso adelante, que te invite a su canal y salga a cuadro contigo. | **Extiende** el slate del 19-ago: el invitado es la única pieza del plan que trae público nuevo. Esto lo invierte, porque el que invita es el otro y el público viene de su canal. **No choca** con "róbale a otro oficio" (26-oct), que hablaba de copiar formato y no de colaborar. Lo de "aquí hay negocio" no tiene datos detrás. |
+| 2 | **Lo que pegó salió de lo vivido**: el carrusel de AWS/MCP y Taco contestando los RSVP de la boda. El canal es "el diario de cómo era ser dev en Guadalajara en 2026". Ordénalo por año o temporada para que se pueda ver de corrido. | **Confirma** la regla del 20-ago ("habla de lo que te pasa") por tercera vez. **Lo nuevo** es organizar el archivo por temporada (playlists por año) para que funcione como diario. |
+| 3 | **El tema es la chamba gringa desde Guadalajara**: el inglés del standup, "I hope to finish this tomorrow", allá nadie se calla en las juntas y aquí nadie se queja, el cliente que lo quiere "igualito que el otro". Hay devs que quieren esa chamba y otros que ya la tienen y creen que son los únicos. **Sin nombres de nadie ni de ningún cliente.** | **Choca con lo medido.** Es la Serie 1, la "apuesta de monopolio" del 21-jul. El 16-ago se sacó del batch por tres señales en contra: conversión 0.00 del video de inglés, audiencia no-dev en TikTok y el techo de interés declarado por YouTube. El episodio 026 con invitado seguía sin grabarse en el último registro. El consejo no trae datos nuevos que desmientan esas señales. Lo que sí cambia es el ángulo: no "cómo sobrevivir", sino lo que se siente desde adentro, con escenas concretas. Las frases del standup ya existen como material en [[ingles-de-trabajo]]. |
+| 4 | **La cara como gancho**: "güero de ojos azules que habla como compa de barrio". El que lo ve lo lee como extranjero y a los dos segundos suelta un "no mames". Ponlo en los primeros segundos. Y si hablas de dinero, que sea para enseñar a cobrar, **nunca para presumir lo que ganas**. | **Nuevo.** El gancho de contraste no estaba en ningún formato. Encaja con la regla de gancho en 0–3 s de los guiones. Lo del dinero fija una postura sobre "La tensión monetización/comunidad" (16-jul), que hasta ahora solo estaba nombrada. |
+| 5 | **Si anuncias la parte 1, la parte 2 ya debe estar grabada antes de subirla.** "Tu gente se acuerda de las series que dejaste a medias mejor que tú." | **Confirma** [[patron-de-terminacion]] (el caso Swift, "lo haré" del 26-oct) y la regla de grabar por adelantado. Resuelve la tensión de la "telenovela" del 26-oct: el gancho de capítulo sí, pero con el siguiente ya grabado. |
+
+**Desde qué ángulo comprimí:** dejé la parte de estrategia de contenido. El tono ("a ver,
+carnal") y las frases sueltas quedan en el raw.
+
+**Pendiente del usuario:** (a) si la Serie 1 se reabre con el ángulo de "desde adentro"
+pese a las señales de agosto, (b) a quién invitar o quién lo invitaría (punto 1), y (c) si
+el archivo se reorganiza por temporada.
+
+**Vigencia:** los cinco son principios de **vida larga**. La lectura de que "el canal ya
+tiene con qué" es una **opinión sin cifras** y vale lo que valga el próximo corte de
+analytics.
+
+### [2026-12-14] Decisión del punto 3: prueba de 3 shorts, en tono confesión
+
+El usuario aprueba volver a la chamba gringa **como prueba**. Al releer la ventana de
+agosto, lo que falló fue el **formato de tip**: *"El error de los devs latinos al hablar
+inglés"* sacó 732 vistas y 0.00 SPV, mientras los de journey sacaron 5.49–9.48 SPV. El tema
+nunca se probó contado como confesión. Las tres señales de agosto siguen en pie; la prueba
+es para separar el tema del formato.
+
+Tres shorts, grabados los tres antes de subir el primero, medidos en SPV y comentarios
+(no en vistas), sin clientes ni compañeros reconocibles. Guiones y regla de lectura en
+[[prueba-chamba-gringa-desde-adentro]]. Los puntos 1 (a quién pedirle que te invite) y 3
+(playlists por temporada) siguen pendientes.
+
+## [2026-12-17] Anatomía del short y serie de evals
+
+Fuente: video de Juanchivox, *"Deja de subir Shorts…"* (7-dic, confianza baja). Los patrones, cruzados con
+los datos de esta página, quedaron en [[anatomia-del-short]]. Lo que cambia la lectura:
+
+- **El umbral de "% eligió verlo".** Sus dos casos: 76.6% → ~24k vistas y 42.6% → <200. Los shorts del
+  canal van en 52% (grabados a propósito) y 29% (clips). Es n=2 de otro canal, así que se toma como umbral
+  de trabajo, no como meta.
+- **"Cada short apunta a un largo"** pega en el hueco de la séptima lectura (Shorts le manda 0% de
+  impresiones al largo). Nunca se ha probado un CTA explícito ni el enlace de video relacionado. Es la
+  prueba más barata que sale de aquí.
+- **El "contenido plano"** ("si se entiende con los ojos cerrados es un podcast") explica el 29% de los
+  clips del podcast mejor que cualquier lectura anterior.
+- Reglas nuevas para el guion: **pregunta + respuesta antes de grabar**, bucle abierto y una recompensa
+  que cumple el gancho. Extienden la memoria de formato de guion, no la contradicen.
+
+Primera aplicación: [[serie-evals]] (5 shorts en formato journey alrededor de [[carrusel-ai-evals]]).
+Se eligió journey y no tip por el dato de agosto (5.49–9.48 contra 0.00 suscriptores por cada 1,000).
+
+**Vigencia:** la estructura es de vida larga; el umbral y lo de las miniaturas en Shorts, de vida corta.
+

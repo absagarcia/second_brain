@@ -3,7 +3,7 @@ title: Inglés de trabajo — lo que el español le cuela al inglés del usuario
 type: concept
 domain: [swe, reflections]
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-13
 sources:
   - path: raw/reflections/chat-daniel-genaro-export-completo-2026-10-29.md
     fact_date: 2026-10-29
@@ -89,6 +89,9 @@ your suggestions on the expense cancel PR. Could you take another look today?"*
 - **Problema candidato:** "el dev mexicano que trabaja para gringos: el código sale
   bien, lo que lo frena es el inglés y saber leer la junta" es uno de los tres que
   Genaro listó el 26-oct, con el usuario como cliente cero ([[valor-se-muda-a-lo-escaso]]).
+- **2026-12-12:** [[daniel]] (😎) propone la chamba gringa "desde adentro" como el tema del
+  canal y nombra "I hope to finish this tomorrow" y el inglés del standup. Las frases de
+  esta página son el material. Ver [[estrategia-contenido-absadev]].
 
 ## Related
 
