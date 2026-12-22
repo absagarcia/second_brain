@@ -3298,3 +3298,88 @@ El papá confirmó que la base de los licores de fruta es licor de agave, no mez
 Fuentes nuevas (raw, sin tocar): `raw/freelance/app-nueva-sistema-mp-reporte-investigacion-2026-11-12.txt` (informe de IA, íntegro) y `raw/freelance/app-nueva-sistema-mp-conversacion-2026-11-12.md` (lo que dijo el usuario, separado de la evaluación y las propuestas de Claude).
 Páginas nuevas: [[app-nueva-sistema-mp]], [[motor-dietocalculo-mp]], [[escaner-corporal-optico-validacion]], [[sincronizacion-healthkit-health-connect]], [[sistema-mp-vs-avena-vs-avocado]]. Actualizadas: [[sistema-mp-app]], [[margarita-posada]], [[plan-alimenticio-mp-2026]].
 Ángulo de compresión asumido (no se preguntó): qué decidir y construir para cotizar un MVP; quedaron fuera la fisiología del sueño y la bibliografía. Hallazgo para confirmar con Margarita: el candado de 30 kcal/kg MLG marcaría su propio plan como insuficiente (derivación). Sin datos de pacientes en el wiki; la base de producción no se tocó.
+
+## [2026-11-27] ingest | Serie de carruseles "27 trucos de Claude Code" y su calendario — blackicelabs, swe
+Fuentes nuevas: `raw/blackicelabs/medium-27-trucos-claude-code-2026-06-04.md` (artículo pegado por el usuario, confianza baja) y `raw/blackicelabs/claude-code-27-trucos-verificacion-docs-2026-11-27.md` (doc oficial de Claude Code).
+Página nueva: [[carrusel-claude-code-27-trucos]], con 3 partes en paleta monocromática, correcciones al artículo, captions y calendario. El usuario fija la publicación: parte 1 el domingo 29-nov, parte 2 el lunes 30-nov y parte 3 el martes 1-dic. Queda anotado programarlas antes de la boda del 28-nov.
+
+## [2026-12-03] ingest | Carrusel "App de iOS de $10K al mes" y su fecha — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-app-ios-10k-2027-2026-11-17.md` (artículo pegado por el usuario, confianza baja).
+Página nueva: [[carrusel-app-ios-10k]], con la estructura, los ajustes al artículo (la cuenta hecha por nosotros, sin "iOS 18", sin prometer resultados), el caption y lo pendiente. El usuario fija la publicación para el jueves 4-dic-2026.
+
+## [2026-12-03] ingest | Carrusel @absa.ai "iOS en 2030", publicado — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-ios-2030-predicciones-2026-11-10.md` (artículo de opinión pegado por el usuario el 2-dic, confianza baja).
+Página nueva: [[carrusel-ios-2030]], con las 9 slides, las decisiones al adaptar el artículo (no se cita y las anécdotas no se atribuyen al usuario), el caption y la paleta tomada del último logo. El usuario confirma que **se publicó el 2026-12-03 en Instagram, TikTok y YouTube**; faltan los números.
+Actualizada: [[estrategia-contenido-absadev]] (nota: primer carrusel de opinión y con paleta nueva; tema y diseño cambian a la vez).
+
+## [2026-12-03] ingest | Carrusel "10 repos de GitHub geniales" y su fecha — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-10-repos-github-geniales-2026-11-30.md` (artículo pegado por el usuario el 2-dic, confianza media tras verificar los repos).
+Página nueva: [[carrusel-github-10-repos]], con la estructura en formato lista, la verificación en GitHub (Sunshine cambió de ruta), el caption y lo pendiente. El usuario fija la publicación para el **sábado 5-dic-2026 en las 3 redes**.
+
+## [2026-12-03] ingest | Carrusel "10 habilidades para antes de 2027" y su fecha — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-10-skills-antes-2027-2026-11-28.md` (artículo pegado por el usuario el 2-dic, confianza baja).
+Página nueva: [[carrusel-habilidades-10-2027]], con la estructura en 3 bloques, los cursos verificados ("THINK" no existe, quitado), el caption y el parecido con el carrusel de "5 habilidades de IA" del 24-nov. El usuario fija la publicación para el **lunes 7-dic-2026**.
+
+## [2026-12-03] ingest | Carrusel @absa.ai "Skills, no agentes", publicado — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-anthropic-skills-no-agentes-2026-11-30.md` (artículo de Nick Babich pegado por el usuario, confianza media; la charla de Anthropic y el comando de Skill Creator se verificaron por búsqueda).
+Página nueva: [[carrusel-skills-no-agentes]], con las 9 slides, la paleta Premiere/Obsidian, lo que quedó fuera, el caption y lo pendiente. El usuario confirma que **se publicó en redes el 2026-12-03**, el mismo día que [[carrusel-ios-2030]].
+Actualizada: [[estrategia-contenido-absadev]] (nota: dos carruseles el mismo día, ambos con paleta nueva).
+
+## [2026-12-10] ingest | Carrusel "8 repos de GitHub para lo aburrido del trabajo" — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-8-repos-github-tareas-aburridas-2026-12-04.md` (artículo pegado por el usuario el 10-dic, confianza media tras verificar los 9 repos y sus comandos en GitHub).
+Página nueva: [[carrusel-github-8-repos-aburrido]], con la estructura de lista, la verificación (Browser Use cambió de versión fijada), el caption y lo pendiente. Sin fecha de publicación todavía.
+
+## [2026-12-10] ingest | Carrusel "Nano Banana 3 para los assets de tu app" — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-nano-banana-3-product-designers-2026-12-09.md` (artículo para product designers que pegó el usuario el 10-dic, confianza media; el modelo, la CLI, la skill y los precios se verificaron en la doc de Google y en GitHub).
+Página nueva: [[carrusel-nano-banana-3-devs]], reenfocada a developers por pedido del usuario. Lleva la verificación (no hay free tier, la CLI está en beta, el comando de la skill viene de la CLI y no de npx), el aviso de que cambian dos variables y el caption. Sin fecha de publicación.
+
+## [2026-12-10] ingest | Carrusel "¿Solo sobreviven Rust, Go y C++?" — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-only-rust-go-cpp-survive-2026-12-05.md` (artículo de opinión pegado por el usuario el 10-dic, confianza baja; la tesis se contrastó con Octoverse 2025, Stack Overflow 2026 y el blog de seguridad de Google).
+Página nueva: [[carrusel-rust-go-cpp]], con el ángulo de debate (no repetir la tesis como hecho), las afirmaciones del artículo que se dejaron fuera, la verificación, el caption y lo pendiente. Sin fecha de publicación.
+
+## [2026-12-13] ingest | Cinco consejos de Daniel para el canal (chat del 12-dic) — blackicelabs, reflections
+Raw nuevo `raw/blackicelabs/chat-daniel-feedback-canal-2026-12-12.md`. Sección nueva en [[estrategia-contenido-absadev]] con los 5 puntos contra lo ya registrado: el 2 y el 5 lo confirman, el 1 y el 4 son nuevos, y el 3 (chamba gringa) choca con las tres señales de agosto. Se anota así y no se resuelve.
+Actualizados [[daniel]] (el prefijo 😎 apunta a otra persona de IA, no confirmado), [[patron-de-terminacion]] (la regla aplicada a series) e [[ingles-de-trabajo]] (las frases del standup como material).
+
+## [2026-12-14] decision | La chamba gringa vuelve como prueba de 3 shorts en tono confesión — blackicelabs
+Creada [[prueba-chamba-gringa-desde-adentro]] con 3 guiones en beats, armados con frases reales de [[ingles-de-trabajo]]. Los detalles personales que no constan quedan como `[RELLENAR]`.
+Decisión registrada en [[estrategia-contenido-absadev]]. Siguen pendientes el youtuber que te invite y las playlists por temporada.
+
+## [2026-12-17] ingest | Carrusel "¿Flutter está muerto? Ni cerca." — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-why-i-keep-choosing-flutter-2026-12-08.pdf` (artículo de opinión de Medium, 8-dic, confianza media).
+Página nueva: [[carrusel-flutter-sigo-eligiendo]], con la estructura, el caption y el choque con el carrusel Flutter vs Nativo del 7-dic. Es el primero con la paleta de Claude Code (terracota), que pidió el usuario. Sin fecha de publicación.
+
+## [2026-12-17] ingest | Carrusel "iOS 27.3: Siri por fin hace cosas" — blackicelabs
+Fuente nueva: `raw/blackicelabs/medium-ios-27-3-17-novedades-2026-12-15.pdf` (reseña de Medium de iOS 27.3, ~15-dic, confianza media), contrastada con las notas de versión de Apple y MacRumors/9to5Mac.
+Página nueva: [[carrusel-ios-27-3]], con la estructura, el caption y lo que falta verificar (multiplicadores de iCloud+). Es el primero con paleta Apple, que pidió el usuario. Sin fecha de publicación.
+
+## [2026-12-17] ingest | Carrusel "¿No sabes nada de evals? No hace falta." — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-ai-evals-full-course-2026-12-06.pdf` (guía de Medium de 43 min, 6-dic, confianza media) + búsqueda web sobre qué hace que un carrusel se guarde (confianza baja).
+Página nueva: [[carrusel-ai-evals]], con la estructura en formato chuleta pensada para guardados, lo que se dejó fuera del artículo (posible parte 2), el caption y la relación con [[prs-a-la-primera]]. Sin fecha de publicación.
+
+## [2026-12-17] decision | El carrusel de iOS 27.3 se publica el 2026-12-18 — blackicelabs
+[[carrusel-ios-27-3]] ya tiene fecha: mañana, en redes sociales. Antes se confirmaron los multiplicadores de iCloud+ de la slide 5 en la página de soporte de Apple (2x/5x/10x/20x), y se agregó lo que aplica por región: México sí tiene el acceso extra.
+
+## [2026-12-17] ingest | Carrusel "¿No sabes qué es un harness? No hace falta." (Harness²) — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/medium-recursive-agent-harness2-2026-11-15.pdf` (artículo de Medium, 15-nov, confianza media), contrastado con el paper arXiv 2610.14224 y el README de google-research/harness2.
+Página nueva: [[carrusel-harness2]], con lo verificado, lo que se descartó del artículo ("10x", "99%"), la estructura sin slide de instalación y el caption. **Se publica el 2026-12-19.**
+
+## [2026-12-17] ingest | Video "Deja de subir Shorts…" (Juanchivox) + serie de evals — blackicelabs, swe
+Fuente nueva: `raw/blackicelabs/youtube-juanchivox-shorts-1000-vistas-2026-12-07.md` (metadatos y transcripción automática traducida al inglés, confianza baja).
+Páginas nuevas: [[anatomia-del-short]] (patrones reutilizables y checklist, cruzados con los datos del canal) y [[serie-evals]] (5 shorts en formato journey). Actualizados [[carrusel-ai-evals]] (publicación fijada el 18-dic; el usuario dijo sábado y cae en viernes) y [[estrategia-contenido-absadev]] (sección nueva).
+
+## [2026-12-20] query | Guiones de los videos que sugiere el feedback de Daniel — blackicelabs
+Página nueva [[guiones-feedback-daniel-dic-2026]]: L1 "2026 en un video" (beats con datos fechados del wiki), C4–C6 (dependen de la prueba de [[prueba-chamba-gringa-desde-adentro]]), M1 (clip del [[episodio-027-side-project]], sin cifras) y la escaleta del episodio 026 con invitado.
+La boda del 28-nov queda por confirmar: el wiki no registra cómo salió.
+
+## [2026-12-21] tooling | Skills de posicionamiento en redes — blackicelabs
+Se agregaron 14 skills a `.claude/skills/`, copiadas de video-agent-lab: `publicar-video` (propia, es la entrada) y 13 de terceros, MIT, solo guías de texto (social-media-skills/skills, AgriciDaniel/claude-youtube, sergebulaev/instagram-skills).
+Los carruseles siguen con `carrusel-absa-ai`. No se crearon ni cambiaron páginas del wiki.
+
+## [2026-12-21] ingest | Números de YouTube, 21-nov → 18-dic: los carruseles traen el 98% de las vistas — blackicelabs
+Fuente nueva: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt` (YouTube Analytics API).
+Snapshot nuevo en [[absadev]] (347,602 vistas, +449 subs netos, 8,390 en total), sección nueva en [[estrategia-contenido-absadev]] con las vistas por post, y resultado en [[carrusel-github-10-repos]]. Los subs no se pueden atribuir a los posts con certeza. Falta saber si hubo promoción pagada.
+
+## [2026-12-21] ingest | Carrusel "Certificación Claude Developer: 8 temas que sí vienen" — blackicelabs, swe
+Fuentes nuevas: `raw/blackicelabs/claude-certified-developer-exam-guide-v1.0-2026-07.pdf` (guía oficial) y `raw/blackicelabs/claude-certified-developer-verificacion-2026-12-21.md`.
+Página nueva: [[carrusel-certificacion-claude-developer]], con la estructura, lo que se dejó fuera (porcentajes y número de preguntas, por la v1.1 sin confirmar), la respuesta de la slide 8 y el caption. Sin fecha de publicación.

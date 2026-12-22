@@ -3,8 +3,12 @@ title: Absadev
 type: entity
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-11-19
+updated: 2026-12-21
 sources:
+  - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, ventana 2026-11-21 → 2026-12-18)
+    fact_date: 2026-12-18
+    ingest_date: 2026-12-21
+    confidence: high   # API de primera parte; no reporta likes ni comentarios de posts
   - path: raw/blackicelabs/absadev-yt-report-2026-11-19.txt (yt_report.py, ventana 20-oct → 16-nov, más métricas por video consultadas por ID hasta el 18-nov)
     fact_date: 2026-11-16
     ingest_date: 2026-11-19
@@ -1358,6 +1362,37 @@ separadas porque no cuadran (ver abajo).
 - **No disponible:** impresiones y CTR (falta el export de Studio) y si los comentarios se contestaron.
 
 **Vida de este dato:** corta. Son 28 días de métricas, y además la definición de vista de Shorts cambió a mitad de la ventana.
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-21: API 21-nov → 18-dic)
+
+Fuente: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt`. Se compara contra 24-oct → 20-nov.
+
+| Métrica | 21-nov → 18-dic | Previa |
+| --- | --- | --- |
+| Vistas | **347,602** | 13,901 |
+| Subs | +503 / −54 = **+449 netos** | +38 / −22 = +16 |
+| Subs netos por 1,000 vistas | 1.29 | 1.15 |
+| Vistas de **posts** (carruseles) | **341,540** (98%) | 3,118 |
+| Vistas de Shorts | 4,909 | 8,992 |
+| Vistas de largos | 1,151 | 1,790 |
+| Likes / comentarios / shares | 79 / 1 / 4 | 109 / 6 / 10 |
+
+- **Meta:** 8,390 subs, faltan 1,610. A +449 por 28 días son ~3.3 meses. No es pronóstico: depende de que el feed siga repartiendo los posts.
+- **Fuentes:** feed de Shorts 96%, búsqueda 4%. 97% no suscritos. No aparece publicidad entre las fuentes.
+- **Países:** España 110,261 (24 subs), México 49,911, Argentina 46,261 (10 subs), Colombia 33,458, Chile 20,951, Perú 16,725. El reporte por país atribuye muy pocos de los 503 subs.
+- **Por día:** de ~1,000 vistas (21 a 27-nov) a 21,000–36,000 (11 a 18-dic).
+
+**Hecho:** las vistas crecieron 25 veces y casi todas son de posts. Shorts y largos bajaron.
+
+**Inferencia:** los subs vienen de los posts. Suben los mismos días que las vistas, pero la API deja **488 de los 503 sin tipo de contenido**, así que no está confirmado.
+
+**Inferencia:** mejoró el alcance, no la conversión: 1.29 contra 1.15 subs por 1,000 vistas.
+
+**No disponible:** likes, comentarios y guardados de los posts (la API da ~0, pero el de AWS tiene 59 likes registrados), impresiones, y TikTok e Instagram.
+
+El detalle por post está en [[estrategia-contenido-absadev]].
+
+**Vida de este dato:** corta.
 
 ## Related
 
