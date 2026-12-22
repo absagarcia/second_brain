@@ -3367,3 +3367,19 @@ Página nueva: [[carrusel-harness2]], con lo verificado, lo que se descartó del
 ## [2026-12-17] ingest | Video "Deja de subir Shorts…" (Juanchivox) + serie de evals — blackicelabs, swe
 Fuente nueva: `raw/blackicelabs/youtube-juanchivox-shorts-1000-vistas-2026-12-07.md` (metadatos y transcripción automática traducida al inglés, confianza baja).
 Páginas nuevas: [[anatomia-del-short]] (patrones reutilizables y checklist, cruzados con los datos del canal) y [[serie-evals]] (5 shorts en formato journey). Actualizados [[carrusel-ai-evals]] (publicación fijada el 18-dic; el usuario dijo sábado y cae en viernes) y [[estrategia-contenido-absadev]] (sección nueva).
+
+## [2026-12-20] query | Guiones de los videos que sugiere el feedback de Daniel — blackicelabs
+Página nueva [[guiones-feedback-daniel-dic-2026]]: L1 "2026 en un video" (beats con datos fechados del wiki), C4–C6 (dependen de la prueba de [[prueba-chamba-gringa-desde-adentro]]), M1 (clip del [[episodio-027-side-project]], sin cifras) y la escaleta del episodio 026 con invitado.
+La boda del 28-nov queda por confirmar: el wiki no registra cómo salió.
+
+## [2026-12-21] tooling | Skills de posicionamiento en redes — blackicelabs
+Se agregaron 14 skills a `.claude/skills/`, copiadas de video-agent-lab: `publicar-video` (propia, es la entrada) y 13 de terceros, MIT, solo guías de texto (social-media-skills/skills, AgriciDaniel/claude-youtube, sergebulaev/instagram-skills).
+Los carruseles siguen con `carrusel-absa-ai`. No se crearon ni cambiaron páginas del wiki.
+
+## [2026-12-21] ingest | Números de YouTube, 21-nov → 18-dic: los carruseles traen el 98% de las vistas — blackicelabs
+Fuente nueva: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt` (YouTube Analytics API).
+Snapshot nuevo en [[absadev]] (347,602 vistas, +449 subs netos, 8,390 en total), sección nueva en [[estrategia-contenido-absadev]] con las vistas por post, y resultado en [[carrusel-github-10-repos]]. Los subs no se pueden atribuir a los posts con certeza. Falta saber si hubo promoción pagada.
+
+## [2026-12-21] ingest | Carrusel "Certificación Claude Developer: 8 temas que sí vienen" — blackicelabs, swe
+Fuentes nuevas: `raw/blackicelabs/claude-certified-developer-exam-guide-v1.0-2026-07.pdf` (guía oficial) y `raw/blackicelabs/claude-certified-developer-verificacion-2026-12-21.md`.
+Página nueva: [[carrusel-certificacion-claude-developer]], con la estructura, lo que se dejó fuera (porcentajes y número de preguntas, por la v1.1 sin confirmar), la respuesta de la slide 8 y el caption. Sin fecha de publicación.

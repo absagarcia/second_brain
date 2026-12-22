@@ -3,8 +3,12 @@ title: Estrategia de contenido — Absadev
 type: concept
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-12-14
+updated: 2026-12-21
 sources:
+  - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, ventana 2026-11-21 → 2026-12-18)
+    fact_date: 2026-12-18
+    ingest_date: 2026-12-21
+    confidence: high   # API de primera parte; no reporta likes ni comentarios de posts
   - path: conversation (advisor session with the user, 2026-07-16)
     fact_date: 2026-07-16
     ingest_date: 2026-07-16
@@ -3188,3 +3192,36 @@ Se eligió journey y no tip por el dato de agosto (5.49–9.48 contra 0.00 suscr
 
 **Vigencia:** la estructura es de vida larga; el umbral y lo de las miniaturas en Shorts, de vida corta.
 
+## [2026-12-21] Los carruseles en YouTube Posts ya tienen datos
+
+Fuente: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt` (API, 21-nov → 18-dic). Totales del canal en [[absadev]].
+
+El formato deja de ser n=1: **31 posts, 341 mil vistas, mediana de 4,201 por post.** Los 12 primeros juntan el 85%.
+
+| Post | Vistas |
+| --- | --- |
+| 10 repos de GitHub ([[carrusel-github-10-repos]]) | 89,841 |
+| AWS sin saber AWS | 25,659 |
+| 27 trucos de Claude Code, parte 1/3 | 24,326 |
+| ¿Solo sobreviven Rust, Go y C++? ([[carrusel-rust-go-cpp]]) | 21,045 |
+| Skills, no agentes ([[carrusel-skills-no-agentes]]) | 19,335 |
+| MCP nuevos ([[carrusel-mcp-nuevos]]) | 19,323 |
+| Design system en 20 minutos | 18,854 |
+| Ponytail | 17,562 |
+| Claude Code, parte 3/3 | 16,237 |
+| Claude Code, parte 2/3 | 14,916 |
+| ¿La IA acaba con las apps nativas? ([[carrusel-ios-2030]]) | 13,393 |
+| AWS relanza Amplify | 10,522 |
+
+Abajo quedaron iOS 27.3 (629), drones con IA (399), 15 libros (296), "Deja de usar Claude como Google" (264), app de iOS de $10K (262) y apps sin saber programar (171).
+
+- **Hecho:** "10 repos" es una lista sin noticia detrás y es el más visto. La novedad no es requisito para el alcance.
+- **Inferencia:** arriba dominan herramientas concretas y listas; el tema solo no lo explica, porque "app de iOS de $10K" y "15 libros" también son listas o temas útiles.
+- **Límites:** son vistas acumuladas dentro de la ventana, no a la misma edad: los más nuevos están en desventaja (iOS 27.3 salió el 18-dic). Un post dominante (26% de las vistas) infla el total. No hay guardados ni comentarios.
+- **Lo que no cambia:** el alcance no es comunidad. La API registra 1 comentario en 28 días, aunque no reporta los de los posts.
+
+**Lectura de trabajo:** mantener los carruseles de herramientas y listas, y medir comentarios a mano en Studio. Siguiente prueba: [[carrusel-certificacion-claude-developer]], con una pregunta A/B/C/D para sacar comentarios.
+
+**Pendiente del usuario:** decir si hubo promoción pagada en alguna red y pasar likes, comentarios y guardados.
+
+**Vigencia:** corta.

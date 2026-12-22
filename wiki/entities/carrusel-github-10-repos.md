@@ -3,8 +3,12 @@ title: "Carrusel @absa.ai — 10 repos de GitHub geniales"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-21
 sources:
+  - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, ventana 2026-11-21 → 2026-12-18)
+    fact_date: 2026-12-18
+    ingest_date: 2026-12-21
+    confidence: high   # API de primera parte; no reporta likes ni comentarios de posts
   - path: raw/blackicelabs/medium-10-repos-github-geniales-2026-11-30.md
     fact_date: 2026-11-30
     ingest_date: 2026-12-03
@@ -56,6 +60,10 @@ al de AWS, apunta a que funciona el formato y no la novedad (el riesgo de "alcan
 Pero también cambia la estructura (lista en vez de una herramienta con instalación), así que no es una
 comparación limpia. Es la primera vez que se publica el mismo día en las 3 redes con fecha fijada de antemano.
 Contexto: [[estrategia-contenido-absadev]].
+
+## Resultado en YouTube Posts (2026-12-21) — ⚠️ dato de vida corta
+
+**89,841 vistas** al 18-dic, el post más visto de los 31 de la ventana. Sin likes, guardados ni comentarios: la API no los da para posts. Comparación en [[estrategia-contenido-absadev]].
 
 ## Pendiente
 
