@@ -5,6 +5,10 @@ domain: [blackicelabs]
 created: 2026-07-16
 updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Contenido → Shorts + Estadísticas → Shorts 28d y 90d con "Se quedaron para mirar %", vistas interesadas e ingresos)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high   # primera parte directo de YouTube Studio; cierra % eligió verlo en Shorts desde el 15-oct y confirma 0 Shorts programados
   - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (yt_report.py + desglose por creatorContentType vía YouTube Analytics API v2, ventana 2026-11-22 → 2026-12-19)
     fact_date: 2026-12-19
     ingest_date: 2026-12-22
@@ -1489,6 +1493,44 @@ Fuentes: `raw/blackicelabs/absadev-yt-report-2026-12-22.txt` (API asentada 22-no
 El desglose de publicaciones, pruebas de formato y el calendario completo de los 13 posts programados están en [[estrategia-contenido-absadev]].
 
 **Vida de este dato:** corta (cifras de 28 días y cola programada); el hecho de que el canal esté monetizado con RPM marginal en posts y que Publicaciones empuje el 87% de los subs es un hallazgo operativo de vida media.
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-22: YouTube Studio Shorts — 28d y 90d con "% se quedaron para mirar")
+
+Fuente: `raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md` (`Contenido → Shorts` + `Estadísticas → Contenido → Shorts` + Modo Avanzado `SHORTS`, 28d `24-nov → 21-dic` y 90d `23-sep → 21-dic`). Cierra el hueco de _"% que eligió verlo"_ en Shorts abierto desde el 15-oct.
+
+| Métrica (solo Shorts, Studio Modo Avanzado)                  |                                 Últimos 28 días (`24-nov → 21-dic`) |   Últimos 90 días (`23-sep → 21-dic`) |
+| ------------------------------------------------------------ | ------------------------------------------------------------------: | ------------------------------------: |
+| Vistas totales                                               |                                                           **5,457** |                            **24,213** |
+| Vistas interesadas (_Engaged views_)                         |                                                           **2,160** |                             **8,495** |
+| **Se quedaron para mirar** (Modo Avanzado / tarjeta resumen) |                                      **44.1%** (tarjeta: **15.5%**) |                             **38.4%** |
+| Porcentaje promedio reproducido                              |                                                           **46.5%** |                             **57.0%** |
+| Duración promedio de vistas                                  |                                                                0:22 |                                  0:22 |
+| Horas de reproducción                                        |                                                              15.2 h |                                59.9 h |
+| **Suscriptores**                                             |                                                             **+12** |                               **+23** |
+| Me gusta / Comentarios agregados                             |                                                             103 / 1 |                               309 / 8 |
+| **Ingresos estimados**                                       |                                **MXN 3.59** (~MX\$0.66 / 1k vistas) | **MXN 15.82** (~MX\$0.65 / 1k vistas) |
+| Catálogo y cola en `/videos/short`                           | ~675–705 publicados · **0 programados / 0 borradores / 0 privados** |                                     — |
+
+⚠️ **Discrepancia dentro del propio Studio (registrada sin reconciliar):** la tarjeta resumen de `Estadísticas → Contenido → Shorts` reporta `Se quedaron para mirar: 15.5%` (`Descartado: 84.5%`), mientras que `Modo Avanzado` filtrado a `SHORTS` marca `44.1%` en la fila Total (28d) y `38.4%` en 90d. Se conservan ambas; las comparaciones entre Shorts de abajo usan la columna homogénea de Modo Avanzado (`SHORTS_FEED_IMPRESSIONS_VTR`).
+
+**Fuentes de tráfico solo en Shorts (Studio, 28d):** Feed de Shorts 76.1% · Búsqueda de YouTube 13.7% · Funciones de exploración 2.8% · Notificaciones 2.6% · Canales de usuario 2.4%.
+
+**Top Shorts convertidores del trimestre (`23-sep → 21-dic`, sobre 23 subs totales en 90 días):**
+
+| Fecha      | Short                                                                            | Vistas (Int.) | Se quedaron | % Reprod. | Likes |   Subs |             SPV |
+| ---------- | -------------------------------------------------------------------------------- | ------------: | ----------: | --------: | ----: | -----: | --------------: |
+| 2026-12-21 | **Certificación Claude Developer: me da miedo no pasarla** (`CSeuEbVhSwM`, 1:04) |     199 (122) |   **63.9%** |     42.8% |     6 | **+4** | **20.1** (24 h) |
+| 2026-10-30 | **¿Contratarías a un programador junior hoy?** (`M-rsCJn9h8g`, 0:36)             |   1,299 (606) |   **51.8%** | **64.1%** |    33 | **+4** |        **3.08** |
+| 2026-12-14 | **2026 estuvo lleno de humo en IA...** (`EyWKHQxEDDQ`, 0:54)                     |     618 (311) |   **53.5%** | **63.9%** |    18 | **+3** |        **4.85** |
+| 2026-12-18 | **El paper Freehand (Microsoft Research)...** (`1XHbKgWFryQ`, 0:41)              |     612 (285) |   **53.4%** | **67.2%** |    21 | **+1** |            1.63 |
+
+- **Hecho — Por qué el #1 en vistas de diciembre no convirtió:** _Siendo freelancer, teniendo mi trabajo, y acelerando procesos tqm Gemini_ (`ogPOCpDd57s`, 8-dic) tuvo **937 vistas** y buen gancho (**54.1%** se quedaron), pero su retención cayó a **20.0% (`0:12` de `1:02`)** y cerró en **0 subs**. El empaquetado frenó el scroll; el contenido perdió a la gente en 12 segundos.
+- **Hecho — Confirmación de RPM por formato:** en 28 días, Shorts generó **MXN 3.59** (~MX\$0.66/1k vistas, ~20× más por vista que un carrusel de MX\$0.03/1k), pero con 70× menos volumen que Publicaciones; los ingresos totales del canal (MXN 36.50) siguen dominados por los largos de catálogo.
+- **Hecho — Cierre de los 7 clips del [[episodio-029-supabase-vs-firebase]] (`25-nov → 7-dic`):** 1,648 vistas totales (377 interesadas), mediana **25.8%** se quedaron (18.5%–40.0%), **+2 subs** y 1–2 comentarios. Siguen clavados en el ~25–29% de los clips del 024, frente a **51.2%–63.9%** en los 5 Shorts grabados a propósito en diciembre.
+
+El diagnóstico estratégico (_regla de dos puertas_ en Shorts y puente carrusel ↔ Short) está en [[estrategia-contenido-absadev]].
+
+**Vida de este dato:** corta en las cifras de 28d/90d (`CSeuEbVhSwM` solo tiene 24 h y es evaluable el 2027-01-07); la brecha de ~25% vs. >51% entre clips recortados y Shorts grabados a propósito ya suma 3 episodios (024, 027/028 y 029) y es un patrón de **vida media-larga**.
 
 ## Related
 

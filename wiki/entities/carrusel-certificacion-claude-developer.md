@@ -5,6 +5,10 @@ domain: [blackicelabs, swe]
 created: 2026-12-21
 updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Shorts — `CSeuEbVhSwM` con 63.9% se quedaron y +4 subs en 24 h)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
     fact_date: 2026-12-21
     ingest_date: 2026-12-22
@@ -31,7 +35,7 @@ sources:
 - **HTML editable:** `media/carruseles/certificacion-claude-developer/carrusel.html` (fuera de git).
 - **Diseño:** plantilla de la skill `carrusel-absa-ai`, paleta morada original.
 
-*Vida del contenido:* **corta** en precio, puntaje, requisitos y temas (la guía avisa que cambia sin aviso); **larga** en la explicación de cada tema.
+_Vida del contenido:_ **corta** en precio, puntaje, requisitos y temas (la guía avisa que cambia sin aviso); **larga** en la explicación de cada tema.
 
 ## Estructura
 
@@ -57,9 +61,12 @@ Certificación Claude Developer 🤯 Los 8 temas que vienen en el examen, explic
 
 ## Pendiente
 
-> **Nota 2026-12-22 (discrepancia resuelta con YouTube Studio):** en `raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md`, Ask Studio / Gemini mencionó *"tus publicaciones sobre el examen de certificación de Claude"* y al 21-dic constaba sin fecha. La extracción de `Contenido → Publicaciones` (`raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md`) **confirma que sí se publicó el 2026-12-21** (ID `Ugkxg3P9Jp5Wu3JNqB6W97PzpIBwOeEDINjT`).
+> **Nota 2026-12-22 (discrepancia resuelta con YouTube Studio):** en `raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md`, Ask Studio / Gemini mencionó _"tus publicaciones sobre el examen de certificación de Claude"_ y al 21-dic constaba sin fecha. La extracción de `Contenido → Publicaciones` (`raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md`) **confirma que sí se publicó el 2026-12-21** (ID `Ugkxg3P9Jp5Wu3JNqB6W97PzpIBwOeEDINjT`).
 >
-> **Primeras cifras (24 h, ⚠️ vida corta — ventana incompleta):** **832 impresiones**, **30 me gusta** (1.1% tasa de like en Modo Avanzado al 21-dic) y **1 comentario** (en la prueba de respuesta A/B/C/D). Reevaluar a los 7 días (~28-dic).
+> **Primeras cifras (24 h, ⚠️ vida corta — ventana incompleta):**
+>
+> - **Carrusel (YouTube Posts):** **832 impresiones**, **30 me gusta** (1.1% tasa de like en Modo Avanzado al 21-dic) y **1 comentario** (en la prueba de respuesta A/B/C/D). Reevaluar a los 7 días (~28-dic).
+> - **Short acompañante (`CSeuEbVhSwM`, _"Certificación Claude Developer: me da miedo no pasarla"_, 1:04, publicado 21-dic 20:00):** **290 vistas** en `/videos/short` (199 en Modo Avanzado al 21-dic, 122 vistas interesadas), **63.9% se quedaron para mirar** (el más alto de cualquier Short nuevo del trimestre), 42.8% reproducido (0:27), 6 likes y **+4 suscriptores** en 24 h (SPV ~20.1; ventana completa de 14 días evaluable el 2027-01-07). Primera señal (n = 1) del puente carrusel + Short en tono confesión.
 
 - Confirmar la v1.1 en el Partner Academy con la cuenta del trabajo.
 - Registrar resultados asentados a los 7 días (~28-dic), en especial comentarios con letra (A/B/C/D) y si hubo promoción pagada.

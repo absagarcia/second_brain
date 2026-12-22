@@ -5,6 +5,10 @@ domain: [blackicelabs]
 created: 2026-07-16
 updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Contenido → Shorts + Estadísticas → Shorts 28d y 90d)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (yt_report.py + desglose por tipo vía YouTube Analytics API v2, 22-nov → 19-dic)
     fact_date: 2026-12-19
     ingest_date: 2026-12-22
@@ -3334,3 +3338,25 @@ Fuentes: `raw/blackicelabs/absadev-yt-report-2026-12-22.txt` (API 22-nov → 19-
 **Desde qué ángulo comprimí:** integré la API con Studio Publicaciones para cerrar los huecos de atribución de subs, comentarios, monetización y calendario programado sin duplicar los datos ya asentados el 21–22 dic.
 
 **Vigencia:** el calendario programado y las cifras de 28 días son de **vida corta**; la separación de función entre carruseles de lista (alcance/subs) y carruseles de debate con datos (comentarios/Activation) es un hallazgo de **vida media** a confirmar en enero.
+
+## [2026-12-22] Diagnóstico de Shorts desde YouTube Studio (28d y 90d): regla de dos puertas y cierre de los clips del 029
+
+Fuente: `raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md` (cifras completas en [[absadev]]). Cierra el hueco de _"% que eligió verlo"_ en Shorts abierto desde el 15-oct y confirma **0 Shorts programados** en Studio.
+
+### Tres conclusiones medidas sobre los 50+ Shorts del trimestre (`23-sep → 21-dic`)
+
+1. **Clips recortados de podcast vs. Shorts grabados a propósito — veredicto cerrado (3.ª réplica):**
+   - **Clips del [[episodio-029-supabase-vs-firebase]]** (7 clips, `25-nov → 7-dic`, incluso con edición reforzada de hooks, tarjetas y SFX): mediana de **`Se quedaron para mirar` = 25.8%** (rango 18.5%–40.0%), 1,648 vistas, **+2 subs**. Repite casi al punto el **29%** de los clips del [[episodio-024-carrera-de-la-rata]] en octubre.
+   - **Shorts grabados a propósito en diciembre (5 de 5):** `Certificación Claude` **63.9%**, `tqm Gemini` **54.1%**, `2026 humo IA` **53.5%**, `Freehand` **53.4%**, `Servicios Firebase` **51.2%** — **todos por encima del 51%**.
+   - **Decisión respaldada por datos:** confirma la regla del 15-oct y el hábito #5 de Katie Steckly (26-oct): **no subir clips recortados del podcast a YouTube Shorts**; si un tema del largo vale un Short, volver al guion y grabarlo a cámara como Short nativo.
+2. **La regla de dos puertas para convertir suscriptores en Shorts (patrón de vida media):**
+   - **Puerta 1 (`Se quedaron para mirar` ≥ 50%):** separa si el gancho frenó el scroll. Los 4 Shorts que más subs dieron en 90 días (`CSeuEbVhSwM` +4, `M-rsCJn9h8g` +4, `EyWKHQxEDDQ` +3, `1XHbKgWFryQ` +1) están todos entre **51.8% y 63.9%**.
+   - **Puerta 2 (`% reproducido` ≥ 60% o confesión fuerte):** separa alcance vacío de suscripción. `Siendo freelancer... tqm Gemini` pasó la Puerta 1 (**54.1%**) y alcanzó **937 vistas**, pero se cayó en la Puerta 2 (**20.0% reproducido**, 12 s) → **0 subs**. En cambio, `2026 humo IA` (**63.9%**) y `¿Contratarías a un junior?` (**64.1%**) pasaron ambas puertas y convirtieron **3.1–4.9 SPV**.
+   - **Noticias/hashtags de temporada (`#CruisingIntoTheHolidays`, Nvidia, ramen):** `Tenemos nuevo CEO de Nvidia` (61.4% stayed, 1,296 vistas) y `ramen en Shinjuku` (1,184 vistas) dieron **0 subs**; los 8 Shorts con `#CruisingIntoTheHolidays` promediaron ~24% stayed y +1 sub total. Siguen siendo alcance prestado sin conversión.
+3. **Primera señal del puente carrusel ↔ Short en tono confesión (⚠️ n = 1, 24 h):**
+   - `Certificación Claude Developer: me da miedo no pasarla` (`CSeuEbVhSwM`, 21-dic, acompaña a [[carrusel-certificacion-claude-developer]]) abrió con **63.9% se quedaron** y **+4 subs en 199 vistas** (SPV **20.1**, el más alto del trimestre).
+   - **Cautela (§7):** solo tiene 24 horas (evaluable el **2027-01-07**) y es n = 1, pero converge con el hallazgo de agosto (_confesión/journey_ 5.49–9.48 SPV vs. _tip_ 0.00 SPV) y con la recomendación de puente carrusel → video del 22-dic.
+
+**Calendario:** todos los Shorts publicados faltantes desde el 24-sep hasta el 21-dic se sincronizaron al calendario `Absa.AI` en Apple Calendar (sin duplicar los ya registrados en octubre–noviembre).
+
+**Vigencia:** los porcentajes por Short son de **vida corta**; la regla de _dos puertas_ (`≥50% se quedaron` + `≥60% reproducido` o confesión) y el cierre definitivo contra clips recortados en YouTube Shorts son principios de **vida media-larga**.
