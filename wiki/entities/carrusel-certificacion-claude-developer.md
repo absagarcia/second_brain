@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — Certificación Claude Developer: 8 temas que sí v
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md (Ask Studio / Gemini, 28d al 21-dic)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: low
   - path: raw/blackicelabs/claude-certified-developer-exam-guide-v1.0-2026-07.pdf
     fact_date: 2026-07-31
     ingest_date: 2026-12-21
@@ -49,7 +57,11 @@ Certificación Claude Developer 🤯 Los 8 temas que vienen en el examen, explic
 
 ## Pendiente
 
+> **Nota 2026-12-22 (discrepancia resuelta con YouTube Studio):** en `raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md`, Ask Studio / Gemini mencionó *"tus publicaciones sobre el examen de certificación de Claude"* y al 21-dic constaba sin fecha. La extracción de `Contenido → Publicaciones` (`raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md`) **confirma que sí se publicó el 2026-12-21** (ID `Ugkxg3P9Jp5Wu3JNqB6W97PzpIBwOeEDINjT`).
+>
+> **Primeras cifras (24 h, ⚠️ vida corta — ventana incompleta):** **832 impresiones**, **30 me gusta** (1.1% tasa de like en Modo Avanzado al 21-dic) y **1 comentario** (en la prueba de respuesta A/B/C/D). Reevaluar a los 7 días (~28-dic).
+
 - Confirmar la v1.1 en el Partner Academy con la cuenta del trabajo.
-- Publicar y registrar vistas, guardados, comentarios y subs a los 7 días. Medida propia de este carrusel: **comentarios con una letra**.
+- Registrar resultados asentados a los 7 días (~28-dic), en especial comentarios con letra (A/B/C/D) y si hubo promoción pagada.
 
 Relacionado: [[absadev]], [[estrategia-contenido-absadev]], [[carrusel-ai-evals]].

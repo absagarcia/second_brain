@@ -3,8 +3,12 @@ title: "Carrusel @absa.ai — ¿Flutter está muerto? Ni cerca."
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones → Programadas)
+    fact_date: 2026-12-22
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-why-i-keep-choosing-flutter-2026-12-08.pdf
     fact_date: 2026-12-08
     ingest_date: 2026-12-17
@@ -53,9 +57,13 @@ de platform channels.
 #flutter #programacion #ia
 ```
 
+## Programación confirmada (2026-12-22)
+
+- **Programado en YouTube Studio Posts** para el **jueves 2026-12-24 a las 14:45 (GMT-0600)** (ID `Ugkx1mw1WcCYGESe2skQkUja4y8EMSBo__VS`, 9 imágenes). El otro carrusel de Flutter (`¿Flutter o nativo?`, ángulo de tokens) ya salió el **2026-12-09** (6,664 impresiones, 42 likes, 1 comentario, 5,234 vistas API), así que **sí se publican ambos**, separados por 15 días. Sincronizado en Apple Calendar (`Absa.AI`).
+
 ## Pendiente
 
-- [ ] Decidir si se publica este, el del 7-dic o los dos (y en qué orden).
-- [ ] Fecha de publicación y captura de resultados en `raw/blackicelabs/`, anotando si hubo promoción pagada.
+- [x] Decidir si se publica este, el del 7-dic o los dos (y en qué orden) — resuelto: tokens salió el 9-dic y este sale el 24-dic.
+- [ ] Captura de resultados tras el 2026-12-24 en `raw/blackicelabs/`, anotando si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-rust-go-cpp]] · [[fitexe]]

@@ -1,0 +1,171 @@
+YouTube Analytics API v2 + Data API v3 (@Absadev / UCMekkQHCMRVILeMfCD_IkXw). Consultado el 2026-12-22.
+Stats canal al consultar: subs=8410, views=1321514, videos=1003
+Ventana asentada: 2026-11-22 -> 2026-12-19 | Previa: 2026-10-25 -> 2026-11-21
+
+=== SALIDA yt_report.py --period month ===
+*REPORTE — Absalon Garcia*
+Ventana: 2026-11-22 a 2026-12-19 (28 dias)
+Comparada contra: 2026-10-25 a 2026-11-21 (28 dias)
+Cierra 3 dias antes de hoy: las cifras mas recientes aun se revisan.
+
+*1. La racha — que se publico* (§5.1, la palanca #1)
+*13 videos publicados* en 28 dias.
+  · 2026-11-24 — no me gusta usar /compact — 36 v, +0/-0 subs, 0 coment.
+  · 2026-11-26 — supabase vs firebase en 20 segundos — 130 v, +1/-0 subs, 0 coment.
+  · 2026-11-28 — Le quité la seguridad a la app de mi boda #cr — 95 v, +0/-0 subs, 0 coment.
+  · 2026-11-30 — Mi app avisa sola cuando vence una membresía  — 67 v, +0/-0 subs, 0 coment.
+  · 2026-12-02 — Tu cliente prueba tu app sin subirla a la Pla — 212 v, +1/-0 subs, 0 coment.
+  · 2026-12-03 — Desde que hay IA, ya no sé qué enseñar — 616 v, +0/-0 subs, 1 coment.
+  · 2026-12-06 — Mi app en producción cuesta $0 al mes (Supaba — 353 v, +0/-0 subs, 0 coment.
+  · 2026-12-07 — Mi error al empezar con Firebase #cruisingint — 163 v, +0/-0 subs, 0 coment.
+  · 2026-12-08 — Siendo freelancer, teniendo mi trabajo, y ace — 934 v, +0/-0 subs, 0 coment.
+  · 2026-12-12 — En iOS si o si tienes que pagar para probar e — 522 v, +0/-0 subs, 0 coment.
+  · 2026-12-12 — Que servicios de Firebase uso yo? — 203 v, +0/-0 subs, 0 coment.
+  · 2026-12-15 — 2026 estuvo lleno de humo en IA, pero tres ca — 609 v, +3/-0 subs, 0 coment.
+  · 2026-12-18 — El paper Freehand (Microsoft Research) le da  — 518 v, +0/-0 subs, 0 coment.
+  10 de 13 no ganaron ni un suscriptor.
+
+*2. Meta: 10.000 subs* (el marcador, no el premio — §3)
+Subs actuales: 8.410 — faltan 1.590
+En el periodo: +506 / -54 = *+452 neto*
+*A este ritmo: ~3 meses.*
+
+*SPV: 1.25 subs netos por cada 1.000 vistas*
+Referencias del propio canal (§6) — el mas cercano es *Absadev 2026-07-28*:
+  · Absadev 2026-07-16: 1.78
+  · Absadev 2026-07-28: 1.67  <-- aqui
+  · absa.garcia 28d a 2026-07-21: 0.11
+Vistas necesarias para 10k a esta conversion: ~1.269.509
+
+*3. El embudo AARRR* (§4 — el diagnostico ya hecho)
+Acquisition — vistas: 360.892 (+2400% vs. periodo anterior)
+*Activation — comentarios: 1* (-83% vs. periodo anterior)  ← la fuga diagnosticada, y lo unico que el se controla (§5.2)
+Retention — subs netos: +452  ← el muro (§4)
+Referral — shares: 6
+Likes: 82
+
+Minutos vistos: 27.716 · duracion media 0m 25s (103.0% del video)
+
+*4. De donde vienen las vistas*
+*Sugeridos: 0.0%* — si sube, el algoritmo te distribuye (§5.4)
+*Browse: 0.1%* (-92% vs. periodo anterior)
+Sugeridos + Browse combinado: 0.2% (-97% vs. periodo anterior)
+*Busqueda: 3.9%* — el unico trafico que se acumula (§5.5)
+  · Feed de Shorts: 345.412 (96%)
+  · Busqueda YouTube: 14.107 (4%)
+  · Feed / Suscripciones: 549 (0%)
+  · Pagina del canal: 269 (0%)
+  · EXT_URL: 170 (0%)
+  · Notificaciones: 137 (0%)
+
+*5. Nuevos vs recurrentes*
+  · No suscritos: 350.736 (97%)
+  · Suscritos: 10.156 (3%)
+
+*6. Videos comparados a la misma edad* (§7)
+Primeros 14 dias de cada uno, por SPV. Comparar vistas de por vida seria ordenar por fecha de publicacion disfrazado.
+  · supabase vs firebase en 20 segundos — 54 vistas, 18.52 SPV, 0 coment.
+  · Tu cliente prueba tu app sin subirla a la Pla — 72 vistas, 13.89 SPV, 0 coment.
+  · Lo que nadie te dice sobre aceptar código de  — 117 vistas, 8.55 SPV, 0 coment.
+  · ¿El lugar perfecto para trabajar a distancia  — 230 vistas, 4.35 SPV, 0 coment.
+  · ¿Contratarías a un programador junior hoy? — 1.270 vistas, 3.15 SPV, 0 coment.
+  · Un junior no necesita aprender a programar si — 759 vistas, 2.64 SPV, 0 coment.
+  · ¿$20 de IA al mes te alcanzan para programar? — 789 vistas, 1.27 SPV, 0 coment.
+  · Así se ve un día mío — 1.055 vistas, 0.95 SPV, 0 coment.
+
+Aun no juzgables (7), ventana incompleta:
+  · Certificación Claude Developer: me da miedo n — evaluable el 2027-01-07
+  · El paper Freehand (Microsoft Research) le da  — evaluable el 2027-01-03
+  · 2026 estuvo lleno de humo en IA, pero tres ca — evaluable el 2026-12-31
+  · Que servicios de Firebase uso yo? — evaluable el 2026-12-28
+
+*6. Empaquetado — impresiones y CTR* (§5.8)
+No disponible.
+
+*NO DISPONIBLE* — huecos en el argumento, no valores neutros
+  · impresiones y CTR no los expone la API de Analytics. Leelos a mano en YouTube Studio -> Contenido -> [video] -> Alcance. Sin ellos la pregunta de empaquetado queda SIN RESPONDER, no resuelta.
+
+_Todo lo anterior es capa HECHO. El diagnostico, que serie alimentar (§9) y el write-back al second brain (§10) se escriben aparte. Antes de recomendar: contrastalo con lo que el ha dicho que quiere hacer (§7)._
+
+=== DESGLOSE POR creatorContentType ===
+Columnas: [type, views, estimatedMinutesWatched, subscribersGained, subscribersLost, likes, comments, shares]
+28d:  [['creatorContentTypeUnspecified', 0, 0, 490, 54, 0, 0, 0], ['liveStream', 2, 1, 0, 0, 0, 0, 0], ['shorts', 5141, 832, 7, 0, 86, 1, 4], ['videoOnDemand', 1137, 1396, 9, 0, -5, 0, 2], ['posts', 354667, 25490, 0, 0, 1, 0, 0]]
+prev: [['creatorContentTypeUnspecified', 0, 0, 38, 23, 0, 0, 0], ['liveStream', 1, 0, 0, 0, -1, 0, 0], ['shorts', 8312, 1226, 6, 0, 94, 6, 2], ['videoOnDemand', 1792, 2518, 1, 0, 12, 0, 8], ['posts', 4330, 346, 0, 0, 0, 0, 0]]
+
+=== FUENTES DE TRAFICO POR TIPO (vistas, min) ===
+posts:  [['SHORTS', 341512, 24951], ['YT_SEARCH', 12925, 496], ['EXT_URL', 117, 34], ['YT_CHANNEL', 41, 2], ['SOUND_PAGE', 8, 0], ['YT_OTHER_PAGE', 6, 0], ['HASHTAGS', 2, 0], ['NO_LINK_OTHER', 0, 0]]
+shorts: [['SHORTS', 3900, 575], ['YT_SEARCH', 720, 134], ['SUBSCRIBER', 142, 16], ['NOTIFICATION', 137, 53], ['YT_CHANNEL', 118, 21], ['YT_OTHER_PAGE', 99, 22], ['EXT_URL', 21, 8], ['SOUND_PAGE', 4, 0], ['NO_LINK_OTHER', 0, 0]]
+vod:    [['YT_SEARCH', 462, 485], ['SUBSCRIBER', 407, 288], ['YT_CHANNEL', 108, 190], ['NO_LINK_OTHER', 53, 170], ['PLAYLIST', 36, 80], ['EXT_URL', 32, 62], ['RELATED_VIDEO', 30, 79], ['YT_OTHER_PAGE', 8, 34], ['SHORTS_CONTENT_LINKS', 2, 4]]
+
+=== PAISES (vistas, subs+, subs-) ===
+[['ES', 115555, 24, 0], ['MX', 51398, 0, 0], ['AR', 48111, 10, 0], ['CO', 34571, 0, 0], ['CL', 21818, 0, 0], ['PE', 17288, 0, 0], ['US', 14662, 0, 0], ['VE', 5307, 0, 0], ['EC', 5067, 0, 0], ['CR', 3423, 0, 0], ['UY', 3269, 0, 0], ['DO', 3102, 0, 0], ['BO', 2505, 0, 0], ['GT', 2360, 0, 0], ['CU', 1674, 0, 0]]
+
+=== CURVA DIARIA (dia, vistas, min, subs+, subs-) ===
+  ['2026-11-22', 1292, 154, 4, 1]
+  ['2026-11-23', 1046, 160, 3, 0]
+  ['2026-11-24', 709, 111, 2, 0]
+  ['2026-11-25', 778, 136, 6, 0]
+  ['2026-11-26', 1076, 144, 5, 0]
+  ['2026-11-27', 1792, 183, 6, 2]
+  ['2026-11-28', 3314, 354, 9, 0]
+  ['2026-11-29', 6343, 495, 13, 1]
+  ['2026-11-30', 3080, 256, 3, 0]
+  ['2026-12-01', 5612, 415, 10, 0]
+  ['2026-12-02', 4827, 337, 11, 1]
+  ['2026-12-03', 7936, 674, 15, 0]
+  ['2026-12-04', 5291, 466, 15, 0]
+  ['2026-12-05', 9436, 785, 19, 2]
+  ['2026-12-06', 15200, 1173, 39, 3]
+  ['2026-12-07', 10046, 957, 25, 1]
+  ['2026-12-08', 23728, 1798, 42, 2]
+  ['2026-12-09', 14059, 1016, 15, 4]
+  ['2026-12-10', 16693, 1247, 27, 7]
+  ['2026-12-11', 21843, 1572, 31, 5]
+  ['2026-12-12', 35550, 2492, 39, 5]
+  ['2026-12-13', 21430, 1765, 28, 7]
+  ['2026-12-14', 30510, 2184, 28, 0]
+  ['2026-12-15', 31631, 2140, 28, 5]
+  ['2026-12-16', 29226, 1958, 24, 4]
+  ['2026-12-17', 21883, 1908, 26, 3]
+  ['2026-12-18', 21843, 1624, 23, 0]
+  ['2026-12-19', 14718, 1199, 10, 1]
+
+=== POSTS EN VENTANA (38) ===
+  [gCDnt-Ikxe4] vistas=92179 min=6111 likes_api=1 com_api=0 sub+=0 | 10 repos de GitHub que son pura genialidad 🤯 Una PC dentro de tu navegador, Wikipedia sin internet,
+  [QEZBSQuw_Tc] vistas=25139 min=1792 likes_api=0 com_api=0 sub+=0 | Parte 1/3 · 27 trucos de Claude Code 🤯 Empieza por estos 9: lo básico para no gastar de más ni perde
+  [bCqT1NSH8bg] vistas=24860 min=1347 likes_api=0 com_api=0 sub+=0 | AWS sin saber AWS 🤯 Este kit oficial hace que tu agente de IA haga la chamba por ti. Claude Code, Cu
+  [LcogV3YvKFk] vistas=21971 min=2407 likes_api=0 com_api=0 sub+=0 | ¿Solo van a sobrevivir Rust, Go y C++? 🤯 Hay quien dice que la IA va a enterrar a Python, JavaScript
+  [XF0zPgJOh5o] vistas=20065 min=1338 likes_api=0 com_api=0 sub+=0 | Tu IA ya no solo responde 🤯 Estos MCP le dan manos: manda SMS desde tu teléfono, diseña circuitos, a
+  [fyj7R1PWrZ8] vistas=20020 min=1310 likes_api=0 com_api=0 sub+=0 | Anthropic dejó de construir agentes 🤯 Ahora le enseña a su IA con "skills": recetas que siguen tu fo
+  [9zYFCcoTqy4] vistas=18932 min=868 likes_api=0 com_api=0 sub+=0 | La IA ya arma un design system en 20 minutos… o eso dicen 🤯 Lo que arma es un kit de botones. Lo dif
+  [FdNZmjiLn3s] vistas=17794 min=1149 likes_api=0 com_api=0 sub+=0 | Tu IA escribe 335 líneas para un calendario que el navegador ya trae 🤯 Ponytail la hace pensar como
+  [5s20HTK0v-I] vistas=16638 min=1073 likes_api=0 com_api=0 sub+=0 | Parte 3/3 · Claude Code nivel pro 🤯 Sesiones en paralelo, tareas en automático, control desde tu cel
+  [S-6jIh0B4oU] vistas=15290 min=920 likes_api=0 com_api=0 sub+=0 | Parte 2/3 · Ya sabes lo básico de Claude Code. Ahora acelera ⚡ Subagentes, skills, hooks y 6 trucos
+  [xw7Sz0S0JfQ] vistas=13958 min=1430 likes_api=0 com_api=0 sub+=0 | ¿La IA va a acabar con las apps nativas? 🤯 No. Pero va a cambiar cómo las haces: 4 predicciones para
+  [uN5wKbjoJKQ] vistas=10754 min=596 likes_api=0 com_api=0 sub+=0 | AWS acaba de relanzar Amplify 🚀  Hosting + PostgreSQL + auth + Data API en un solo servicio, desde $
+  [IZYnjCPRFG4] vistas=8651 min=490 likes_api=0 com_api=0 sub+=0 | ¿No sabes usar Excel? No hace falta 🤯 Claude ahora crea hojas de cálculo, pizarras y dashboards por
+  [yCZ1Np9DzOs] vistas=5234 min=397 likes_api=0 com_api=0 sub+=0 | ¿Flutter o nativo? 🤯 Si eres solo dev y le pagas a Claude, la respuesta también se mide en tokens. U
+  [3AdotzDd9CY] vistas=5150 min=515 likes_api=0 com_api=0 sub+=0 | ¿La IA ya programa por ti? 🤯 Diseñar, coordinar agentes y revisar código también se puede automatiza
+  [EbI8AUEt34I] vistas=4689 min=666 likes_api=0 com_api=0 sub+=0 | Si cualquiera puede hacer software con IA, ¿qué le queda a una startup? 🤯 Los 4 fosos que la IA no c
+  [yvEstd6jqJE] vistas=4624 min=353 likes_api=0 com_api=0 sub+=0 | 8 repos de GitHub que hacen por ti la parte aburrida del trabajo 🤯 PDFs a texto, juntas transcritas,
+  [-YSAEUI-YZE] vistas=3969 min=286 likes_api=0 com_api=0 sub+=0 | Flutter se siente más rápido en iPhone 🤯 La 3.50 le quita un frame de retraso a cada toque. Flutter
+  [pZJxyszu4Rk] vistas=3610 min=298 likes_api=0 com_api=0 sub+=0 | ¿Le tienes miedo a la terminal? No hace falta 🤯 15 herramientas que reemplazan Postman, Docker Deskt
+  [3sjbOgJhyfY] vistas=3385 min=421 likes_api=0 com_api=0 sub+=0 | ¿La IA reemplaza al front-end en 2030? 🤯 Hay quien dice 2027. Lo que dicen Stanford, el gobierno de
+  [Iwj0wKlWMyw] vistas=3147 min=336 likes_api=0 com_api=0 sub+=0 | ¿Tu agente mejoró o solo se siente mejor? 🤔 Así lo mides con evals. La plantilla está en la slide 8,
+  [msZQVH-nb-g] vistas=3093 min=254 likes_api=0 com_api=0 sub+=0 | 10 habilidades para antes de 2027 🤯 Y dónde aprender casi todas gratis: IA, automatización, datos, s
+  [dnMkujIsuH4] vistas=3051 min=301 likes_api=0 com_api=0 sub+=0 | No necesitas programar para que la IA te dé ventaja, 5 habilidades para tener antes de 2027, y un pl
+  [x90tLGg1jEU] vistas=2498 min=248 likes_api=0 com_api=0 sub+=0 | Un dev, solo, hizo $602K en un año con una app de hábitos 🤯 Hecha en Flutter. Casi la reescribe en n
+  [mQa7kxBqJRw] vistas=2485 min=273 likes_api=0 com_api=0 sub+=0 | Te ofrecieron "sociedad" por tu código y suena bonito… hasta que lees la letra chiquita 👀  Si no hay
+  [vWieb8nLhpU] vistas=1398 min=123 likes_api=0 com_api=0 sub+=0 | iOS 27.3 ya salió 🤯 Siri por fin hace cosas dentro de tus apps… pero ahora tiene límite diario. Salu
+  [xdjpa_bARcc] vistas=399 min=37 likes_api=0 com_api=0 sub+=0 | Una IA que oye drones en medio del bosque, sin internet y sin enchufe 🤯 Corre en un chip del tamaño
+  [lbmeje-hvR8] vistas=310 min=16 likes_api=0 com_api=0 sub+=0 | Tu app funciona, pero se ve de plantilla 🤯 Nano Banana 3, el nuevo modelo de imágenes de Google, le
+  [PBNdXHY_7M8] vistas=296 min=34 likes_api=0 com_api=0 sub+=0 | Los tutoriales te enseñan a copiar código. Estos 15 libros te enseñan a entenderlo 📚 De cero a siste
+  [46GjI43wN5c] vistas=266 min=19 likes_api=0 com_api=0 sub+=0 | ¿Claude Duet o Muse? 🤯 Dos agentes de IA que trabajan por ti aunque cierres la app: uno para tu trab
+  [15teNteugIM] vistas=262 min=34 likes_api=0 com_api=0 sub+=0 | ¿$10K al mes con una app de iOS? 🤯 La cuenta real, el stack que usaría hoy (SwiftUI + SwiftData + Sw
+  [6iSH-L0Hx5E] vistas=159 min=11 likes_api=0 com_api=0 sub+=0 | Deja de usar Claude como Google 🤯 Los que le sacan jugo no escriben mejores prompts: lo dirigen como
+  [deui64OLUzU] vistas=146 min=4 likes_api=0 com_api=0 sub+=0 | Daniel y yo publicamos molten_glass, un paquete que trae el vidrio de iOS 26 a Flutter con una sola
+  [k4vAYsNW62c] vistas=128 min=7 likes_api=0 com_api=0 sub+=0 | Tu app web en AWS sin saber AWS 🤯 Tu agente de IA arma la infraestructura y la pipeline para que cad
+  [25XjPNlgz0I] vistas=90 min=6 likes_api=0 com_api=0 sub+=0 | Apps sin saber programar apps. Este kit oficial hace que tu agente de IA construya la app por ti. Cl
+  [PoXUNXDhSTE] vistas=15 min=1 likes_api=0 com_api=0 sub+=0 | TQM FLUTTER, mi primer app que vendí fue en Flutter que recuerdos 🥹
+  [eahNFjD46ZU] vistas=10 min=1 likes_api=0 com_api=0 sub+=0 | Almuerzo de fin de año con mi equipo de trabajo
+  [VZp6Fv6rp6I] vistas=2 min=0 likes_api=0 com_api=0 sub+=0 | Anthropic, la empresa detrás de Claude, sale hoy a bolsa con una valuación de $1.5 billones… y no, n

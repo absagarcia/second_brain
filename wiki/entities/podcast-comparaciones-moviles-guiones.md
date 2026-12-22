@@ -3,8 +3,12 @@ title: "Podcast — Comparaciones móviles A–F (guiones de grabación)"
 type: entity
 domain: [blackicelabs, fitexe, swe]
 created: 2026-10-07
-updated: 2026-10-15
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md (Ask Studio / Gemini, 28d al 21-dic: Flutter vs RN 2026 lidera horas largas; sugiere ángulo de mantenimiento con IA)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: low
   - path: ~/Documents/Proyects/app_fitexe (repo: pubspec, documentation/, openspec/, git log; revisado el 2026-10-07)
     fact_date: 2026-09-22
     ingest_date: 2026-10-07
@@ -96,7 +100,7 @@ tiendas.
 |---|---|---|
 | C | Supabase vs Firebase para Flutter: por qué mi app usa los dos | la consulta va al inicio |
 | E | ¿Aprender Swift si ya sabes Flutter? Flutter vs SwiftUI con una app real | pregunta de búsqueda + credencial |
-| A | Flutter vs React Native 2027: lo que aprendí con una app en producción | repite la consulta con año que ya funciona; sale en enero, cuando se busca "2027" |
+| A | Flutter vs React Native 2027: lo que aprendí con una app en producción | repite la consulta con año que ya funciona; sale en enero, cuando se busca "2027". **Actualización 2026-12-22 (Gemini):** *Flutter vs RN 2026* (`KqK1rMaZxQQ`) sigue liderando el tiempo largo del canal (6.3 h / 279 vistas); sumar ángulo de **mantenimiento con IA y gasto en tokens** (ver [[estrategia-contenido-absadev]]) |
 | B | Flutter web vs React: por qué mi portal no está en Flutter | sin cambio |
 | D | Stripe vs pagos in-app: cómo cobrar suscripciones en tu app Flutter | sin cambio de fondo |
 | F | Riverpod vs Bloc en Flutter: cuál usar en una app real | sin cambio; sigue siendo condicional |

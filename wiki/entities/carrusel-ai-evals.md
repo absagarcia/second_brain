@@ -3,8 +3,12 @@ title: "Carrusel @absa.ai — ¿No sabes nada de evals? No hace falta."
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-ai-evals-full-course-2026-12-06.pdf
     fact_date: 2026-12-06
     ingest_date: 2026-12-17
@@ -77,9 +81,13 @@ se puso porque no consta que se haya hecho.
 #ia #inteligenciaartificial #ClaudeCode
 ```
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el domingo 2026-12-20** (no el 18-dic planeado arriba; ID `Ugkx-QlBAdCak1Mz5MtNMxNgOTlMK7E0GMGF`).
+- **Primeras cifras (al 21-dic, ventana incompleta):** **2,850 impresiones**, **35 me gusta** (0.8% tasa de like en Modo Avanzado) y **0 comentarios**. Reevaluar a los 7 días (~27-dic). Nota: en Studio existe además un post anterior sobre evals (*"¿Tu agente mejoró o solo se siente mejor?"*, 3,664 impr., 35 likes).
+
 ## Pendiente
 
-- Publicar y, a las 48 h y a los 7 días, registrar guardados, shares, vistas y seguidores nuevos
-  (TikTok) y likes e impresiones (YouTube Posts). Anotar si hubo promoción pagada.
+- A los 7 días (~27-dic), registrar guardados, shares, vistas y seguidores nuevos (TikTok) y likes/impresiones asentados (YouTube Posts). Anotar si hubo promoción pagada.
 - Es el primer carrusel pensado explícitamente para guardados: compararlo en **guardados / vistas** contra
   los de herramienta.

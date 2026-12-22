@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — App de iOS de $10K al mes"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-app-ios-10k-2027-2026-11-17.md
     fact_date: 2026-11-17
     ingest_date: 2026-12-03
@@ -62,10 +70,14 @@ el de AWS). Cambian el tema y el tipo de gancho a la vez, así que un resultado 
 a uno solo de los dos. Se compara contra [[carrusel-claude-code-27-trucos]], [[carrusel-mcp-nuevos]] y el
 resto en [[estrategia-contenido-absadev]].
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el viernes 2026-12-04** (ID `UgkxPAvZmNkWboTubtdPCCCc2WQc1XWYAJCH`), un día después de [[carrusel-ios-2030]].
+- **Métricas (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** **914 impresiones**, **262 vistas** (API), **17 me gusta** (**1.1% tasa de like**, alta pese al alcance bajo) y **0 comentarios**. Quedó muy por debajo de `iOS 2030` en distribución.
+
 ## Pendiente
 
-- [ ] Publicar el jueves 4-dic-2026.
-- [ ] Captura de resultados (TikTok: vistas, guardados, shares, seguidores; YouTube: likes e impresiones)
-  en `raw/blackicelabs/`, y si hubo promoción pagada.
+- [x] Publicado el 2026-12-04 y resultados de YouTube Posts capturados.
+- [ ] Datos de TikTok/Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-claude-code-27-trucos]]

@@ -3,8 +3,12 @@ title: "Carrusel @absa.ai — Nano Banana 3 para los assets de tu app"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-nano-banana-3-product-designers-2026-12-09.md
     fact_date: 2026-12-09
     ingest_date: 2026-12-10
@@ -70,10 +74,14 @@ Tu app funciona, pero se ve de plantilla 🤯 Nano Banana 3, el nuevo modelo de 
 #nanobanana #ClaudeCode #ia
 ```
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el sábado 2026-12-19** (ID `UgkxbJjXBf4Em-7cDWeei48FFJtzHeIhUOqc`).
+- **Primeras cifras (al 21-dic, ventana incompleta de ~2 días):** **2,651 impresiones**, **41 me gusta** (35 en Modo Avanzado al 21-dic, **0.8% tasa de like**) y **0 comentarios**. Reevaluar a los 7 días (~26-dic).
+
 ## Pendiente
 
-- [ ] Correr una vez los 3 comandos de la slide 7 y generar un empty state real antes de publicar (la CLI es beta).
-- [ ] Si se usa en FitExe ([[fitexe]]), una línea propia en "Pruébalo", solo si el usuario lo confirma.
-- [ ] Fecha de publicación y captura de resultados en `raw/blackicelabs/`, y anotar si hubo promoción pagada.
+- [x] Fecha de publicación confirmada: 2026-12-19.
+- [ ] A los 7 días (~26-dic): capturar resultados asentados en YouTube Posts, TikTok e Instagram y anotar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-skills-no-agentes]] · [[carrusel-github-8-repos-aburrido]]

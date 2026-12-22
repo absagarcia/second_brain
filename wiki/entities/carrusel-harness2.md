@@ -3,8 +3,12 @@ title: "Carrusel @absa.ai — ¿No sabes qué es un harness? No hace falta. (Har
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-recursive-agent-harness2-2026-11-15.pdf
     fact_date: 2026-11-15
     ingest_date: 2026-12-17
@@ -80,9 +84,13 @@ Si le va distinto a [[carrusel-skills-no-agentes]], que usa la misma paleta, la 
 riesgo de alcance prestado es alto: es una novedad técnica, y la palabra "harness" puede no enganchar a
 quien no es dev.
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el lunes 2026-12-21** (dos días después del 19-dic planeado arriba; ID `Ugkx5_-hz0QOChNkdUJbGPFaGzMOThk1Aq_O`), el mismo día que [[carrusel-certificacion-claude-developer]].
+- **Primeras cifras (24 h, ventana incompleta):** **1,080 impresiones**, **30 me gusta** (0.8% tasa de like al 21-dic) y **0 comentarios**. Reevaluar a los 7 días (~28-dic).
+
 ## Pendiente
 
-- [ ] Después del 2026-12-19: captura de resultados (vistas, guardados, shares, seguidores en TikTok; likes e
-  impresiones en YouTube) en `raw/blackicelabs/`, y anotar si hubo promoción pagada.
+- [ ] A los 7 días (~28-dic): captura de resultados asentados (TikTok + YouTube Posts) en `raw/blackicelabs/`, y anotar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-skills-no-agentes]] · [[carrusel-ai-evals]] · [[carrusel-ios-27-3]]

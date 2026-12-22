@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — 8 repos de GitHub para lo aburrido del trabajo"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, ventana 2026-11-22 → 2026-12-19)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-8-repos-github-tareas-aburridas-2026-12-04.md
     fact_date: 2026-12-04
     ingest_date: 2026-12-10
@@ -56,10 +64,14 @@ Es el segundo carrusel de lista de repos de GitHub, con la misma plantilla y la 
 que comparar los dos dice algo sobre qué ángulo de lista engancha más. Tampoco tiene noticia detrás.
 Contexto: [[estrategia-contenido-absadev]].
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el martes 2026-12-15** (ID `Ugkx-FtsKHhWtcyzxTaNbIN61vEbF5rN_5mD`).
+- **Métricas (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** **7,067 impresiones**, **4,624 vistas** (API), **70 me gusta** (69 en 28d; **0.7% tasa de like**, casi el doble que [[carrusel-github-10-repos]]) y **0 comentarios**. Con 9 días menos de ventana que `10 repos`, tuvo ~10× menos alcance inicial pero mayor tasa de interacción.
+
 ## Pendiente
 
-- [ ] Fecha de publicación.
-- [ ] Correr una vez el comando de MarkItDown de la slide 9 antes de publicar.
-- [ ] Captura de resultados (TikTok, Instagram, YouTube Posts) en `raw/blackicelabs/`, y si hubo promoción pagada.
+- [x] Fecha de publicación confirmada: 2026-12-15.
+- [ ] Datos de TikTok/Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-github-10-repos]] · [[carrusel-skills-no-agentes]]

@@ -3,8 +3,20 @@ title: Estrategia de contenido — Absadev
 type: concept
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-12-21
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (yt_report.py + desglose por tipo vía YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones — 13 programadas + 37 publicadas — y Estadísticas → Publicaciones 24-nov → 21-dic)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md (Ask Studio / Gemini de YouTube Studio, "últimos 28 días" al 2026-12-21)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: low   # interpretación y recomendaciones generadas por IA de la plataforma; las cifras globales cuadran con la API del 21-dic
   - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, ventana 2026-11-21 → 2026-12-18)
     fact_date: 2026-12-18
     ingest_date: 2026-12-21
@@ -98,8 +110,8 @@ sources:
 # Estrategia de contenido — Absadev
 
 Working content strategy (v1) for [[absadev]]. **Long-lived** relative to
-the stats snapshot on the entity page, but still a *hypothesis to be
-tested*, not a proven playbook. Confidence is `medium` on purpose: revisit
+the stats snapshot on the entity page, but still a _hypothesis to be
+tested_, not a proven playbook. Confidence is `medium` on purpose: revisit
 and update as real results come in.
 
 ## Constraints locked with the user (2026-07-16)
@@ -116,7 +128,7 @@ Not talent, not the algorithm. Two things, in his own words:
 
 1. **"Nunca he sido consistente" (9 years).** This is the #1 lever.
    Consistency is the single common denominator of creators who break out.
-   Everything below is designed to be *small enough to actually sustain*
+   Everything below is designed to be _small enough to actually sustain_
    rather than impressive-but-abandoned.
 2. **Conversation, not reach.** 1 comment in 60 days on TikTok despite
    34.5K views. The content doesn't invite reply. His own instinct
@@ -125,15 +137,16 @@ Not talent, not the algorithm. Two things, in his own words:
 
 > **Two book lenses from the 2026-07-23 ingest** (outside frames, not claims
 > the user has adopted them):
+>
 > - **[[la-guerra-del-arte]]** gives the cleanest name for lever #1: the
->   9-year "nunca he sido consistente" *is* Pressfield's **Resistencia**, and
+>   9-year "nunca he sido consistente" _is_ Pressfield's **Resistencia**, and
 >   his prescription is exactly the strategy's — the professional shows up and
 >   keeps working regardless of mood. Reinforces framing consistency as
 >   identity ([[four-laws-of-behavior-change]]), not motivation.
 > - **[[career-capital-craftsman-mindset]]** (Cal Newport) is the frame the
 >   positioning already uses implicitly: "Camino a AI Engineer" / "sobrevivir
 >   la chamba gringa" is career-capital content, and the craftsman mindset —
->   *get so good they can't ignore you* — restates the strategy's own
+>   _get so good they can't ignore you_ — restates the strategy's own
 >   retention-not-reach conclusion (from [[aarrr-growth-metrics]]).
 
 ## The monetization/community tension (named, not hidden)
@@ -151,18 +164,18 @@ also removes the burnout of chasing a number he can't control.
 > path**, with **mobile apps (Flutter/Swift) as his happy place** — and
 > **comparisons as his signature format.**
 
-Flutter tutorials are a commodity. *"How it really is to work in English
-as a Latino dev — the anecdotes, impostor moments, the real tiredness"* is
+Flutter tutorials are a commodity. _"How it really is to work in English
+as a Latino dev — the anecdotes, impostor moments, the real tiredness"_ is
 rare and community-generating. His bio already says "Documentando mi camino
 de Dev a AI Engineer" — the strategy is to actually exploit it.
 
 ## Content pillars
 
 1. **🇺🇸 Anécdotas del trabajo gringo** — English at work, presenting,
-   culture clash, negotiating. *The differentiator; where community lives.*
+   culture clash, negotiating. _The differentiator; where community lives._
 2. **⚖️ Comparaciones** — his zone of genius AND a proven performer
    (Flutter vs React Native was top-3 by views and the video that felt
-   most *him*). "¿Swift vale la pena en 2026?", stack showdowns, etc.
+   most _him_). "¿Swift vale la pena en 2026?", stack showdowns, etc.
    (Fits this wiki's own `comparisons/` instinct — comparison is his form.)
 3. **📱 Apps móviles / aprendiendo Swift en público** — learning-in-public,
    showing the process, not posing as an expert.
@@ -172,7 +185,7 @@ de Dev a AI Engineer" — the strategy is to actually exploit it.
 ## Three immediate corrections
 
 1. **Kill off-niche content** on the dev channel (e.g. the soccer/Argentina
-   video). It breaks the topic signal and costs reach on *everything* else.
+   video). It breaks the topic signal and costs reach on _everything_ else.
 2. **Engineer for comments.** Every short ends with a direct question or a
    mild hot-take that demands a reply. Then **answer every comment.**
 3. **Change the metric watched.** Stop tracking views (frustrating,
@@ -197,19 +210,19 @@ the 9-year inconsistency).
 
 1. **"Flutter vs React Native en 2026"** (proven anchor — was top-3 by
    views). Postura: RN gana en conseguir chamba, Flutter gana en disfrutar
-   programando. Cierre: *"¿Tú por cuál te vas: chamba o gusto?"*
+   programando. Cierre: _"¿Tú por cuál te vas: chamba o gusto?"_
 2. **"Amo Flutter y aun así voy a aprender Swift"** (personal / learning in
    public). Postura: Flutter resuelve el 90% multiplataforma pero no
    entiendes iOS de verdad sin tocar nativo. Cierre pide consejo a la
-   comunidad (comment magnet): *"¿Ya sabes Swift? Dime UNA cosa que ojalá
-   te hubieran dicho antes."*
+   comunidad (comment magnet): _"¿Ya sabes Swift? Dime UNA cosa que ojalá
+   te hubieran dicho antes."_
 3. **"Lo que aprendí presentando en inglés con gringos"** (differentiator —
-   his unique lane). Anécdota real, en sus palabras: *"el mexicano le pone
-   mucha salsa a sus tacos"* — los latinos le ponen choro/rodeo/"con
+   his unique lane). Anécdota real, en sus palabras: _"el mexicano le pone
+   mucha salsa a sus tacos"_ — los latinos le ponen choro/rodeo/"con
    permiso" formal; con gringos eso se lee como inseguridad. El shift que
    hizo: ir directo (resultado primero, sin choro), no pedir permiso de
    más, y entender que **valoran que ENTREGUES, no que calientes la silla
-   10 horas.** Cierre: *"¿cuál fue su choque cultural más fuerte?"* This
+   10 horas.** Cierre: _"¿cuál fue su choque cultural más fuerte?"_ This
    anecdote is a reusable content seed for the "trabajo gringo" pillar,
    not just this one video.
 
@@ -227,17 +240,17 @@ the next batch, not this one's numbers.**
 Mapping [[aarrr-growth-metrics]] onto the channel using the [[absadev]]
 2026-07-16 baseline:
 
-| Stage | Channel | State |
-|---|---|---|
-| Acquisition | 34.5K TikTok views, 3.9K YT | ✅ not the problem |
-| Activation | 1 comment / 60 days | ⚠️ leaking |
-| Retention | +7 subs on 34.5K views | 🔴 **where it all falls out** |
-| Referral | 147 shares | ✅ healthy |
-| Revenue | $33/mo | later |
+| Stage       | Channel                     | State                         |
+| ----------- | --------------------------- | ----------------------------- |
+| Acquisition | 34.5K TikTok views, 3.9K YT | ✅ not the problem            |
+| Activation  | 1 comment / 60 days         | ⚠️ leaking                    |
+| Retention   | +7 subs on 34.5K views      | 🔴 **where it all falls out** |
+| Referral    | 147 shares                  | ✅ healthy                    |
+| Revenue     | $33/mo                      | later                         |
 
 **Conclusion: 10k subs is a retention problem.** 9 years of feeding the top
 of the funnel while losing everyone at stage 3. Nobody subscribes to a
-video — they subscribe to *there being a next one*. Hence named, numbered
+video — they subscribe to _there being a next one_. Hence named, numbered
 series as the core mechanism. Math check: 7,856 → 10,000 needs ~2,144 subs;
 at +7/28 days that's 25 years, so this requires a step change, not
 optimization. Realistic horizon with sustained consistency: 6-12 months.
@@ -253,32 +266,32 @@ only "Please wait…"):
   loop, **question-titles** ("¿Qué es el event loop????"), and an
   **employability-over-tutorials** topic strategy (LinkedIn, interviews,
   remote work).
-- **@pikacodes** — *(first pass 2026-07-21 was thin; expanded below on
-  2026-07-21 with a second search round)* **Ale Thomas** — 197K TikTok /
+- **@pikacodes** — _(first pass 2026-07-21 was thin; expanded below on
+  2026-07-21 with a second search round)_ **Ale Thomas** — 197K TikTok /
   5.7M likes, 332K Instagram, 20K Threads. **Mexican, grew up in Mexico,
   now based in NYC.** Industrial Engineer → self-taught developer, **no CS
   degree**. Developer Advocate + Web Developer at Kubeshop. Pillars:
   tech, **"coding for fun"** (known for CSS art), and **"AI for
-  productivity"**. Confirmed videos: *"how I became a software engineer
-  🤍🍵"*, *"Empowering Women in Tech: Journey of a Software Engineer"*.
-  Identity-themed podcast appearances (*"I didn't know what I was outside
-  of my job"* on DEV; *"Diversity Dialogues in Tech"* on CodeNewbie).
+  productivity"**. Confirmed videos: _"how I became a software engineer
+  🤍🍵"_, _"Empowering Women in Tech: Journey of a Software Engineer"_.
+  Identity-themed podcast appearances (_"I didn't know what I was outside
+  of my job"_ on DEV; _"Diversity Dialogues in Tech"_ on CodeNewbie).
   Runs a **separate Spanish account @pikacodea**.
 
 ### The devcaress ↔ pikacodes contrast (the key insight)
 
 The two references are **opposites, and that's why both are needed**:
 
-| | @devcaress | @pikacodes |
-|---|---|---|
-| Sells | **Utility** (get the job) | **Identity** (who you are) |
-| Format | Tips, guides, numbered series | Journey, vulnerability, aesthetic |
-| Earns you | **Saves and follows** | **Comments and connection** |
+|           | @devcaress                    | @pikacodes                        |
+| --------- | ----------------------------- | --------------------------------- |
+| Sells     | **Utility** (get the job)     | **Identity** (who you are)        |
+| Format    | Tips, guides, numbered series | Journey, vulnerability, aesthetic |
+| Earns you | **Saves and follows**         | **Comments and connection**       |
 
 Absadev's existing plan (Series 1-4) is almost entirely devcaress-shaped
 (utility/tips). But the diagnosed leak is **Activation/comments (1 in 60
 days)** — and **people comment on feelings, not on tips.** So the
-pikacodes patterns are arguably the *more urgent* fix for this specific
+pikacodes patterns are arguably the _more urgent_ fix for this specific
 funnel, and they're what serve the user's stated goal of
 "comunidad / disfrutarlo". Also note pikacodes is direct proof of the
 path: a Mexican who made it into the US tech scene.
@@ -314,13 +327,13 @@ their life. That layer is Absadev's monopoly and it's lived daily.
    Cómo empecé a programar / primer trabajo / cómo conseguí chamba en
    inglés / el momento en que pensé en rendirme / lo que le diría al
    Absalón de hace 5 años / **9 años haciendo contenido** (see below).
-6. **"Código por gusto"** 🎨 — *coding for fun*, her joy pillar. She has
+6. **"Código por gusto"** 🎨 — _coding for fun_, her joy pillar. She has
    CSS art; he has Flutter ("me mama"). App inútil pero hermosa /
    recrear una UI famosa / animaciones que se ven caras / lo que construyo
    cuando nadie me paga / mi proyecto favorito que nadie usó. **This is
    the series that delivers on the "disfrutarlo" goal**, and it's the
    opposite of the saturated employability content.
-7. **"IA en mi chamba real"** 🤖 — her *AI for productivity* pillar,
+7. **"IA en mi chamba real"** 🤖 — her _AI for productivity_ pillar,
    bridges into [[absadev]]'s "Camino a AI Engineer" positioning. Cómo la
    uso de verdad / qué sí y qué nunca le delego / IA en code review / mi
    setup / el error que cometí confiándome.
@@ -345,11 +358,11 @@ video for him to record this year. Slotted to replace the Sat 2026-08-08
 invented): 9 years since 2017, still under 10k subs → for years he blamed
 the algorithm/saturation → sitting with the real numbers, the answer was
 that he was **never consistent** (3 videos, bad results, frustration,
-disappear two months, repeat) → *"no fracasé porque el contenido fuera
+disappear two months, repeat) → _"no fracasé porque el contenido fuera
 malo; fracasé porque nunca le di tiempo suficiente a nada como para saber
-si funcionaba"* → this month he restarted, recording even without the
-desire → closes by turning it on the viewer: *"¿de verdad fallaste, o
-nunca fuiste constante el tiempo suficiente como para saberlo?"*
+si funcionaba"_ → this month he restarted, recording even without the
+desire → closes by turning it on the viewer: _"¿de verdad fallaste, o
+nunca fuiste constante el tiempo suficiente como para saberlo?"_
 
 **Craft rules that make it work:** vulnerability **with agency**, never
 complaint (a pity-party version would repel). Low energy, no viral-hook
@@ -367,14 +380,14 @@ describes (behavior → belief, via small repeated wins).
 Batch-recorded Sunday 2026-07-26 (~2.5h, 5 videos; the 6th is deliberately
 left live).
 
-| Date | Video | Series |
-|---|---|---|
+| Date      | Video                                                   | Series     |
+| --------- | ------------------------------------------------------- | ---------- |
 | Tue 07-28 | S1E1 — Las 3 frases que te hacen ver inseguro en inglés | 1 (launch) |
-| Thu 07-30 | S2E2 — Una semana con Swift | 2 |
-| Sat 08-01 | S3E2 — ¿Maestría o experiencia? | 3 |
-| Tue 08-04 | S1E2 — Cómo pedir ayuda sin parecer incompetente | 1 |
-| Thu 08-06 | S1E3 — La daily: qué decir en 30 segundos | 1 |
-| Sat 08-08 | "Replying to @…" — best comment of the two weeks | 4 (motor) |
+| Thu 07-30 | S2E2 — Una semana con Swift                             | 2          |
+| Sat 08-01 | S3E2 — ¿Maestría o experiencia?                         | 3          |
+| Tue 08-04 | S1E2 — Cómo pedir ayuda sin parecer incompetente        | 1          |
+| Thu 08-06 | S1E3 — La daily: qué decir en 30 segundos               | 1          |
+| Sat 08-08 | "Replying to @…" — best comment of the two weeks        | 4 (motor)  |
 
 ⚠️ **Hard date:** the Swift follow-up must land Thu 07-30. Ep.1 publishes
 Thu 07-23 and the follow-up's premise is "una semana después" — slipping it
@@ -392,19 +405,19 @@ audience and can funnel into it.
 
 Reported by the user with a screenshot of the YouTube scheduler. **Second
 week programmed** — the streak now spans two consecutive batches, which is
-the real win (per the "protect the next batch" milestone above, this *is*
-the next batch). His own framing: *"no son las mejores ediciones pero
-quiero ir mejorando la disciplina"* — exactly the strategy's ordering
+the real win (per the "protect the next batch" milestone above, this _is_
+the next batch). His own framing: _"no son las mejores ediciones pero
+quiero ir mejorando la disciplina"_ — exactly the strategy's ordering
 (consistency/identity before polish; see [[four-laws-of-behavior-change]]
 and [[la-guerra-del-arte]]).
 
 Actual scheduled videos:
 
-| Date | Title (as published) | Series |
-|---|---|---|
-| Mon 27 jul | "Estoy en la maestría y no sé si te la recomendaría" | 2 (la tesis / maestría) |
-| Wed 29 jul | "Sobrevivir la Chamba Gringa #1: Deja de sonar [inseguro]" — 3 frases | 1 (launch) |
-| Fri 31 jul | "Cómo Sobrevivir la Chamba Gringa #2: Pedir ayuda sin parecer incompetente" | 1 |
+| Date       | Title (as published)                                                        | Series                  |
+| ---------- | --------------------------------------------------------------------------- | ----------------------- |
+| Mon 27 jul | "Estoy en la maestría y no sé si te la recomendaría"                        | 2 (la tesis / maestría) |
+| Wed 29 jul | "Sobrevivir la Chamba Gringa #1: Deja de sonar [inseguro]" — 3 frases       | 1 (launch)              |
+| Fri 31 jul | "Cómo Sobrevivir la Chamba Gringa #2: Pedir ayuda sin parecer incompetente" | 1                       |
 
 **Deviations from the planned calendar (2026-07-28 → 08-08) — recorded, not
 corrected** (temporal integrity: the plan above stays as it was written):
@@ -422,8 +435,8 @@ corrected** (temporal integrity: the plan above stays as it was written):
 ### Schedule note — what published vs what was scheduled
 
 The three videos live as of 2026-07-28 are **batch #1's three** (Flutter vs RN,
-Swift, and the inglés/"salsa" anecdote — the last published as *"El error de los
-desarrolladores latinos al hablar inglés"*, **not** branded as "Sobrevivir la
+Swift, and the inglés/"salsa" anecdote — the last published as _"El error de los
+desarrolladores latinos al hablar inglés"_, **not** branded as "Sobrevivir la
 Chamba Gringa #1"). So the batch #2 slate reported on 2026-07-24 (maestría Mon
 27 jul, then S1E1 Wed 29 / S1E2 Fri 31) had **not** started publishing on the
 27th as scheduled — that slot carried a batch #1 video instead. Recorded as
@@ -442,13 +455,13 @@ claim was that the problem is **Activation/conversation, not reach** (1 comment
 single TikTok. That is the intended mechanism working — the CTA-per-video rule
 plus topics people have an opinion about. Updated funnel read:
 
-| Stage | 2026-07-16 | 2026-07-28 (week 1) |
-|---|---|---|
-| Acquisition | 34.5K TT / 3.9K YT | 4K TT / 4.8K YT — unchanged in kind |
-| Activation | 1 comment / 60 days | **~19 comments / 7 days** 🟢 first movement |
-| Retention | +7 subs | +8 subs — 🔴 **still the wall** |
-| Referral | 147 shares | 3 shares (+50% w/w) |
-| Revenue | $33/mo | $28.53/mo — ignore, as planned |
+| Stage       | 2026-07-16          | 2026-07-28 (week 1)                         |
+| ----------- | ------------------- | ------------------------------------------- |
+| Acquisition | 34.5K TT / 3.9K YT  | 4K TT / 4.8K YT — unchanged in kind         |
+| Activation  | 1 comment / 60 days | **~19 comments / 7 days** 🟢 first movement |
+| Retention   | +7 subs             | +8 subs — 🔴 **still the wall**             |
+| Referral    | 147 shares          | 3 shares (+50% w/w)                         |
+| Revenue     | $33/mo              | $28.53/mo — ignore, as planned              |
 
 **Retention is untouched, and that is the honest headline.** 7,861 → 10,000 needs
 ~2,139 subs; at +8/28 days that is **~20 years**. Unchanged conclusion: this
@@ -456,14 +469,14 @@ requires a step change (the numbered series doing their job over months), not
 optimization. One week cannot show it — the series mechanic hadn't even launched
 yet in this batch.
 
-**The monopoly bet got its first evidence.** *"El error de los devs latinos al
-hablar inglés"* did **686 views vs 183/200** for the two tech videos — 3.4x, and
+**The monopoly bet got its first evidence.** _"El error de los devs latinos al
+hablar inglés"_ did **686 views vs 183/200** for the two tech videos — 3.4x, and
 YouTube itself flagged it ("more views and likes than usual", ranking 4 of 10).
 The differentiator pillar (🇺🇸 chamba gringa) outperformed the "proven anchor"
 comparison. **Caveat before over-steering:** it published most recently and had
 the strongest title/hook, so recency and craft are confounded with topic. Treat
 as one supporting data point for Series 1, not as proof — and note it argues for
-*more* of Series 1, which is already what's scheduled.
+_more_ of Series 1, which is already what's scheduled.
 
 > ⚠️ **Corrección registrada el 2026-08-10 — la lectura de arriba se conserva
 > tal como se escribió.** Con la ventana de 14 días cumplida y medida por API,
@@ -471,19 +484,19 @@ as one supporting data point for Series 1, not as proof — and note it argues f
 > 1 comentario. **Ganó alcance y no convirtió a nadie.**
 >
 > Lo que estaba mal no era el dato (las 686 vistas eran ciertas) sino **la
-> métrica elegida para juzgarlo**: se leyó el 3.4x en *vistas*, que es
-> *Acquisition* — la etapa que esta misma página venía diciendo desde el 21-jul
-> que **no es el problema**. El cuello de botella diagnosticado es *Retention*, y
+> métrica elegida para juzgarlo**: se leyó el 3.4x en _vistas_, que es
+> _Acquisition_ — la etapa que esta misma página venía diciendo desde el 21-jul
+> que **no es el problema**. El cuello de botella diagnosticado es _Retention_, y
 > medido en Retention ese video es el peor de la ventana.
 >
-> En la misma ventana, los que sí convirtieron son los personales/journey: *"Amo
-> Flutter… voy a aprender Swift"* (211 vistas, **9.48 SPV**) y *"Ya estoy
-> haciendo la tesis"* (182 vistas, **5.49 SPV**) — un orden de magnitud menos de
+> En la misma ventana, los que sí convirtieron son los personales/journey: _"Amo
+> Flutter… voy a aprender Swift"_ (211 vistas, **9.48 SPV**) y _"Ya estoy
+> haciendo la tesis"_ (182 vistas, **5.49 SPV**) — un orden de magnitud menos de
 > alcance y un orden de magnitud más de conversión.
 >
 > **Consecuencia para el batch #4** (guionizado el 29-jul, publica 11→17 ago):
-> su lógica de selección *"pondera el ganador probado (chamba gringa, 3.4x en
-> YouTube)"* descansa sobre esta lectura. El batch ya está grabado y la regla del
+> su lógica de selección _"pondera el ganador probado (chamba gringa, 3.4x en
+> YouTube)"_ descansa sobre esta lectura. El batch ya está grabado y la regla del
 > buffer dice no reabrir una tanda agendada — pero **la premisa quedó
 > debilitada**, y conviene decidirlo explícitamente antes del batch #5 en vez de
 > heredarla.
@@ -498,7 +511,7 @@ as one supporting data point for Series 1, not as proof — and note it argues f
 **New: the TikTok audience appears not to be a dev audience** (co-viewed
 creators are general-interest/English-learning/fintech, zero devs — see
 [[absadev]]). If that holds, TikTok reach is a poor topic signal for this
-channel, and the *dev × inglés* overlap is the only place the inherited audience
+channel, and the _dev × inglés_ overlap is the only place the inherited audience
 and the target audience intersect. This is a **hypothesis from one screenshot**,
 worth one deliberate test rather than a strategy rewrite.
 
@@ -535,7 +548,7 @@ it as cada 3 días" describes his phrasing, not his intent. Target is therefore
   "did I publish today." Rule of thumb: **never let the buffer drop below 3
   scheduled videos** — one bad week then costs nothing.
   ✅ **Adopted by the user, 2026-07-28** — not just recommended. This is now the
-  channel's streak rule: *mínimo 3 videos programados por delante, siempre.*
+  channel's streak rule: _mínimo 3 videos programados por delante, siempre._
   It replaces "publiqué hoy" as the thing he watches, and it is the concrete
   countermeasure to the 9-year inconsistency named in the core diagnosis.
 - The load that breaks this is the **batch day**, not the publishing. Per
@@ -566,19 +579,18 @@ Screenshot of the YouTube scheduler. **Four videos, spaced every 2 days**, which
 is exactly the batch-of-4 + 2-day cadence adopted the day before — the rule was
 followed on its first cycle, not a week later.
 
-| Date | Title (as scheduled) | Len | Series |
-|---|---|---|---|
-| 3 ago | Sobrevivir la Chamba Gringa **#3**: Cómo NO alargar la daily | 0:59 | 1 |
-| 5 ago | Aprender Swift: ¿ruta gratis o comprar un curso? | 1:16 | 2 (comparison-shaped) |
-| 7 ago | **9 años, 0 consistencia: por qué de verdad no [lo he logrado]** | 1:03 | 5 — **flagship** |
-| 9 ago | Una semana con Swift: Hello World, Xcode, y lo que se odia | 1:28 | 2 |
+| Date  | Title (as scheduled)                                             | Len  | Series                |
+| ----- | ---------------------------------------------------------------- | ---- | --------------------- |
+| 3 ago | Sobrevivir la Chamba Gringa **#3**: Cómo NO alargar la daily     | 0:59 | 1                     |
+| 5 ago | Aprender Swift: ¿ruta gratis o comprar un curso?                 | 1:16 | 2 (comparison-shaped) |
+| 7 ago | **9 años, 0 consistencia: por qué de verdad no [lo he logrado]** | 1:03 | 5 — **flagship**      |
+| 9 ago | Una semana con Swift: Hello World, Xcode, y lo que se odia       | 1:28 | 2                     |
 
 **Four things worth recording:**
 
-1. **Buffer at ~5 videos** (the 31 jul S1E2 plus these four), against a floor of
-   3. First time in the channel's recorded history that the streak is protected
-   *ahead* of itself rather than defended day-to-day.
-2. **The flagship is actually scheduled.** *"9 años, 0 consistencia"* — the video
+1. **Buffer at ~5 videos** (the 31 jul S1E2 plus these four), against a floor of 3. First time in the channel's recorded history that the streak is protected
+   _ahead_ of itself rather than defended day-to-day.
+2. **The flagship is actually scheduled.** _"9 años, 0 consistencia"_ — the video
    judged the single most important one for him to record this year (Series 5,
    ep. 6) — lands **7 ago**, close to its planned 08-08 slot. It stopped being a
    script and became a date. Its craft rules (vulnerability with agency, low
@@ -586,7 +598,7 @@ followed on its first cycle, not a week later.
    the final cut, since a pity-party version repels rather than connects.
 3. **The stale Swift promise was re-framed, not dropped.** The 2026-07-24 entry
    flagged that the "una semana después" premise had gone stale when S2E2 missed
-   its hard date. It returns as *"Una semana con Swift: Hello World, Xcode…"* —
+   its hard date. It returns as _"Una semana con Swift: Hello World, Xcode…"_ —
    a week **of using** Swift rather than a week **after** the announcement, which
    is exactly the re-framing that flag called for. Ep. 1 published 25 jul and
    this lands 9 ago (15 days), so the literal-week reading would have broken; the
@@ -597,12 +609,12 @@ followed on its first cycle, not a week later.
 
 **Mix:** 1 utility (S1) + 2 journey/Swift (S2) + 1 identity (S5). Heavier on the
 **pikacodes half** (journey/identity) than on utility — which is the correct
-weighting for the stated goal of *comunidad*, and matches the diagnosis that
+weighting for the stated goal of _comunidad_, and matches the diagnosis that
 people comment on feelings, not tips.
 
 ⚠️ **The one gap: Series 4 ("Respondiendo comentarios") is still not in the
 slate.** It was blocked on having comments; after week 1 it isn't — there are 9
-on the Swift TikTok alone. Since *Activation* is the only funnel stage that has
+on the Swift TikTok alone. Since _Activation_ is the only funnel stage that has
 actually moved, the comment→content loop is the highest-leverage thing missing
 from this batch. Candidate for batch #4 rather than a change to this one (the
 buffer is the asset; don't reopen a scheduled slate).
@@ -612,28 +624,28 @@ buffer is the asset; don't reopen a scheduled slate).
 Designed on request ("con todo lo que sabes de mí"), recorded in one sitting.
 Selection logic: **weight the proven winner** (chamba gringa, 3.4x on YouTube),
 **close the Series 4 gap** (the comment motor, unblocked by week 1's comments),
-and **finally test the two series that serve the stated goal of *disfrutarlo*
+and **finally test the two series that serve the stated goal of _disfrutarlo_
 and have never been tried** (8 correr, 6 código por gusto).
 
-| Date | Video | Series |
-|---|---|---|
-| 11 ago | Respondiendo tu comentario sobre Swift | **4 — the motor** |
-| 13 ago | Chamba Gringa #4: avisar que vas retrasado sin sonar a excusa | 1 — the winner |
-| 15 ago | Por qué correr me hizo mejor programador | **8 — untested** |
-| 17 ago | Lo que construyo cuando nadie me paga (Flutter) | **6 — untested** |
+| Date   | Video                                                         | Series            |
+| ------ | ------------------------------------------------------------- | ----------------- |
+| 11 ago | Respondiendo tu comentario sobre Swift                        | **4 — the motor** |
+| 13 ago | Chamba Gringa #4: avisar que vas retrasado sin sonar a excusa | 1 — the winner    |
+| 15 ago | Por qué correr me hizo mejor programador                      | **8 — untested**  |
+| 17 ago | Lo que construyo cuando nadie me paga (Flutter)               | **6 — untested**  |
 
 **1 · Serie 4** — source is the **9 comments on the Swift TikTok**; pick a real
 doubt or disagreement, not a compliment. Read it aloud on camera with the
 handle on screen; concede the point if they're right (concession generates more
-comments than being right). Close: *"si dejas un comentario así, el próximo
-video es el tuyo."* Cheapest to record, single take — its value is teaching the
+comments than being right). Close: _"si dejas un comentario así, el próximo
+video es el tuyo."_ Cheapest to record, single take — its value is teaching the
 audience that commenting has consequences. Directly targets the only funnel
 stage that has moved.
 
 **2 · Serie 1 #4** — same axis that already worked: latinos contextualize and
 ask permission, which reads as looking for an exit; the version that works is
 **estado → fecha nueva → qué necesitas, sin el porqué**, plus his proven line
-*"valoran que entregues, no que calientes la silla."* ⚠️ **Needs his real
+_"valoran que entregues, no que calientes la silla."_ ⚠️ **Needs his real
 anecdote** of a time he flagged a delay and how they reacted — deliberately
 left blank rather than invented.
 
@@ -650,7 +662,7 @@ audience finding) can actually watch.
 
 **4 · Serie 6 (código por gusto)** — screen-share something built for pleasure,
 unfinished or unused, no productivity moral. The only video in the batch that
-exists purely to serve the *disfrutarlo* goal. Noted as a **diagnostic**: if
+exists purely to serve the _disfrutarlo_ goal. Noted as a **diagnostic**: if
 this is the one he doesn't feel like recording, that itself is data about the
 goal.
 
@@ -658,7 +670,7 @@ goal.
 and draw on the buffer (5 scheduled). Order: Flutter first (the enjoyable one,
 warms up), correr last.
 
-⚠️ **Timing note:** the flagship *"9 años, 0 consistencia"* publishes **7 ago**,
+⚠️ **Timing note:** the flagship _"9 años, 0 consistencia"_ publishes **7 ago**,
 after this batch is recorded. It is expected to generate the most conversation of
 anything on the channel, so **its best comment belongs to batch #5's Series 4
 video**, not this one. Don't reopen batch #4 for it.
@@ -674,8 +686,8 @@ Flutter/mobile pillars can be made of.
 have so far been fed by **opinion** — Flutter vs RN, ¿vale la pena Swift?
 Opinions are cheap to produce and cheap to dismiss; **a production codebase is
 not.** It is the closest thing he has to [[hazlo-tan-bien-que-no-puedan-ignorarte]]'s
-career-capital proof: not *"creo que Flutter es mejor"* but *"así está armada una
-app que llevo un año sosteniendo."* Same signature format (comparisons), harder
+career-capital proof: not _"creo que Flutter es mejor"_ but _"así está armada una
+app que llevo un año sosteniendo."_ Same signature format (comparisons), harder
 to argue with, and impossible for a tutorial channel to copy.
 
 Angle list lives on [[fitexe]]. Best fits for this channel, in order: the
@@ -685,7 +697,7 @@ vs. otras opciones** grounded in real code, **the Stripe bug** (there's a
 `stripe_bug_context_export.md` in the repo — specific beats generic), the
 **Strava-bridge-for-Garmin decision** (which also crosses into the running
 audience of [[absa-garcia]]), and **`agents.md` — escribir docs para que los
-agentes trabajen en tu repo**, which rides the *Camino a AI Engineer* positioning
+agentes trabajen en tu repo**, which rides the _Camino a AI Engineer_ positioning
 with something he actually does.
 
 **Resolved 2026-07-29 — and it got better.** FitExe is a **partnership** with
@@ -696,18 +708,18 @@ for it** (MX$600/month, split 300/300). That adds the strongest angle of all:
 
 This is the **pikacodes half** (identity/journey — the half the diagnosis says
 generates comments) attached to a claim almost no dev channel can make. Most dev
-creators teach how to code; very few can say *alguien nos paga por lo que
-construimos*. And note the contrast that makes it honest rather than boastful:
+creators teach how to code; very few can say _alguien nos paga por lo que
+construimos_. And note the contrast that makes it honest rather than boastful:
 MX$300/month from FitExe against **MX$28.53/month** from 9 years of YouTube —
 the same person, two bets, wildly different returns. That pairs with the flagship
-*"9 años, 0 consistencia"* (7 ago) in the same register of honesty, pointing the
+_"9 años, 0 consistencia"_ (7 ago) in the same register of honesty, pointing the
 opposite way emotionally. Strong batch #5 candidate.
 
-⚠️ **Constraint, narrowed:** publishing FitExe *business* detail is a **joint
+⚠️ **Constraint, narrowed:** publishing FitExe _business_ detail is a **joint
 decision with Emilio**, and it involves a real customer. Architecture and stack
 talk is clearly his to share. **Get Emilio's OK before naming revenue or pricing
 on camera, and don't identify the gym.** The safe version keeps the whole story:
-*"ya tenemos un cliente que paga"* — no amount, no client name. And never show
+_"ya tenemos un cliente que paga"_ — no amount, no client name. And never show
 `.env`, Supabase keys, or `firebase_options.dart` on screen.
 
 Not scheduled into batch #4 — that slate is set. Candidate material for batch #5
@@ -720,13 +732,13 @@ Analytics API. Cifras completas en el snapshot 2026-08-10 de [[absadev]].
 
 ### El embudo, tercera lectura
 
-| Etapa | 2026-07-16 | 2026-07-28 (sem. 1) | 2026-08-10 (28 d, API) |
-|---|---|---|---|
-| Acquisition | 34.5K TT / 3.9K YT | 4K TT / 4.8K YT | 4,670 YT (+39%) |
-| Activation | 1 coment. / 60 d | ~19 coment. / 7 d 🟢 | **8 coment. / 28 d** (0.4 por video) 🟡 |
-| Retention | +7 subs | +8 subs 🔴 | **+1 neto** (17 altas, 16 bajas) 🔴🔴 |
-| Referral | 147 shares | 3 shares | 10 shares |
-| Revenue | $33/mo | $28.53/mo | — (se ignora, según lo acordado) |
+| Etapa       | 2026-07-16         | 2026-07-28 (sem. 1)  | 2026-08-10 (28 d, API)                  |
+| ----------- | ------------------ | -------------------- | --------------------------------------- |
+| Acquisition | 34.5K TT / 3.9K YT | 4K TT / 4.8K YT      | 4,670 YT (+39%)                         |
+| Activation  | 1 coment. / 60 d   | ~19 coment. / 7 d 🟢 | **8 coment. / 28 d** (0.4 por video) 🟡 |
+| Retention   | +7 subs            | +8 subs 🔴           | **+1 neto** (17 altas, 16 bajas) 🔴🔴   |
+| Referral    | 147 shares         | 3 shares             | 10 shares                               |
+| Revenue     | $33/mo             | $28.53/mo            | — (se ignora, según lo acordado)        |
 
 **Retention empeoró.** No es que no se mueva: 16 bajas contra 17 altas, y el
 total del canal cayó de 7,861 a 7,850. El SPV pasó de 1.67-1.78 a **0.21**, que
@@ -753,7 +765,7 @@ urgente que falta**, ya agendada para el 11 ago en el batch #4.
    alcance y conversión están invertidos en esta ventana, y los videos de
    identidad/journey son los que convierten. Empuja el mix hacia la **mitad
    pikacodes** (Series 5, 8, 6, 2), que además es la que sirve al objetivo
-   declarado de *comunidad / disfrutarlo*.
+   declarado de _comunidad / disfrutarlo_.
 3. **La corrección #1 del 16-jul sigue sin aplicarse.** El contenido fuera de
    nicho continúa publicándose (Argentina-Inglaterra, dos de Xiaomi) y el de la
    garantía de Xiaomi fue **el más visto de la ventana** con 1.12 SPV: confirma
@@ -774,32 +786,32 @@ Mismo día, segunda fuente: los CSV de TikTok Analytics
 TikTok de [[absadev]]. **La tabla AARRR de arriba se conserva tal como se
 escribió** — pero medía sólo YouTube, y esa era su limitación, no su error:
 
-| Etapa | YouTube (28 d, API) | TikTok (export nativo) | Lectura |
-|---|---|---|---|
-| Acquisition | 4,670 vistas (+39%) | **32,349 vistas** / 681 al día (+72%) | TikTok es 7× el alcance |
-| Activation | 8 coment. / 28 d 🟡 | **39 coment. / 30 d** 🟢 | **sí consolidó — en TikTok** |
-| Retention | **+1 neto**, SPV 0.21 🔴🔴 | **+11 en 7 d**, 1.60 por 1.000 🟢 | ~7.6× mejor en TikTok |
-| Referral | 10 shares | **0.69 shares/1.000 (−87%)** 🔴 | **regresión nueva** |
-| Revenue | — | — | se ignora, según lo acordado |
+| Etapa       | YouTube (28 d, API)        | TikTok (export nativo)                | Lectura                      |
+| ----------- | -------------------------- | ------------------------------------- | ---------------------------- |
+| Acquisition | 4,670 vistas (+39%)        | **32,349 vistas** / 681 al día (+72%) | TikTok es 7× el alcance      |
+| Activation  | 8 coment. / 28 d 🟡        | **39 coment. / 30 d** 🟢              | **sí consolidó — en TikTok** |
+| Retention   | **+1 neto**, SPV 0.21 🔴🔴 | **+11 en 7 d**, 1.60 por 1.000 🟢     | ~7.6× mejor en TikTok        |
+| Referral    | 10 shares                  | **0.69 shares/1.000 (−87%)** 🔴       | **regresión nueva**          |
+| Revenue     | —                          | —                                     | se ignora, según lo acordado |
 
-**Lo que esto cambia de verdad — el muro de *Retention* es un muro de YouTube, no
+**Lo que esto cambia de verdad — el muro de _Retention_ es un muro de YouTube, no
 del creador.** Misma persona, mismos videos recortados, y una plataforma sí
 retiene. La lectura del 21-jul ("10k subs es un problema de retención") sigue en
-pie para YouTube; lo que ya no se sostiene es leerla como un problema *del
-contenido*. ⚠️ Un follow de TikTok no equivale a una suscripción de YouTube (mucha
+pie para YouTube; lo que ya no se sostiene es leerla como un problema _del
+contenido_. ⚠️ Un follow de TikTok no equivale a una suscripción de YouTube (mucha
 menos fricción), así que la comparación es de dirección, no de equivalencia — pero
 la diferencia es de un orden de magnitud, y **la estrategia tiene a YouTube como
 plataforma casa por una decisión del 16-jul que nunca se re-examinó con datos.**
 No es razón para mudarse; es razón para decidirlo explícitamente.
 
-**Lo que corrige la lectura de *Activation*.** La conclusión de esta misma página
+**Lo que corrige la lectura de _Activation_.** La conclusión de esta misma página
 esta mañana fue "Activation no consolidó". Con TikTok medido: **sí consolidó, y se
 quedó en TikTok** (39 comentarios en 30 días, sostenidos, contra 1 en 60 días como
 línea base). Ambas lecturas son ciertas y ninguna se borra. La Serie 4 (el motor de
 comentarios, agendada 11 ago) sigue siendo lo más urgente que falta, y ahora se
 sabe **de dónde sacar el material**: la conversación vive en TikTok.
 
-**Golpe directo a la apuesta de monopolio.** Los tres videos de *Chamba Gringa*
+**Golpe directo a la apuesta de monopolio.** Los tres videos de _Chamba Gringa_
 son **lo que menos alcance tiene en TikTok** (553 / 565 / 348 vistas) contra
 6,601–10,072 de café/home-office/gadgets. Esto convierte el hallazgo del 28-jul
 (audiencia de TikTok ≠ audiencia dev), que era hipótesis de una captura, en
@@ -816,9 +828,9 @@ encontró entre alcance y SPV, en otra plataforma y con otra métrica. Deja de s
 casualidad de n bajo, y empuja el mix hacia la **mitad pikacodes** (identidad,
 Series 5/8/6) por segunda vez el mismo día.
 
-**Regresión nueva que nadie había detectado: *Referral*.** Estaba ✅ sano con 147
+**Regresión nueva que nadie había detectado: _Referral_.** Estaba ✅ sano con 147
 shares el 16-jul; ahora **0.69 por 1.000 vistas (−87%)**, y los tres videos de
-Chamba Gringa tienen **0, 0 y 0 shares**. En TikTok el share *es* el vector de
+Chamba Gringa tienen **0, 0 y 0 shares**. En TikTok el share _es_ el vector de
 distribución, así que esto explica parte del techo de alcance del contenido nuevo.
 La regla del CTA ("termina con pregunta") produce comentarios pero no reenvíos —
 son dos mecanismos distintos y sólo uno está diseñado.
@@ -848,32 +860,32 @@ el 2025-08-21 y el 2026-06-08**. Esta estrategia se escribió entera sin saberlo
 Tres cosas se mueven.
 
 **1 · El diagnóstico central necesita un matiz, no una retirada.** El pilar de
-esta página es *"nunca he sido consistente" (9 años)*, tratado como identidad. Los
+esta página es _"nunca he sido consistente" (9 años)_, tratado como identidad. Los
 datos muestran **2.4 episodios/mes durante 9.5 meses sin fallar** — la mejor
 consistencia documentada del usuario, y ocurrió mientras esta página lo describía
 como crónicamente inconsistente. **Lo que sigue en pie:** la observación original
 era sobre **YouTube**, y ahí es cierta. **Lo que se cae:** la generalización a la
-persona. Importa porque el arco del flagship (*"9 años, 0 consistencia"*, publicado
+persona. Importa porque el arco del flagship (_"9 años, 0 consistencia"_, publicado
 el 7 ago) descansa sobre la versión generalizada. No es motivo para retirar el
 video — la historia de YouTube es real y ya está publicada — pero **sí lo es para
 no repetir esa frase como identidad en futuros guiones**, que es justo lo que
 [[four-laws-of-behavior-change]] advierte: las identidades declaradas se cumplen,
 incluidas las negativas. La lectura honesta es más útil y más vendible:
-*no es que no sea constante; es que fue constante en el formato equivocado.*
+_no es que no sea constante; es que fue constante en el formato equivocado._
 
 **2 · Existe un banco de guiones de 23 piezas, con datos de qué tema jaló.** Los
 episodios cubren los mismos pilares del canal (Flutter, IA, mercado laboral, side
 projects, impostor) y ya fueron pensados y dichos en voz alta. Los que mejor
-rindieron confirman el pilar 2: *Flutter vs React Native* (top-6 del podcast,
-top-3 en YouTube) y *monetizar apps Flutter* (#2). **La comparación gana en los
+rindieron confirman el pilar 2: _Flutter vs React Native_ (top-6 del podcast,
+top-3 en YouTube) y _monetizar apps Flutter_ (#2). **La comparación gana en los
 tres formatos que ha probado** — es la señal más transferible de todo lo ingerido
 hoy. Candidatos directos a short, ya validados en otro medio:
-*"La mentira del works on my phone"* (el episodio #1, 40 plays),
-*"La carrera de la rata del programador moderno"*, *"Me cansé de tomar cursos de
-programación"*, *"5 ideas de side projects para pagar la renta"*.
+_"La mentira del works on my phone"_ (el episodio #1, 40 plays),
+_"La carrera de la rata del programador moderno"_, _"Me cansé de tomar cursos de
+programación"_, _"5 ideas de side projects para pagar la renta"_.
 
-**3 · El flagship ya se grabó una vez.** *"Yo tenía la ilusión de vivir de
-YouTube"* (28 abr 2026) es el mismo tema que *"9 años, 0 consistencia"*. Hizo
+**3 · El flagship ya se grabó una vez.** _"Yo tenía la ilusión de vivir de
+YouTube"_ (28 abr 2026) es el mismo tema que _"9 años, 0 consistencia"_. Hizo
 **7 plays**. No predice nada sobre el video — otro formato, otra plataforma, otro
 empaquetado — pero convierte una apuesta en una **comparación medible**: cuando
 el video cumpla sus 14 días, se puede contrastar la misma historia en dos medios.
@@ -886,8 +898,8 @@ play en los primeros 10 días de agosto**. La causa es el paro, no un revés de
 audiencia. Y el paro (8 jun) precede al arranque de la racha de shorts (16 jul):
 **fue un cambio de apuesta.**
 
-Eso choca con el acuerdo del 2026-07-22 en [[absa-garcia]] (*"el podcast espera
-hasta que el hábito de Absadev esté fijo"*), que se tomó creyendo que se hablaba
+Eso choca con el acuerdo del 2026-07-22 en [[absa-garcia]] (_"el podcast espera
+hasta que el hábito de Absadev esté fijo"_), que se tomó creyendo que se hablaba
 de revivir algo de 2023. **El argumento de sobre-extensión sigue siendo válido** —
 4-6 h/semana no dan para shorts + podcast + absa.garcia, y ese es literalmente el
 patrón de 9 años. Pero el costo de esperar ya no es cero: un catálogo enfriándose
@@ -911,52 +923,52 @@ choque con una medición, gana la medición.
 siempre que se sepa.** YouTube nombra cuatro señales de ranking — % que eligió
 verlo, duración media, % promedio visto, likes/encuestas — y **no menciona
 comentarios, suscriptores ni shares.** Esta estrategia decidió el 16-jul vigilar
-*conversaciones por video*, y esa decisión sigue siendo correcta: el objetivo
+_conversaciones por video_, y esa decisión sigue siendo correcta: el objetivo
 declarado es **comunidad**, no alcance. Lo que se corrige es una expectativa
-implícita que se coló en las tres lecturas del embudo — que arreglar *Activation*
+implícita que se coló en las tres lecturas del embudo — que arreglar _Activation_
 acabaría empujando el alcance. Son dos circuitos distintos. **Alimentar el motor
 de comentarios (Serie 4) sigue siendo lo más urgente; ya no se le puede pedir que
 además destape la distribución.**
 
-**2 · La cadencia: tercer apoyo independiente para bajarla.** *"No hay una
-cadencia mínima… identifica qué es lo mejor para tu audiencia y tu bienestar."*
+**2 · La cadencia: tercer apoyo independiente para bajarla.** _"No hay una
+cadencia mínima… identifica qué es lo mejor para tu audiencia y tu bienestar."_
 Es la plataforma desmintiendo la premisa que llevó el ritmo a 5/semana (43% sobre
 lo acordado). Con [[stress-rest-growth-equation]] y la medición del 10-ago, son
 tres fuentes independientes apuntando a **volver a ~3.5/semana**. Es la
 recomendación con más palanca del expediente y la que menos lo parece.
 
 **3 · La corrección #1 gana un mecanismo, no sólo un argumento.** "No me interesa"
-e ignorar son señales negativas nombradas, y la personalización va por *temas que
-ve el usuario*. Publicar Xiaomi/fútbol entrena a YouTube a mandar ese público al
+e ignorar son señales negativas nombradas, y la personalización va por _temas que
+ve el usuario_. Publicar Xiaomi/fútbol entrena a YouTube a mandar ese público al
 canal, y ese público **salta** los Shorts de Flutter — lo que según la doctrina
 degrada el posicionamiento de los Shorts de Flutter. La corrección lleva un mes
 sin aplicarse; ahora tiene causa declarada por la plataforma, no sólo criterio
 editorial.
 
-**4 · El techo de la Serie 1 es de tamaño de mercado, no de ejecución.** *Interés
-en el tema* y *competencia* son factores externos declarados. El pool mundial de
+**4 · El techo de la Serie 1 es de tamaño de mercado, no de ejecución.** _Interés
+en el tema_ y _competencia_ son factores externos declarados. El pool mundial de
 "cómo sobrevivir la chamba gringa" es pequeño — que es literalmente la apuesta de
 monopolio, con su costo conocido ([[monopoly-vs-competition-zero-to-one]]). **No
 se rompe con mejor empaquetado.** La decisión pendiente antes del batch #5 (¿seguir
 ponderando la Serie 1?) debe tomarse con esto encima: es la tercera señal en cinco
-días que no la respalda, y ahora se sabe *por qué* el techo está donde está.
+días que no la respalda, y ahora se sabe _por qué_ el techo está donde está.
 
 **5 · Cambio concreto de títulos — el único accionable gratis.** El canal es de
 **Búsqueda (33.4%)**, no de Exploración (8.8%), y en Búsqueda YouTube posiciona
-por coincidencia de metadatos. *"Sobrevivir la Chamba Gringa #3: Cómo NO alargar
-la daily"* no coincide con ninguna búsqueda real; el número de serie sirve a la
+por coincidencia de metadatos. _"Sobrevivir la Chamba Gringa #3: Cómo NO alargar
+la daily"_ no coincide con ninguna búsqueda real; el número de serie sirve a la
 retención, no al 33.4%. **Propuesta: consulta buscable al principio, número de
-serie al final** — *"¿Cómo acortar la daily sin sonar grosero? | Chamba Gringa
-#3"*. Conserva el mecanismo de serie y recupera el tráfico que sí se acumula.
+serie al final** — _"¿Cómo acortar la daily sin sonar grosero? | Chamba Gringa
+#3"_. Conserva el mecanismo de serie y recupera el tráfico que sí se acumula.
 Cuesta cero minutos de grabación, como la franja horaria de TikTok.
 
 **6 · Un miedo menos para el largo, pero la decisión del podcast no cambia.**
-*"Los Shorts no perjudican las recomendaciones de videos largos."* Despeja el
+_"Los Shorts no perjudican las recomendaciones de videos largos."_ Despeja el
 video largo de 8-12 min y quita un obstáculo imaginario a [[blackicelabs-podcast]]
 — pero el argumento real contra reanudarlo era de **horas**, no de algoritmo, y
 ese sigue intacto.
 
-⚠️ **Y sube la urgencia del export de Studio.** Que el *% que eligió verlo* sea
+⚠️ **Y sube la urgencia del export de Studio.** Que el _% que eligió verlo_ sea
 señal de ranking confirmada convierte impresiones/CTR en el dato que separa
 "falla por empaquetado" de "falla por distribución" — la pregunta abierta desde
 el 10-ago.
@@ -968,27 +980,27 @@ como [[shorts-vs-video-largo-doctrina-youtube]] (los seis puntos de arriba salen
 del texto de **Shorts**, que es lo que el canal publica hoy). Tres ajustes:
 
 **a · La corrección #1 gana un segundo mecanismo, y más caro de deshacer.** En
-largos, YouTube nombra como señal de personalización *"los vídeos que suelen
-verse seguidos"* — **el grafo de co-visionado**. El wiki ya sabe en qué
+largos, YouTube nombra como señal de personalización _"los vídeos que suelen
+verse seguidos"_ — **el grafo de co-visionado**. El wiki ya sabe en qué
 vecindario está el canal, y es el equivocado: la captura del 28-jul de creadores
 co-vistos en TikTok no tiene **un solo dev**. El punto 3 de arriba decía que el
 contenido fuera de nicho trae público ajeno; esto agrega que además **coloca al
 canal en un vecindario del que después hay que salir**, y eso aplica al catálogo
 de 898 vídeos ya publicado, no sólo a lo que venga. **Nueva petición de dato,
-gratis:** Studio → *Audiencia* → "otros vídeos y canales que ve tu público" es el
+gratis:** Studio → _Audiencia_ → "otros vídeos y canales que ve tu público" es el
 análogo de esa captura de TikTok, y convierte la inferencia en medición propia.
 
-**b · El techo de la Serie 1 no se esquiva pasando a largo.** *Interés en el
-tema*, *competencia* y *estacionalidad* están **idénticos** en los dos textos. El
-largo de 8-12 min de *Sobrevivir la chamba gringa* enfrenta el mismo pool
+**b · El techo de la Serie 1 no se esquiva pasando a largo.** _Interés en el
+tema_, _competencia_ y _estacionalidad_ están **idénticos** en los dos textos. El
+largo de 8-12 min de _Sobrevivir la chamba gringa_ enfrenta el mismo pool
 pequeño; cambiar de formato no cambia el tamaño del mercado.
 
-**c · Alcance más estrecho del punto 2 (cadencia).** *"No hay cadencia mínima"*
+**c · Alcance más estrecho del punto 2 (cadencia).** _"No hay cadencia mínima"_
 aparece **sólo** en el texto de Shorts; el de largos no trae esa sección. Como el
 100% de lo que publica hoy son shorts, la recomendación de volver a ~3.5/semana
 **se sostiene igual** — pero su base es un texto, no dos, y así queda anotado.
 
-⚠️ Y una **hipótesis registrada sin adoptar**: el tiempo dedicado *a un canal* es
+⚠️ Y una **hipótesis registrada sin adoptar**: el tiempo dedicado _a un canal_ es
 señal de personalización en largos y desaparece de la lista de Shorts, lo que
 sugeriría que los shorts construyen afinidad de **tema** y el largo afinidad de
 **canal** — una explicación mecánica del SPV 0.21. Es inferencia mía sobre una
@@ -1006,24 +1018,24 @@ canal" — sin tocar el problema real, que son las 4-6 h/semana.
 1 sep, mar/jue/sáb. Es el batch más grande de la historia registrada del canal, y
 el único cuyo origen no es una sesión de estrategia.
 
-**De dónde salió:** *"un seguidor de Insta me mandó estos videos"* — siete
+**De dónde salió:** _"un seguidor de Insta me mandó estos videos"_ — siete
 preguntas sobre cómo conseguir trabajo como dev, llegadas por DM sin que el
 usuario las pidiera. **Desplazó al batch planificado, que no llegó a grabarse.**
 
-| Fecha | Video (pregunta del seguidor) | Hora |
-|---|---|---|
+| Fecha      | Video (pregunta del seguidor)                        | Hora  |
+| ---------- | ---------------------------------------------------- | ----- |
 | mar 18 ago | ¿Qué debe tener un CV para que un reclutador lo lea? | 21:00 |
-| jue 20 ago | ¿En qué plataformas se consigue chamba de dev? | 21:00 |
-| sáb 22 ago | Aplico y nadie me responde: qué cambiar | 20:00 |
-| mar 25 ago | ¿Qué proyectos poner en el portafolio? | 21:00 |
-| jue 27 ago | ¿Directo a la empresa o al recruiter por LinkedIn? | 21:00 |
-| sáb 29 ago | ¿Cómo saber si una vacante vale la pena? | 20:00 |
-| mar 01 sep | ¿Qué habilidades están pidiendo las empresas? | 21:00 |
+| jue 20 ago | ¿En qué plataformas se consigue chamba de dev?       | 21:00 |
+| sáb 22 ago | Aplico y nadie me responde: qué cambiar              | 20:00 |
+| mar 25 ago | ¿Qué proyectos poner en el portafolio?               | 21:00 |
+| jue 27 ago | ¿Directo a la empresa o al recruiter por LinkedIn?   | 21:00 |
+| sáb 29 ago | ¿Cómo saber si una vacante vale la pena?             | 20:00 |
+| mar 01 sep | ¿Qué habilidades están pidiendo las empresas?        | 21:00 |
 
-Serie: *"Conseguir Chamba Dev #1–7"*, CTA de serie *"voy por las 7"*.
+Serie: _"Conseguir Chamba Dev #1–7"_, CTA de serie _"voy por las 7"_.
 
 > **Primer resultado, 2026-09-09 (resumen automático de TikTok, sin fecha de
-> ventana):** el ep. 7 (*"¿Qué habilidades están pidiendo las empresas?"*, 01-sep)
+> ventana):** el ep. 7 (_"¿Qué habilidades están pidiendo las empresas?"_, 01-sep)
 > hizo 18,267 vistas, **1,171 likes (6.4%, la tasa más alta medida en esta página
 > hasta hoy)**, 12 comentarios, 17 shares. Es el primer número real de todo el
 > batch #5 — hasta ahora esta sección solo tenía la hipótesis y el origen (el DM).
@@ -1033,10 +1045,10 @@ Serie: *"Conseguir Chamba Dev #1–7"*, CTA de serie *"voy por las 7"*.
 
 1. **La Serie 4 disparó sola, y por el lado correcto.** La página lleva marcando
    desde el 29-jul que el motor de comentarios (comentario → siguiente video) es
-   *lo más urgente que falta*, y desde el 10-ago que es la única etapa del embudo
+   _lo más urgente que falta_, y desde el 10-ago que es la única etapa del embudo
    influenciable. Aquí no se ejecutó el mecanismo: **el mecanismo ocurrió sin que
    lo ejecutaran**. La audiencia mandó la agenda. Es la primera evidencia de que
-   la corrección #2 (*engineer for comments*) produce algo más que comentarios —
+   la corrección #2 (_engineer for comments_) produce algo más que comentarios —
    produce entrada de temas.
 
 2. **Ocurrió en Instagram, la plataforma de la que el wiki no tiene un solo
@@ -1047,11 +1059,11 @@ Serie: *"Conseguir Chamba Dev #1–7"*, CTA de serie *"voy por las 7"*.
 
 3. **Sale del techo de la Serie 1 sin tener que decidir nada.** La Serie 1
    (chamba gringa) acumula tres señales independientes en contra: conversión 0.00
-   del video de inglés (10-ago), audiencia no-dev en TikTok (10-ago), e *interés
-   en el tema / competencia* como techo declarado por YouTube (14-ago). Este
+   del video de inglés (10-ago), audiencia no-dev en TikTok (10-ago), e _interés
+   en el tema / competencia_ como techo declarado por YouTube (14-ago). Este
    batch **no la incluye**. "Cómo conseguir trabajo como dev" tiene un pool de
    búsqueda mucho mayor dentro del mismo nicho. La decisión que la página venía
-   aplazando (*¿reponderar la Serie 1?*) quedó tomada por accidente, en la
+   aplazando (_¿reponderar la Serie 1?_) quedó tomada por accidente, en la
    dirección que los datos ya apuntaban.
 
 4. **La cadencia vuelve a la acordada.** mar/jue/sáb = 3/semana, contra los ~3.5
@@ -1064,7 +1076,7 @@ Serie: *"Conseguir Chamba Dev #1–7"*, CTA de serie *"voy por las 7"*.
    no inventadas por el creador.
 
 **⚠️ Regla rota a propósito, con prueba falsable.** El formato adoptado el
-28-jul dice *"un título-pregunta por semana"*; aquí los siete lo son. Se rompe
+28-jul dice _"un título-pregunta por semana"_; aquí los siete lo son. Se rompe
 porque la corrección del 14-ago (canal de Búsqueda 33.4% vs Exploración 8.8%) es
 posterior y de mecanismo más fuerte. **Condición de refutación registrada:** si
 el CTR de estos siete no supera la línea base del canal, la regla vieja tenía
@@ -1074,8 +1086,8 @@ razón y hay que reescribir títulos — no dejarlo a interpretación después.
 la regla del CTA-pregunta produce comentarios pero **no** reenvíos (Referral
 −87%, tres videos de Chamba Gringa con 0 shares), y que son dos mecanismos
 distintos con sólo uno diseñado. Cada descripción de este batch lleva un cierre
-de comentario **y** un cierre de share explícito (*"mándaselo a quien lleva meses
-aplicando sin respuesta"*). Primer intento deliberado de atacar Referral.
+de comentario **y** un cierre de share explícito (_"mándaselo a quien lleva meses
+aplicando sin respuesta"_). Primer intento deliberado de atacar Referral.
 
 **⚠️ Franja de publicación: extrapolada, no medida.** 19:00–22:00 con pico ~21 h
 sale del export nativo de **TikTok**. Se aplicó a YouTube e Instagram porque es
@@ -1083,12 +1095,11 @@ el único dato de horario que existe; no hay medición propia de ninguna de las
 dos. Sábados a las 20:00 por la meseta de fin de semana — también inferencia.
 
 **Lo que este batch no toca:** el muro de retención de YouTube (SPV 0.21) sigue
-intacto — esto ataca *Activation* y *Referral*, no *Retention*. Y el export de
+intacto — esto ataca _Activation_ y _Referral_, no _Retention_. Y el export de
 Studio con impresiones/CTR sigue **abierto desde el 10-ago**; sin él, cuando
 estos siete den resultado no se podrá separar "falla por empaquetado" de "falla
 por distribución" — y con siete títulos nuevos de búsqueda, es justo la ventana
 en la que ese dato más valía.
-
 
 ## Batch grabado 2026-08-18 — 5 shorts, y la promesa de Swift se declara detenida
 
@@ -1098,13 +1109,13 @@ en la que ese dato más valía.
 captions. **El copy vive fuera del wiki**; aquí queda el hecho y sus
 consecuencias.
 
-| Video | Serie | Nota |
-|---|---|---|
-| El trabajo que no quería | 5 — Cómo llegué aquí | mitad pikacodes (identidad) |
-| Medio maratón | 8 — correr | crossover con [[absa-garcia]] (carrera 6 sep) |
-| Presentar en chamba gringa | 1 #6 — presentar a no-técnicos | el episodio ya listado el 21-jul |
-| Python vs Node | 3 — Comparaciones sin choro | su formato de mayor afinidad |
-| Un mes con Swift | 2 — Camino a AI Engineer | **guion cambiado, ver abajo** |
+| Video                      | Serie                          | Nota                                          |
+| -------------------------- | ------------------------------ | --------------------------------------------- |
+| El trabajo que no quería   | 5 — Cómo llegué aquí           | mitad pikacodes (identidad)                   |
+| Medio maratón              | 8 — correr                     | crossover con [[absa-garcia]] (carrera 6 sep) |
+| Presentar en chamba gringa | 1 #6 — presentar a no-técnicos | el episodio ya listado el 21-jul              |
+| Python vs Node             | 3 — Comparaciones sin choro    | su formato de mayor afinidad                  |
+| Un mes con Swift           | 2 — Camino a AI Engineer       | **guion cambiado, ver abajo**                 |
 
 **Mix:** 3 de la mitad pikacodes (identidad/journey/correr) contra 2 de utilidad.
 Es la primera vez que se ejecuta la recomendación #2 del 10-ago (empujar el mix
@@ -1126,18 +1137,18 @@ cámara.** Tres lecturas, en orden:
 
 1. **La promesa de Swift ya se había re-enmarcado una vez, y ahora se declara
    detenida.** El registro completo, sin reescribir el pasado: 23-jul se anuncia
-   *"voy a aprender Swift"*; el 24-jul se marca la fecha dura del seguimiento
-   (30-jul) y **no se cumple**; el 9-ago se salva convirtiéndolo en *"una semana
-   **con** Swift"*; el 18-ago se dice que no avanzó. **Es el mismo compromiso
+   _"voy a aprender Swift"_; el 24-jul se marca la fecha dura del seguimiento
+   (30-jul) y **no se cumple**; el 9-ago se salva convirtiéndolo en _"una semana
+   **con** Swift"_; el 18-ago se dice que no avanzó. **Es el mismo compromiso
    fallando tres veces por el mismo mecanismo** — el que
    [[estrategia-contenido-absadev]] ya nombró como el problema #1 del canal
    (consistencia, no algoritmo) y [[la-guerra-del-arte]] llama la Resistencia.
    La lección de [[four-laws-of-behavior-change]] y [[effortless-action-principles]]
-   aplica literal: *"aprender Swift"* nunca tuvo un "hecho" definido. El propio
+   aplica literal: _"aprender Swift"_ nunca tuvo un "hecho" definido. El propio
    usuario ya llegó ahí — plantea el siguiente intento **más chico y con fecha**.
 
 2. **Decirlo en cámara es la jugada correcta según el propio diagnóstico.** Es el
-   mismo registro que *"9 años, 0 consistencia"*, y el embudo dice que la mitad
+   mismo registro que _"9 años, 0 consistencia"_, y el embudo dice que la mitad
    pikacodes (vulnerabilidad) es la que produce comentarios, la única etapa
    influenciable. Desaparecer y volver en tres meses habría sido la opción que
    más cuesta.
@@ -1154,19 +1165,19 @@ cámara.** Tres lecturas, en orden:
    que no se han empezado**.
 
 > **Primer resultado del batch, 2026-09-09 (resumen automático de TikTok, sin
-> fecha de ventana):** *"El trabajo que no quería"* (publicado como *"Acepté el
-> trabajo que no quería…"*) hizo 10,315 vistas, 602 likes, **24 comentarios (la
+> fecha de ventana):** _"El trabajo que no quería"_ (publicado como _"Acepté el
+> trabajo que no quería…"_) hizo 10,315 vistas, 602 likes, **24 comentarios (la
 > mejor tasa de comentarios medida en esta página, 0.23%)**, 13 shares. Es la
 > pieza más vulnerable del batch y la que más conversación generó — otra vez el
 > patrón identidad > utilidad. Detalle en [[absadev]].
 >
 > ⚠️ **2026-10-07:** el usuario reveló que pagó promoción por seguidores en 2 TikToks, sin
 > decir cuáles. Los picos del export de 60 días coinciden con este video y con "¿Qué
-> habilidades…?". Si son esos, las cifras de arriba incluyen alcance comprado y el *"otra vez
-> identidad > utilidad"* deja de ser evidencia limpia. Pendiente de confirmar; ver [[absadev]].
+> habilidades…?". Si son esos, las cifras de arriba incluyen alcance comprado y el _"otra vez
+> identidad > utilidad"_ deja de ser evidencia limpia. Pendiente de confirmar; ver [[absadev]].
 >
 > ✅ **Confirmado el mismo día:** los promocionados fueron este video y "¿Qué habilidades…?". Las
-> cifras de esta cita incluyen alcance pagado. La regla *identidad > utilidad* queda como
+> cifras de esta cita incluyen alcance pagado. La regla _identidad > utilidad_ queda como
 > **hipótesis abierta**, sostenida solo por datos orgánicos chicos. Ver [[absadev]].
 
 **Regla que sale de aquí, y que vale más allá de Swift:** no anunciar en video un
@@ -1180,7 +1191,6 @@ Con doce títulos nuevos entrando en tres semanas, es la ventana en la que más
 valía — y sin él no se podrá separar empaquetado de distribución en ninguno de
 los dos slates.
 
-
 ## Measurement — track results before batch #2
 
 Next batch's topics should be chosen from **what actually performed** here
@@ -1190,7 +1200,7 @@ reviewed with the user before picking the next 3. Baseline stats live on
 
 ## Open / to refine
 
-- Exact minimum-viable cadence he can *guarantee* (habit before volume).
+- Exact minimum-viable cadence he can _guarantee_ (habit before volume).
 - ~~Which specific comparison topics to batch first.~~ → resolved above
   (first batch defined 2026-07-16).
 - When/whether to introduce the first monetization surface (product vs
@@ -1200,44 +1210,43 @@ reviewed with the user before picking the next 3. Baseline stats live on
 
 - [[absadev]] — the brand/channel + current stats baseline
 
-
 ## Batch #7 — 14 → 30 sep, día sí día no, y el primer test deliberado de "nivel de entrada" (2026-08-19)
 
 **Pedido por el usuario el 2026-08-19.** Tiene calendario cubierto hasta el
 **12 sep** (batch #5 + el batch grabado el 18-ago). Este slate cubre del **14 al
 30 sep publicando en días alternos**: 9 shorts.
 
-| Fecha | Video | Serie | Función |
-|---|---|---|---|
-| dom 14 sep | *"Un señor de 60 me dijo que no entiende nada de lo que subo"* — qué es un modelo de IA, sin código | **9 — IA sin jerga #1** | apertura del test + registro (mitad pikacodes) |
-| mar 16 sep | ¿IA, machine learning y ChatGPT son lo mismo? | 9 — IA sin jerga #2 | pool de búsqueda alto |
-| jue 18 sep | El proyecto que sí me está dando dinero (FitExe) ⚠️ ver nota | 5 — Cómo llegué aquí | arco **cumplido**, sustituye al medio maratón |
-| sáb 20 sep | Qué IA uso para programar y cuál dejé de usar | 3 — Comparaciones | formato de mayor afinidad |
-| lun 22 sep | ¿Por qué ChatGPT inventa cosas? (y cuándo no creerle) | 9 — IA sin jerga #3 | el más útil a un profesional no-dev |
-| mié 24 sep | **7 días de Swift — día 1** (sólo si la sesión 1 ya está hecha) | 2 — Camino a AI Engineer | reintento bajo la regla del 18-ago |
-| vie 26 sep | Qué de la maestría sí uso en la chamba | 2 — Camino a AI Engineer | utilidad, arco vivo |
-| dom 28 sep | Conseguir Chamba Dev #8 — las preguntas nuevas que me dejaron | 6 — respuesta a comentarios | motor comentario→video, esta vez **ejecutado** |
-| mar 30 sep | El error que cometí en mis primeros años como dev | 5 — Cómo llegué aquí | vulnerabilidad + búsqueda evergreen |
+| Fecha      | Video                                                                                               | Serie                       | Función                                        |
+| ---------- | --------------------------------------------------------------------------------------------------- | --------------------------- | ---------------------------------------------- |
+| dom 14 sep | _"Un señor de 60 me dijo que no entiende nada de lo que subo"_ — qué es un modelo de IA, sin código | **9 — IA sin jerga #1**     | apertura del test + registro (mitad pikacodes) |
+| mar 16 sep | ¿IA, machine learning y ChatGPT son lo mismo?                                                       | 9 — IA sin jerga #2         | pool de búsqueda alto                          |
+| jue 18 sep | El proyecto que sí me está dando dinero (FitExe) ⚠️ ver nota                                        | 5 — Cómo llegué aquí        | arco **cumplido**, sustituye al medio maratón  |
+| sáb 20 sep | Qué IA uso para programar y cuál dejé de usar                                                       | 3 — Comparaciones           | formato de mayor afinidad                      |
+| lun 22 sep | ¿Por qué ChatGPT inventa cosas? (y cuándo no creerle)                                               | 9 — IA sin jerga #3         | el más útil a un profesional no-dev            |
+| mié 24 sep | **7 días de Swift — día 1** (sólo si la sesión 1 ya está hecha)                                     | 2 — Camino a AI Engineer    | reintento bajo la regla del 18-ago             |
+| vie 26 sep | Qué de la maestría sí uso en la chamba                                                              | 2 — Camino a AI Engineer    | utilidad, arco vivo                            |
+| dom 28 sep | Conseguir Chamba Dev #8 — las preguntas nuevas que me dejaron                                       | 6 — respuesta a comentarios | motor comentario→video, esta vez **ejecutado** |
+| mar 30 sep | El error que cometí en mis primeros años como dev                                                   | 5 — Cómo llegué aquí        | vulnerabilidad + búsqueda evergreen            |
 
 **Mix:** 3 de nivel de entrada (test), 3 de identidad/arco, 2 de utilidad dev,
-1 de bucle de comentarios. Mantiene la ponderación hacia la mitad *pikacodes*
+1 de bucle de comentarios. Mantiene la ponderación hacia la mitad _pikacodes_
 adoptada el 10-ago.
 
 ### Revisión del mismo día: dos videos cambiados y una frontera de marca declarada
 
-El usuario revisó el slate el **2026-08-19** y descartó dos: *"Medio maratón: qué
-pasó de verdad"* y *"3 meses publicando: los números reales"*. Los otros siete
+El usuario revisó el slate el **2026-08-19** y descartó dos: _"Medio maratón: qué
+pasó de verdad"_ y _"3 meses publicando: los números reales"_. Los otros siete
 quedan **sin cambios**. Se sustituyeron por dos de la Serie 5 para no perder la
 ponderación hacia identidad (sin ellos el batch quedaba 5 de utilidad contra 2 de
 identidad, al revés de la recomendación del 10-ago).
 
 **1. El running sale de [[absadev]] y se declara de [[absa-garcia]].** Razón del
-usuario: *"el del medio maratón lo veo más para Absa Garcia, mi otra red social"*.
+usuario: _"el del medio maratón lo veo más para Absa Garcia, mi otra red social"_.
 Es la primera vez que la frontera entre las dos marcas se declara de forma
 explícita en vez de decidirse caso por caso.
 
 > ⚠️ **Discrepancia con el registro previo, sin reescribirlo.** El 29-jul esta
-> página programó el crossover de running en Absadev *a propósito*, con el
+> página programó el crossover de running en Absadev _a propósito_, con el
 > argumento de que la audiencia no-dev de TikTok lo recibiría bien, y el **batch
 > grabado el 18-ago incluye un video de "medio maratón" en Absadev** — ya grabado,
 > publicando antes del 12 sep. O sea: el criterio cambió **después** de grabar,
@@ -1246,7 +1255,7 @@ explícita en vez de decidirse caso por caso.
 > 18-ago rinde por encima de la media en Absadev, esta frontera merece
 > reabrirse — es el dato que la decidiría, y llega justo antes del batch #7.
 
-**2. El video de números no se pierde, cambia de sitio.** *"3 meses publicando"*
+**2. El video de números no se pierde, cambia de sitio.** _"3 meses publicando"_
 era transparencia de métricas y el usuario lo siente fuera de lugar aquí. Lectura
 honesta: **el canal no tiene todavía un buen número que contar** — SPV 0.21,
 Retention en negativo, y el export de Studio sigue sin jalarse desde el 10-ago.
@@ -1257,7 +1266,7 @@ Candidato natural para cuando exista el export de Studio o una racha real.
 revenue de un producto con **socio 50/50** ([[carlos-emilio-blanco]]), y esa
 página registra que precios, revenue y **comunicación pública** son decisión
 conjunta. **Requiere ok de Emilio antes de grabar.** Si no lo hay, la versión sin
-cifras (*"cómo conseguí que un gimnasio usara mi app"*, producto y proceso, sin
+cifras (_"cómo conseguí que un gimnasio usara mi app"_, producto y proceso, sin
 MX$) no toca la restricción y sirve igual — o se cae a una comparación de la
 Serie 3, el formato de menor fricción.
 
@@ -1268,14 +1277,14 @@ grabación**: el máximo ejecutado de la historia registrada es 7 (batch #5,
 guionizado) / 5 (grabados el 18-ago). Recomendación: dos sesiones (5 + 4).
 
 ⚠️ **El 24 sep es condicional.** Por la regla que salió del batch del 18-ago
-(*no anunciar un arco de aprendizaje hasta tener la primera sesión hecha*), ese
+(_no anunciar un arco de aprendizaje hasta tener la primera sesión hecha_), ese
 video **no se graba** si la sesión 1 de Swift no ocurrió. Sustituto de reserva:
 una comparación más (Serie 3), que es el formato de menor fricción.
 
 ### El dato nuevo: un espectador de 60+ años, no-dev, que no entiende nada
 
 **Reportado por el usuario el 2026-08-19:** un amigo de su padre, médico, 60+
-años, **ve los shorts** pero *"se siente perdido"* porque no sabe de IA.
+años, **ve los shorts** pero _"se siente perdido"_ porque no sabe de IA.
 Es el primer feedback cualitativo de un espectador no-dev registrado en el wiki.
 
 **Qué confirma y qué no:**
@@ -1288,12 +1297,12 @@ Es el primer feedback cualitativo de un espectador no-dev registrado en el wiki.
    (10-ago). Contenido ancho ya se probó una vez en este canal y produjo vistas
    sin comunidad. Un pivote completo a "IA para todos" es la misma apuesta con
    otro tema.
-3. **Pero *no* es contenido fuera de nicho.** La corrección #1 del 16-jul
+3. **Pero _no_ es contenido fuera de nicho.** La corrección #1 del 16-jul
    (matar lo off-niche) se refería al video de fútbol, que rompía la señal de
-   tema. *"Qué es un modelo de IA"* está dentro del posicionamiento declarado
-   (*"Documentando mi camino de Dev a AI Engineer"*): cambia la **profundidad**,
+   tema. _"Qué es un modelo de IA"_ está dentro del posicionamiento declarado
+   (_"Documentando mi camino de Dev a AI Engineer"_): cambia la **profundidad**,
    no el tema. Y la doctrina del 14-ago dice que el techo de alcance lo pone el
-   *interés en el tema* — el pool de búsqueda de "qué es la IA" es órdenes de
+   _interés en el tema_ — el pool de búsqueda de "qué es la IA" es órdenes de
    magnitud mayor que el de "Flutter vs React Native".
 
 ⚠️ **Sesgo de la fuente, nombrado (regla de [[falacia-narrativa-y-pruebas-silenciosas]]):**
@@ -1374,19 +1383,19 @@ qué funcionó, nunca qué quiere hacer el creador).
 
 1. **Los clips REEMPLAZAN el calendario de shorts, no se apilan encima.** El
    usuario venía en **4.3 videos/semana** con dos slates colisionando contra un
-   presupuesto de 4-6 h. Si los clips se publican *además*, esto es el patrón de
+   presupuesto de 4-6 h. Si los clips se publican _además_, esto es el patrón de
    sobre-extensión —el mecanismo con el que abandonó nueve veces— disfrazado de
    apalancamiento. **Condición de refutación: si la cadencia total supera 3.5
    videos/semana durante dos semanas seguidas, el plan está fallando aunque los
    números suban.**
 2. **Los clips se cortan en el momento de confesión u opinión, no en el de
-   tip.** Dato duro: *Chamba Gringa* #1/#2/#3 hicieron 47 / 23 / 93 vistas con
+   tip.** Dato duro: _Chamba Gringa_ #1/#2/#3 hicieron 47 / 23 / 93 vistas con
    **0.00 SPV y 0 comentarios los tres** — y eso es exactamente lo que sale por
    default de cortar a alguien hablando a cámara. Lo que convierte es la mitad
    pikacodes: Swift **9.48 SPV**, tesis **5.49**.
 3. **Sólo se batchean temas evergreen.** La mitad del catálogo del show es de
-   noticia (*Gemini 3.0*, *OpenAI acaba de cambiar…*, *Copilot vs Gemini*,
-   *industria tech 2025*). A 1/mes, el episodio #4 sale con material de hace
+   noticia (_Gemini 3.0_, _OpenAI acaba de cambiar…_, _Copilot vs Gemini_,
+   _industria tech 2025_). A 1/mes, el episodio #4 sale con material de hace
    4 meses. Las noticias se graban sueltas o no se graban.
 
 ### El slate de 4 (evergreen, 8-10 min)
@@ -1397,24 +1406,24 @@ registrado como **hipótesis, no hallazgo** — reiniciar es la ocasión de prob
 en condiciones limpias. Beneficio secundario: episodios cortos dan clips más
 limpios.
 
-| # | Tema | Serie | Formato | Material previo validado |
-|---|---|---|---|---|
-| 1 | La carrera de la rata del programador moderno | 8 (Fuera del código) | solo | **ep. 010 — 25 oyentes únicos, #1 real del show** |
-| 2 | Maestría vs experiencia: cuál te consigue la chamba | 3 (Comparaciones) + 5 | solo | ep. 022 (10 oyentes) + short de la tesis (**5.49 SPV**) |
-| 3 | Sobrevivir la chamba gringa | 1 (la apuesta de monopolio) | **invitado** | Serie 1 completa en shorts |
-| 4 | Nuestro side project por fin cobra | 6 (Código por gusto) | **invitado: [[carlos-emilio-blanco]]** | ep. 021 (16 oyentes) + short FitExe 11-ago |
+| #   | Tema                                                | Serie                       | Formato                                | Material previo validado                                |
+| --- | --------------------------------------------------- | --------------------------- | -------------------------------------- | ------------------------------------------------------- |
+| 1   | La carrera de la rata del programador moderno       | 8 (Fuera del código)        | solo                                   | **ep. 010 — 25 oyentes únicos, #1 real del show**       |
+| 2   | Maestría vs experiencia: cuál te consigue la chamba | 3 (Comparaciones) + 5       | solo                                   | ep. 022 (10 oyentes) + short de la tesis (**5.49 SPV**) |
+| 3   | Sobrevivir la chamba gringa                         | 1 (la apuesta de monopolio) | **invitado**                           | Serie 1 completa en shorts                              |
+| 4   | Nuestro side project por fin cobra                  | 6 (Código por gusto)        | **invitado: [[carlos-emilio-blanco]]** | ep. 021 (16 oyentes) + short FitExe 11-ago              |
 
 **Los dos solos se graban ya; los dos con invitado dependen de agenda.**
 
 **Por qué invitados en 2 de 4:** el podcast solo **no adquiere público** — sólo
 recircula el que ya existe. El invitado es la única pieza del plan que trae
 audiencia nueva, ya estaba listado como palanca de los 90 días, y **no es una
-habilidad por adquirir sino dormida**: *Café con Absa* llegó a **Listen Score 29
+habilidad por adquirir sino dormida**: _Café con Absa_ llegó a **Listen Score 29
 (top 10% mundial)** con ese formato (ver [[absa-garcia]]).
 
 **El #4 es el más fuerte del slate y es nuevo:** [[fitexe]] ya cobra MX$600/mes
-de un gimnasio real, con socio 50/50. *"5 ideas de side projects para pagar la
-renta"* (ep. 021) era hipotético; ahora hay una cifra y un segundo protagonista
+de un gimnasio real, con socio 50/50. _"5 ideas de side projects para pagar la
+renta"_ (ep. 021) era hipotético; ahora hay una cifra y un segundo protagonista
 que no cuesta agenda externa. ⚠️ **Requiere el visto bueno de Emilio antes de
 grabarse** — es decisor conjunto en comunicación pública, no invitado a secas.
 
@@ -1424,11 +1433,11 @@ Observación del usuario, adoptada: **la misma grabación sale con títulos
 distintos en cada plataforma, porque el consumidor está en un estado distinto.**
 El wiki no tenía esto escrito en ningún lado.
 
-| | **Spotify** | **YouTube (largo)** |
-|---|---|---|
-| Quién lo ve | ya suscrito, hojeando un feed | frío, llegando por búsqueda |
-| Qué necesita el título | continuidad de marca, ubicación en la serie | la consulta buscable y la tensión |
-| Forma | `0NN. Tema declarativo` | pregunta/promesa, consulta delante |
+|                        | **Spotify**                                 | **YouTube (largo)**                |
+| ---------------------- | ------------------------------------------- | ---------------------------------- |
+| Quién lo ve            | ya suscrito, hojeando un feed               | frío, llegando por búsqueda        |
+| Qué necesita el título | continuidad de marca, ubicación en la serie | la consulta buscable y la tensión  |
+| Forma                  | `0NN. Tema declarativo`                     | pregunta/promesa, consulta delante |
 
 Se apoya en dato propio, no en costumbre: **35.0% del tráfico del canal es
 Búsqueda de YouTube** contra **9.9% de Sugeridos+Browse**, y la corrección del
@@ -1438,12 +1447,12 @@ histórico del show lo usó durante 23 entregas.
 
 Ejemplos del slate:
 
-| Spotify | YouTube |
-|---|---|
-| `024. La carrera de la rata del programador moderno` | Burnout de programador: por qué subir de sueldo no lo arregla |
-| `025. Maestría vs experiencia` | ¿Vale la pena una maestría en IA para programar? |
-| `026. Sobrevivir la chamba gringa — con [invitado]` | Trabajar remoto para EE.UU. desde LatAm: lo que nadie te advierte |
-| `027. El side project que por fin cobra — con Emilio` | Nuestro side project ya genera dinero: cuánto y cómo |
+| Spotify                                               | YouTube                                                           |
+| ----------------------------------------------------- | ----------------------------------------------------------------- |
+| `024. La carrera de la rata del programador moderno`  | Burnout de programador: por qué subir de sueldo no lo arregla     |
+| `025. Maestría vs experiencia`                        | ¿Vale la pena una maestría en IA para programar?                  |
+| `026. Sobrevivir la chamba gringa — con [invitado]`   | Trabajar remoto para EE.UU. desde LatAm: lo que nadie te advierte |
+| `027. El side project que por fin cobra — con Emilio` | Nuestro side project ya genera dinero: cuánto y cómo              |
 
 ⚠️ **Esto es hipótesis, no hallazgo.** Nace de un mecanismo plausible + el dato
 de reparto de tráfico, no de una prueba. **Condición de refutación:** si los
@@ -1458,7 +1467,7 @@ exista el export de Studio, la doctrina se reescribe.
 
 Abierto desde el 10-ago. Con **7 títulos de búsqueda del batch #5 + 4 títulos
 largos nuevos** entrando, es la ventana en la que más ha valido: es el único dato
-capaz de separar *falla por empaquetado* de *falla por distribución*, y ahora
+capaz de separar _falla por empaquetado_ de _falla por distribución_, y ahora
 también el único que puede validar o tumbar la doctrina de dos títulos.
 
 **Petición de dato secundaria, nueva:** el **% de escucha real** del podcast.
@@ -1480,39 +1489,39 @@ espectador, no viene de un dato, y es una sola opinión. Se registra porque
 
 ### Con qué converge (dato ya registrado, no nuevo)
 
-| Video | Qué es | SPV |
-|---|---|---:|
-| Amo Flutter… y aun así voy a aprender Swift | confesión personal | **9.48** |
-| Ya estoy haciendo la tesis | lo que le está pasando | **5.49** |
-| El error de los devs latinos al hablar inglés | enseñanza/tip | **0.00** |
-| Chamba Gringa #1 / #2 / #3 | enseñanza/tip | **0.00 los tres**, 0 comentarios |
+| Video                                         | Qué es                 |                              SPV |
+| --------------------------------------------- | ---------------------- | -------------------------------: |
+| Amo Flutter… y aun así voy a aprender Swift   | confesión personal     |                         **9.48** |
+| Ya estoy haciendo la tesis                    | lo que le está pasando |                         **5.49** |
+| El error de los devs latinos al hablar inglés | enseñanza/tip          |                         **0.00** |
+| Chamba Gringa #1 / #2 / #3                    | enseñanza/tip          | **0.00 los tres**, 0 comentarios |
 
-Y ya estaba escrito en dos sitios independientes: *"la gente comenta
-sentimientos, no tips"* (§contraste devcaress↔pikacodes, 21-jul) y la condición
-#2 de la reactivación del podcast (*"los clips se cortan en el momento de
-confesión u opinión, no en el de tip"*, 19-ago). Daniel llega a lo mismo **sin
+Y ya estaba escrito en dos sitios independientes: _"la gente comenta
+sentimientos, no tips"_ (§contraste devcaress↔pikacodes, 21-jul) y la condición
+#2 de la reactivación del podcast (_"los clips se cortan en el momento de
+confesión u opinión, no en el de tip"_, 19-ago). Daniel llega a lo mismo **sin
 haber visto ninguno de esos números**. Eso es lo que le da peso: es evidencia
 independiente, no un eco.
 
 ### Dónde el consejo, tomado al pie de la letra, se rompe
 
 **El video que más convierte en la historia del canal es un anuncio de
-aprendizaje.** 9.48 SPV, y era literalmente *"voy a aprender Swift"*. Aplicar
+aprendizaje.** 9.48 SPV, y era literalmente _"voy a aprender Swift"_. Aplicar
 "no hables de aprender" como regla habría borrado la mejor pieza del expediente.
 
 El eje que de verdad separa las dos columnas de la tabla **no es aprender vs. no
 aprender**, son otros dos:
 
 1. **Contar vs. enseñar.** Los que convierten narran; los que no, instruyen.
-2. **Hecho vivido vs. promesa futura.** *"Ya estoy haciendo la tesis"* es un
-   hecho. *"Voy a aprender Swift"* es una promesa — y **esa promesa se incumplió
+2. **Hecho vivido vs. promesa futura.** _"Ya estoy haciendo la tesis"_ es un
+   hecho. _"Voy a aprender Swift"_ es una promesa — y **esa promesa se incumplió
    dos veces** (23-jul anunciada, 9-ago re-enmarcada, 18-ago declarada detenida;
-   ver [[absadev]]). Convirtió altísimo *y* dejó una deuda con los suscriptores
+   ver [[absadev]]). Convirtió altísimo _y_ dejó una deuda con los suscriptores
    que llegaron por ella.
 
 Leído así, el consejo de Daniel es la **generalización de la regla que este wiki
-ya adoptó el 18-ago** (*no anunciar un arco de aprendizaje hasta tener la primera
-sesión hecha*). Lo que él aporta es el motivo estructural, no la táctica:
+ya adoptó el 18-ago** (_no anunciar un arco de aprendizaje hasta tener la primera
+sesión hecha_). Lo que él aporta es el motivo estructural, no la táctica:
 **"lo que me pasa" tiene suministro ilimitado y coste de investigación cero, y
 no lo puede incumplir un calendario.** Eso ataca directamente la restricción real
 —4-6 h/semana— y el modo de fallo histórico del creador, que es abandonar por
@@ -1539,7 +1548,7 @@ explícita entre dos señales cualitativas, ambas n = 1:
 - el par dev pide **menos explicación y más vida**.
 
 Recomendación mínima que satisface a las dos: el #1 del batch ya está envuelto en
-un hecho vivido (*"un señor de 60 me dijo que no entiende nada"*). **Que los otros
+un hecho vivido (_"un señor de 60 me dijo que no entiende nada"_). **Que los otros
 dos de la Serie 9 abran igual** — incidente primero, explicación después. Así el
 test de nivel de entrada sigue siendo un test, sin regalar la apertura.
 
@@ -1571,35 +1580,35 @@ Cada pieza tiene que salir de **un hecho ya registrado en este wiki**, con fecha
 que le pasó al usuario. No inventé experiencias: barrí [[absadev]],
 [[estrategia-contenido-absadev]], [[fitexe]] y [[blackicelabs-podcast]] buscando
 incidentes fechados y esos son los que entran. **Ángulo aplicado:** prioricé los
-hechos con *deuda o fricción* (promesa incumplida, cosa que no entendió, cosa que
+hechos con _deuda o fricción_ (promesa incumplida, cosa que no entendió, cosa que
 abandonó) por encima de los hechos con logro, porque la tabla de SPV dice que lo
 que convierte es la confesión, no el trofeo. Si al usuario le interesa más el
 ángulo de logro, esto se rebaraja.
 
 ### Batch #7 reescrito — "Serie 10: Lo que me está pasando" (14 → 30 sep)
 
-| Fecha | Apertura (primera frase = el hecho) | De dónde sale el hecho | Qué se cuenta después |
-|---|---|---|---|
-| dom 14 sep | *"Un señor de 60 me dijo que no entiende nada de lo que subo."* | feedback del médico, 19-ago | qué es un modelo de IA, sin código — **sobrevive de la Serie 9** |
-| mar 16 sep | *"Hace un mes dije en este canal que iba a aprender Swift. No lo hice."* | promesa detenida, 18-ago | por qué se cayó, qué ganó la prioridad, y el reintento chico con fecha |
-| jue 18 sep | *"Un desconocido me mandó siete preguntas por DM y con eso hice un mes de contenido."* | inbound de Instagram, 16-ago | la que más se repitió y qué le contestó |
-| sáb 20 sep | *"Un gimnasio de verdad nos está pagando por la app."* ⚠️ ok de Emilio | [[fitexe]], MX$600/mes | cómo llegó ahí — sin cifras si no hay ok |
-| lun 22 sep | *"Le pregunté a la IA algo de mi propia chamba y me inventó la respuesta."* | Serie 9 #3 reencuadrada | por qué alucina, y cuándo no creerle |
-| mié 24 sep | *"Voy a la mitad de la tesis y nadie me avisó de esta parte."* | tesis en curso, [[absadev]] | lo que la maestría no te dice; hereda el 5.49 SPV del short original |
-| vie 26 sep | *"Llevo desde 2017 haciendo contenido y lo he dejado nueve veces."* | flagship, ya escrito 21-jul | por qué esta vez está grabando por lotes |
-| dom 28 sep | *"Me tocó una junta en inglés en la que no entendí ni la mitad."* | trabajo en entorno gringo, perfil del creador | lo que hace ahora en esas juntas |
-| mar 30 sep | *"Llevo un mes metiendo todo lo que aprendo en un cerebro de archivos de texto."* | este wiki, en construcción desde 14-jul; [[daniel]] | qué es, por qué no Notion, para qué le sirve |
+| Fecha      | Apertura (primera frase = el hecho)                                                    | De dónde sale el hecho                              | Qué se cuenta después                                                  |
+| ---------- | -------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------------------------------------------------- |
+| dom 14 sep | _"Un señor de 60 me dijo que no entiende nada de lo que subo."_                        | feedback del médico, 19-ago                         | qué es un modelo de IA, sin código — **sobrevive de la Serie 9**       |
+| mar 16 sep | _"Hace un mes dije en este canal que iba a aprender Swift. No lo hice."_               | promesa detenida, 18-ago                            | por qué se cayó, qué ganó la prioridad, y el reintento chico con fecha |
+| jue 18 sep | _"Un desconocido me mandó siete preguntas por DM y con eso hice un mes de contenido."_ | inbound de Instagram, 16-ago                        | la que más se repitió y qué le contestó                                |
+| sáb 20 sep | _"Un gimnasio de verdad nos está pagando por la app."_ ⚠️ ok de Emilio                 | [[fitexe]], MX$600/mes                              | cómo llegó ahí — sin cifras si no hay ok                               |
+| lun 22 sep | _"Le pregunté a la IA algo de mi propia chamba y me inventó la respuesta."_            | Serie 9 #3 reencuadrada                             | por qué alucina, y cuándo no creerle                                   |
+| mié 24 sep | _"Voy a la mitad de la tesis y nadie me avisó de esta parte."_                         | tesis en curso, [[absadev]]                         | lo que la maestría no te dice; hereda el 5.49 SPV del short original   |
+| vie 26 sep | _"Llevo desde 2017 haciendo contenido y lo he dejado nueve veces."_                    | flagship, ya escrito 21-jul                         | por qué esta vez está grabando por lotes                               |
+| dom 28 sep | _"Me tocó una junta en inglés en la que no entendí ni la mitad."_                      | trabajo en entorno gringo, perfil del creador       | lo que hace ahora en esas juntas                                       |
+| mar 30 sep | _"Llevo un mes metiendo todo lo que aprendo en un cerebro de archivos de texto."_      | este wiki, en construcción desde 14-jul; [[daniel]] | qué es, por qué no Notion, para qué le sirve                           |
 
 **Qué cambió respecto al slate del 19-ago, en una línea cada uno:**
 
 - **Sobrevive 1 de los 3 de Serie 9** (el del señor de 60, que ya abría por un
   hecho) y **uno se reencuadra** (la alucinación, ahora contada como algo que le
-  pasó a él). **Sale** *"¿IA, machine learning y ChatGPT son lo mismo?"*: es
+  pasó a él). **Sale** _"¿IA, machine learning y ChatGPT son lo mismo?"_: es
   explicación pura sin incidente que la sostenga, y era el más lejos de la regla.
-- **Sale** *"Qué IA uso para programar y cuál dejé de usar"* (Serie 3,
-  comparación) y *"Qué de la maestría sí uso en la chamba"*: los dos son buenos y
+- **Sale** _"Qué IA uso para programar y cuál dejé de usar"_ (Serie 3,
+  comparación) y _"Qué de la maestría sí uso en la chamba"_: los dos son buenos y
   los dos son enseñanza. Vuelven al pool, no se pierden.
-- **Sale** *"Conseguir Chamba Dev #8"*: la Serie 1 completa hizo **0.00 SPV y 0
+- **Sale** _"Conseguir Chamba Dev #8"_: la Serie 1 completa hizo **0.00 SPV y 0
   comentarios**; el bucle comentario→video se conserva, pero ahora entra por el
   DM de Instagram, que es el que sí produjo algo.
 - **Entra el video de Swift incumplido**, que es la pieza que este expediente
@@ -1608,8 +1617,8 @@ que convierte es la confesión, no el trofeo. Si al usuario le interesa más el
   y es, literalmente, "lo que me pasa".
 
 ⚠️ **La Serie 9 pierde su test limpio, y hay que decirlo.** Con 1.5 videos en vez
-de 3, la condición de refutación del 19-ago (*"si los tres superan la línea base
-en SPV y comentarios…"*) **ya no es evaluable como estaba escrita**. El costo es
+de 3, la condición de refutación del 19-ago (_"si los tres superan la línea base
+en SPV y comentarios…"_) **ya no es evaluable como estaba escrita**. El costo es
 real: se cambió un experimento diseñado por una regla de guion respaldada por una
 sola opinión. Se acepta a propósito, y queda anotado que el dato del médico de
 60+ sigue **sin poner a prueba**.
@@ -1625,12 +1634,12 @@ Los cuatro temas del 19-ago **se mantienen**: estaban elegidos por dato (oyentes
 por episodio, formato comparación, evergreen). Lo que cambia es **por dónde
 entra cada uno**.
 
-| # | Abre por | Tema que desarrolla | Título Spotify | Título YouTube |
-|---|---|---|---|---|
-| 1 | *"Subí de sueldo y a los tres meses estaba peor que antes."* | la carrera de la rata del programador | `024. La carrera de la rata del programador moderno` | Burnout de programador: por qué subir de sueldo no lo arregla |
-| 2 | *"Estoy pagando una maestría mientras la chamba me pide otra cosa."* | maestría vs experiencia | `025. Maestría vs experiencia` | ¿Vale la pena una maestría en IA para programar? |
-| 3 | *"El primer año trabajando para gringos entendí como la mitad de lo que decían."* | sobrevivir la chamba gringa (invitado) | `026. Sobrevivir la chamba gringa — con [invitado]` | Trabajar remoto para EE.UU. desde LatAm: lo que nadie te advierte |
-| 4 | *"Nos llegó el primer pago de un gimnasio y no sabíamos ni cómo facturarlo."* | el side project que cobra ([[carlos-emilio-blanco]]) | `027. El side project que por fin cobra — con Emilio` | Nuestro side project ya genera dinero: cuánto y cómo |
+| #   | Abre por                                                                          | Tema que desarrolla                                  | Título Spotify                                        | Título YouTube                                                    |
+| --- | --------------------------------------------------------------------------------- | ---------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
+| 1   | _"Subí de sueldo y a los tres meses estaba peor que antes."_                      | la carrera de la rata del programador                | `024. La carrera de la rata del programador moderno`  | Burnout de programador: por qué subir de sueldo no lo arregla     |
+| 2   | _"Estoy pagando una maestría mientras la chamba me pide otra cosa."_              | maestría vs experiencia                              | `025. Maestría vs experiencia`                        | ¿Vale la pena una maestría en IA para programar?                  |
+| 3   | _"El primer año trabajando para gringos entendí como la mitad de lo que decían."_ | sobrevivir la chamba gringa (invitado)               | `026. Sobrevivir la chamba gringa — con [invitado]`   | Trabajar remoto para EE.UU. desde LatAm: lo que nadie te advierte |
+| 4   | _"Nos llegó el primer pago de un gimnasio y no sabíamos ni cómo facturarlo."_     | el side project que cobra ([[carlos-emilio-blanco]]) | `027. El side project que por fin cobra — con Emilio` | Nuestro side project ya genera dinero: cuánto y cómo              |
 
 ⚠️ **La apertura del #1 y la del #4 son plantillas, no citas.** Salen del perfil
 del creador y del hecho de FitExe registrados en el wiki, pero **el wiki no tiene
@@ -1639,7 +1648,7 @@ pasó antes de grabar. Si no hay anécdota real detrás, la apertura se cae: una
 confesión inventada es exactamente lo que la regla intenta evitar.
 
 **Esto refuerza la condición #2 de la reactivación** (los clips se cortan en
-confesión, no en tip): si cada episodio *abre* por un incidente, el clip de mayor
+confesión, no en tip): si cada episodio _abre_ por un incidente, el clip de mayor
 valor ya está grabado en el primer minuto, en vez de haber que buscarlo.
 
 ⚠️ **La condición #1 sigue siendo la que puede tumbar todo:** los clips
@@ -1656,19 +1665,19 @@ graba así.**
 
 **El usuario rechaza 8 de los 9 shorts el 2026-08-20**, horas después de
 escribirlos. Salva sólo el del **30 sep** (el segundo cerebro en archivos de
-texto). Razón textual: *"lo demás no lo sentí como dev"*.
+texto). Razón textual: _"lo demás no lo sentí como dev"_.
 
 **Qué falló, nombrado como error de compresión y no como cambio de opinión del
-usuario.** El ángulo declarado arriba —priorizar hechos con *deuda o fricción*—
+usuario.** El ángulo declarado arriba —priorizar hechos con _deuda o fricción_—
 se cumplió, pero la fricción que fui a buscar fue **la del creador de contenido**:
 la promesa incumplida, la racha rota nueve veces, el DM, la tesis, la junta en
-inglés. Ocho de nueve piezas hablaban de *alguien que hace contenido y estudia*,
-no de *alguien que programa*. El único que sobrevive es el único donde hay
+inglés. Ocho de nueve piezas hablaban de _alguien que hace contenido y estudia_,
+no de _alguien que programa_. El único que sobrevive es el único donde hay
 **artefacto técnico** (archivos de texto, git, sin Notion). Es la trampa #2 del
 propio `CLAUDE.md` en vivo: el compresor eligió qué importaba desde su punto de
 vista, y no era el del usuario.
 
-**Corrección al criterio, de vida larga:** *"lo que me pasa"* en este canal
+**Corrección al criterio, de vida larga:** _"lo que me pasa"_ en este canal
 significa **lo que me pasa programando**, no lo que me pasa como creador. La
 biografía del canal no es el contenido del canal.
 
@@ -1677,16 +1686,16 @@ biografía del canal no es el contenido del canal.
 Se guarda pieza por pieza, con el motivo, para que la próxima propuesta no
 repita el mismo molde. **Esto es un filtro permanente, no una nota de sesión.**
 
-| Propuesta rechazada | Por qué se cayó |
-|---|---|
-| *"Hace un mes dije que iba a aprender Swift. No lo hice."* | meta-canal: le habla a los suscriptores sobre una promesa del canal, no al dev |
-| *"Un desconocido me mandó 7 preguntas por DM y con eso hice un mes de contenido."* | el hecho es de producción de contenido; el dev no aparece |
-| *"Llevo desde 2017 haciendo contenido y lo he dejado nueve veces."* | biografía de creador — el tema es la constancia, no el oficio |
-| *"Voy a la mitad de la tesis y nadie me avisó de esta parte."* | académico, no técnico: no hay artefacto ni decisión de código |
-| *"Me tocó una junta en inglés en la que no entendí ni la mitad."* | idioma y ambiente, no código; la chamba gringa sirve **en code review y PRs**, no en la junta |
-| *"Un señor de 60 me dijo que no entiende nada de lo que subo."* | el incidente es sobre la audiencia del canal; explicación de nivel de entrada disfrazada |
-| *"Le pregunté a la IA algo de mi chamba y me inventó la respuesta."* | iba en la dirección correcta pero quedó genérico: sin el caso concreto de código, es opinión sobre IA, no anécdota |
-| *"Un gimnasio de verdad nos está pagando por la app."* | no rechazado por tema —[[fitexe]] sigue en pie— sino porque se contó como hito de negocio y no como problema técnico resuelto |
+| Propuesta rechazada                                                                | Por qué se cayó                                                                                                               |
+| ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| _"Hace un mes dije que iba a aprender Swift. No lo hice."_                         | meta-canal: le habla a los suscriptores sobre una promesa del canal, no al dev                                                |
+| _"Un desconocido me mandó 7 preguntas por DM y con eso hice un mes de contenido."_ | el hecho es de producción de contenido; el dev no aparece                                                                     |
+| _"Llevo desde 2017 haciendo contenido y lo he dejado nueve veces."_                | biografía de creador — el tema es la constancia, no el oficio                                                                 |
+| _"Voy a la mitad de la tesis y nadie me avisó de esta parte."_                     | académico, no técnico: no hay artefacto ni decisión de código                                                                 |
+| _"Me tocó una junta en inglés en la que no entendí ni la mitad."_                  | idioma y ambiente, no código; la chamba gringa sirve **en code review y PRs**, no en la junta                                 |
+| _"Un señor de 60 me dijo que no entiende nada de lo que subo."_                    | el incidente es sobre la audiencia del canal; explicación de nivel de entrada disfrazada                                      |
+| _"Le pregunté a la IA algo de mi chamba y me inventó la respuesta."_               | iba en la dirección correcta pero quedó genérico: sin el caso concreto de código, es opinión sobre IA, no anécdota            |
+| _"Un gimnasio de verdad nos está pagando por la app."_                             | no rechazado por tema —[[fitexe]] sigue en pie— sino porque se contó como hito de negocio y no como problema técnico resuelto |
 
 **Regla que sale de la lista:** si la anécdota se puede contar sin mencionar
 código, arquitectura, una herramienta o una decisión técnica, **no es de este
@@ -1696,7 +1705,7 @@ pieza necesita un **artefacto** — algo que se pueda enseñar en pantalla.
 **Registro adicional (2026-08-20), tono elegido por el usuario:** de los cuatro
 registros posibles prefiere **opinión contra corriente**, por encima de la
 confesión de error. No contradice nada: la condición #2 de la reactivación del
-podcast ya nombraba *"confesión **u opinión**"* como el punto de corte que
+podcast ya nombraba _"confesión **u opinión**"_ como el punto de corte que
 convierte. Sí desplaza el énfasis de la tabla de SPV, que hasta hoy sólo tenía
 evidencia del lado confesión. **Las cuatro venas quedan abiertas** —bugs y
 producción, herramientas que se construye, la chamba gringa en código, IA en el
@@ -1708,28 +1717,28 @@ plan aprobado; la Serie 10 queda como intento fallido, documentado, no borrado.
 ### Instrumento validado: qué forma de pregunta sí produce material (2026-08-20)
 
 Tras el rechazo de la Serie 10, el usuario pidió preguntas en vez de propuestas.
-**La primera tanda no prendió** (preguntas abstractas y superlativas: *"el bug que
-más te ha costado"*, *"qué has roto en producción"*). La segunda sí: cambió el
+**La primera tanda no prendió** (preguntas abstractas y superlativas: _"el bug que
+más te ha costado"_, _"qué has roto en producción"_). La segunda sí: cambió el
 método a **lo último en vez de lo mejor**, **anclaje en repos propios** y
 **afirmaciones para reaccionar**. El usuario marcó ocho como buenas.
 
 ⚠️ **Estado exacto: eligió las preguntas, todavía no las contestó.** Esto valida
-la *forma*, no produce todavía el contenido.
+la _forma_, no produce todavía el contenido.
 
 **Las ocho que funcionaron:**
 
 1. ¿Cuál fue el último PR tuyo que tardó más de lo esperado, y por qué se atoró?
 2. ¿Qué parte de [[fitexe]] ya reescribiste dos veces o más?
 3. ¿Qué decisión técnica tomaste en FitExe que en la chamba no te dejarían tomar?
-4. Reacciona: *"escribir tests en un side project es perder el tiempo"*
-5. Reacciona: *"TypeScript en modo estricto estorba más de lo que ayuda"*
-6. Reacciona: *"clean architecture en una app móvil es sobreingeniería"*
-7. Reacciona: *"un junior hoy no necesita aprender a programar sin IA"*
+4. Reacciona: _"escribir tests en un side project es perder el tiempo"_
+5. Reacciona: _"TypeScript en modo estricto estorba más de lo que ayuda"_
+6. Reacciona: _"clean architecture en una app móvil es sobreingeniería"_
+7. Reacciona: _"un junior hoy no necesita aprender a programar sin IA"_
 8. ¿Qué tienes en tu setup que ningún otro dev que conozcas tenga?
 
 **Por qué esta forma funciona y la otra no:** la pregunta superlativa obliga a
 buscar en toda la memoria y devuelve lo genérico; la pregunta anclada
-(*el último*, *en tu repo*, *sí o no a esta frase*) devuelve un caso con detalle.
+(_el último_, _en tu repo_, _sí o no a esta frase_) devuelve un caso con detalle.
 Es un hallazgo de **vida larga** y aplica a todo batch futuro, no sólo a éste.
 
 #### Lo que descartó también dice algo
@@ -1738,9 +1747,9 @@ De 18 preguntas dejó fuera bloques enteros y el patrón es limpio:
 
 - **Nada de "lo último / lo mundano"** (qué commiteaste, qué tienes abierto, en
   qué se te fue la tarde).
-- **Nada de romper cosas** — ni el bug caro, ni lo que tiró producción, ni *"qué
-  está feo por dentro y funciona igual"*, ni *"qué se te cayó con un usuario real
-  enfrente"*, ni el archivo que daría pena enseñar.
+- **Nada de romper cosas** — ni el bug caro, ni lo que tiró producción, ni _"qué
+  está feo por dentro y funciona igual"_, ni _"qué se te cayó con un usuario real
+  enfrente"_, ni el archivo que daría pena enseñar.
 - **Sí** decisiones con criterio detrás (PR atorado, reescrituras, libertad
   técnica del proyecto propio) y **sí** las cuatro afirmaciones de opinión.
 
@@ -1751,8 +1760,8 @@ el propio creador.
 
 ⚠️ **Tensión con el dato, sin resolver.** La tabla de SPV que respalda toda esta
 línea (Swift 9.48, tesis 5.49) es de **confesión de vulnerabilidad**, no de
-opinión técnica: *"voy a aprender Swift porque no sé"* y *"estoy en medio de la
-tesis"* son admisiones. La evidencia del canal a favor de la opinión pura es
+opinión técnica: _"voy a aprender Swift porque no sé"_ y _"estoy en medio de la
+tesis"_ son admisiones. La evidencia del canal a favor de la opinión pura es
 **cero** — no en contra, simplemente inexistente. **Condición de refutación:** si
 los shorts de opinión técnica quedan por debajo de la línea base de SPV mientras
 los de confesión la superan, el eje que convierte es vulnerabilidad y no criterio,
@@ -1781,12 +1790,12 @@ Flutter 4.0 24, monetizar Flutter 23, Node vs Python 22) **tienen los cuatro una
 contraparte en DevTalles**. Y dos de los cuatro temas del slate aprobado el
 19-ago también la tienen:
 
-| Slate aprobado 19-ago | Contraparte en DevTalles |
-|---|---|
-| #1 La carrera de la rata | *Cuando programar deja de ser divertido* + *Ansiedad como desarrollador* |
-| #2 Maestría vs experiencia | *Educación formal vs informal* |
-| #3 Sobrevivir la chamba gringa | *Programar en otro país — experiencia personal* |
-| #4 El side project que por fin cobra | *Cómo cobrar por proyectos* (parcial: **el suyo es hipotético, el del usuario cobra**) |
+| Slate aprobado 19-ago                | Contraparte en DevTalles                                                               |
+| ------------------------------------ | -------------------------------------------------------------------------------------- |
+| #1 La carrera de la rata             | _Cuando programar deja de ser divertido_ + _Ansiedad como desarrollador_               |
+| #2 Maestría vs experiencia           | _Educación formal vs informal_                                                         |
+| #3 Sobrevivir la chamba gringa       | _Programar en otro país — experiencia personal_                                        |
+| #4 El side project que por fin cobra | _Cómo cobrar por proyectos_ (parcial: **el suyo es hipotético, el del usuario cobra**) |
 
 **Esto no tumba el slate** —sigue elegido por dato propio (oyentes por episodio)—
 pero sí **sube el listón del ángulo**: el tema está ocupado por alguien con más
@@ -1804,11 +1813,11 @@ El instrumento validado del 20-ago produjo ocho preguntas. **Tres tienen
 contraparte directa en el catálogo de DevTalles**, generadas por caminos
 independientes:
 
-| Pregunta validada (20-ago) | Tema equivalente en DevTalles |
-|---|---|
-| Reacciona: *"clean architecture en una app móvil es sobreingeniería"* | *¿Qué arquitectura elijo para mi proyecto nuevo?* (evitar sobreingeniería) |
-| Reacciona: *"escribir tests en un side project es perder el tiempo"* | *Refactorización y Testing* |
-| Reacciona: *"un junior hoy no necesita aprender a programar sin IA"* | *Juniors en la era del AI* |
+| Pregunta validada (20-ago)                                            | Tema equivalente en DevTalles                                              |
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Reacciona: _"clean architecture en una app móvil es sobreingeniería"_ | _¿Qué arquitectura elijo para mi proyecto nuevo?_ (evitar sobreingeniería) |
+| Reacciona: _"escribir tests en un side project es perder el tiempo"_  | _Refactorización y Testing_                                                |
+| Reacciona: _"un junior hoy no necesita aprender a programar sin IA"_  | _Juniors en la era del AI_                                                 |
 
 Que dos fuentes independientes aterricen en los mismos tres debates es la señal
 más fuerte del ingest: **son debates vivos del nicho, no invenciones del
@@ -1824,18 +1833,18 @@ de propuestas que escribí fue rechazada 8 de 9** por no sentirse "de dev". Cada
 candidato de abajo declara **su artefacto** — si no hay artefacto que enseñar en
 pantalla, no pasa el filtro y no se graba.
 
-| # | Semilla DevTalles | Ángulo propio (el diferenciador) | Artefacto que se enseña | Evergreen |
-|---|---|---|---|---|
-| A | *Clean architecture / evitar sobreingeniería* | "Clean architecture en móvil **es** sobreingeniería — menos en estas dos cosas" | el árbol feature-first real de [[fitexe]] ([[clean-architecture-feature-first]]) | sí |
-| B | *Vibecoding / Spec Driven Design* | Qué partes de mi app **no podría explicar línea por línea** y qué hago al respecto | diffs generados por Claude Code en su repo | sí |
-| C | *Refactorización y Testing* | "Tests en un side project es perder el tiempo" — y dónde eso se cae | lo que **reescribió dos veces** en FitExe (pregunta 2 del instrumento) | sí |
-| D | *Juniors en la era del AI* | Contra la cifra: por qué **no** repito el 50% que todo el mundo cita | el propio razonamiento; [[limites-de-la-prediccion-experta]] | sí |
-| E | *Monorepos / migrar de framework* | La decisión técnica que en FitExe pudo tomar y **en la chamba no lo dejarían** | commit/PR concreto (pregunta 3 del instrumento) | sí |
-| F | *10 puntos que un senior da por hecho* | Formato lista, con **su** código: lo que da por hecho hoy y no hace tres años | PR propio que tardó más de lo esperado (pregunta 1) | sí |
+| #   | Semilla DevTalles                             | Ángulo propio (el diferenciador)                                                   | Artefacto que se enseña                                                          | Evergreen |
+| --- | --------------------------------------------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------- |
+| A   | _Clean architecture / evitar sobreingeniería_ | "Clean architecture en móvil **es** sobreingeniería — menos en estas dos cosas"    | el árbol feature-first real de [[fitexe]] ([[clean-architecture-feature-first]]) | sí        |
+| B   | _Vibecoding / Spec Driven Design_             | Qué partes de mi app **no podría explicar línea por línea** y qué hago al respecto | diffs generados por Claude Code en su repo                                       | sí        |
+| C   | _Refactorización y Testing_                   | "Tests en un side project es perder el tiempo" — y dónde eso se cae                | lo que **reescribió dos veces** en FitExe (pregunta 2 del instrumento)           | sí        |
+| D   | _Juniors en la era del AI_                    | Contra la cifra: por qué **no** repito el 50% que todo el mundo cita               | el propio razonamiento; [[limites-de-la-prediccion-experta]]                     | sí        |
+| E   | _Monorepos / migrar de framework_             | La decisión técnica que en FitExe pudo tomar y **en la chamba no lo dejarían**     | commit/PR concreto (pregunta 3 del instrumento)                                  | sí        |
+| F   | _10 puntos que un senior da por hecho_        | Formato lista, con **su** código: lo que da por hecho hoy y no hace tres años      | PR propio que tardó más de lo esperado (pregunta 1)                              | sí        |
 
 **Por qué el formato-lista (F) merece una prueba, y es lo más transferible del
-catálogo:** DevTalles usa el episodio-lista (*40 conceptos*, *10 puntos*,
-*17 placeres culposos*) y **ninguno de los 23 episodios del usuario tiene esa
+catálogo:** DevTalles usa el episodio-lista (_40 conceptos_, _10 puntos_,
+_17 placeres culposos_) y **ninguno de los 23 episodios del usuario tiene esa
 forma**. El argumento no es de tema sino de producción: **una lista de N ítems
 trae los puntos de corte marcados de antemano**, que es literalmente lo que pide
 la condición #2 de la reactivación (cortar en confesión u opinión, no en tip).
@@ -1862,7 +1871,7 @@ Filtré ~270 episodios contra **las reglas que este expediente ya tenía**
 —evergreen, artefacto técnico, opinión contra corriente, clips que reemplazan—
 y descarté todo lo que no las pasara. **Consecuencia declarada:** dejé fuera
 casi todo el contenido técnico de frameworks (Angular, Vue, Deno, Bun, Astro,
-n8n, Supabase, shadcn/ui) que sería perfectamente buen material para *otro*
+n8n, Supabase, shadcn/ui) que sería perfectamente buen material para _otro_
 canal. Si el usuario quiere abrir la vena "novedades de framework", esta
 compresión **no la evaluó** y habría que rehacerla.
 
@@ -1877,12 +1886,12 @@ Corrido de `yt_report.py` sobre la ventana 2026-07-27 → 2026-08-23 (28 días,
 cierra 3 días antes de correrlo). Cifras completas en el snapshot de
 [[absadev]] de la misma fecha.
 
-| Etapa | 2026-07-16 | 2026-08-10 (API) | 2026-08-26 (API) |
-|---|---|---|---|
-| Acquisition | 3.9K YT | 4.670 (+39%) | **3.589 (−26%)** |
-| Activation | 1 coment./60d | 8 coment./28d 🟡 | **5 coment./28d (−62%)** 🔴 |
-| Retention | +7 subs | +1 neto 🔴🔴 | **−4 neto** (17 altas, 21 bajas) 🔴🔴🔴 |
-| Referral | 147 shares | 10 shares | 13 shares |
+| Etapa       | 2026-07-16    | 2026-08-10 (API) | 2026-08-26 (API)                        |
+| ----------- | ------------- | ---------------- | --------------------------------------- |
+| Acquisition | 3.9K YT       | 4.670 (+39%)     | **3.589 (−26%)**                        |
+| Activation  | 1 coment./60d | 8 coment./28d 🟡 | **5 coment./28d (−62%)** 🔴             |
+| Retention   | +7 subs       | +1 neto 🔴🔴     | **−4 neto** (17 altas, 21 bajas) 🔴🔴🔴 |
+| Referral    | 147 shares    | 10 shares        | 13 shares                               |
 
 **Primera lectura con Retention en negativo.** Las tres mediciones anteriores
 tenían el muro sin moverse o debilitándose; esta es la primera vez que el
@@ -1916,8 +1925,8 @@ escrito el 19-ago**, y la razón no es de contenido sino de
 
 ### El dato que decide: los "fáciles" son los que no se grabaron
 
-El 19-ago esta página escribió *"los dos solos se graban ya; los dos con
-invitado dependen de agenda"*. **Siete días después, ninguno de los dos solos
+El 19-ago esta página escribió _"los dos solos se graban ya; los dos con
+invitado dependen de agenda"_. **Siete días después, ninguno de los dos solos
 está grabado**, y el show sigue sin publicar desde junio.
 
 Eso no es pereza: es exactamente el patrón documentado. **Lo que sólo depende de
@@ -1931,7 +1940,7 @@ dice que hacen falta. **El #4 las trae de fábrica: hay que agendar con
 
 ### Y su material mejoró en 24 horas
 
-El 19-ago el #4 era *"FitExe cobra MX$600/mes"*. Tras la sesión del 25-ago hay
+El 19-ago el #4 era _"FitExe cobra MX$600/mes"_. Tras la sesión del 25-ago hay
 un episodio entero de aritmética real:
 
 - **43 gimnasios a MX$600 vs. 11 a MX$2,500** para la misma meta.
@@ -1946,14 +1955,14 @@ del #4 era **plantilla, no anécdota**. Ahora hay incidente real y fechado — e
 momento de ver el número al lado del objetivo.
 
 Y refuerza lo que [[devtalles]] ya había mostrado: en el catálogo de referencia
-el equivalente (*"Cómo cobrar por proyectos"*) es **hipotético**; el suyo
+el equivalente (_"Cómo cobrar por proyectos"_) es **hipotético**; el suyo
 **cobra**. El tema no diferencia; el caso propio sí.
 
 ### ⚠️ El conflicto que hay que resolver ANTES de grabar
 
-**El título de YouTube del #4 es *"Nuestro side project ya genera dinero: cuánto
-y cómo"*. Y [[fitexe]] tiene escrito, desde el 2026-07-29, que el default seguro
-es *"ya tenemos un cliente que paga"* — sin revelar monto ni cliente**, y que
+**El título de YouTube del #4 es _"Nuestro side project ya genera dinero: cuánto
+y cómo"_. Y [[fitexe]] tiene escrito, desde el 2026-07-29, que el default seguro
+es _"ya tenemos un cliente que paga"_ — sin revelar monto ni cliente**, y que
 cifras de ingreso, precios e identidad del gimnasio **requieren el visto bueno
 de Emilio**, que es decisor conjunto en comunicación pública.
 
@@ -1962,12 +1971,12 @@ se había cruzado hasta hoy.
 
 Tres salidas, en orden de preferencia:
 
-1. **Contar la lección sin la cifra.** *"Cobrábamos de menos y así lo
-   descubrimos"* es mejor contenido que un número: es transferible a quien
+1. **Contar la lección sin la cifra.** _"Cobrábamos de menos y así lo
+   descubrimos"_ es mejor contenido que un número: es transferible a quien
    escucha, no expone la posición de negociación frente a futuros gimnasios, y
    no necesita permiso de nadie más que de Emilio para el relato.
-2. **Rangos y proporciones.** *"Menos de 50 dólares al mes por un gimnasio
-   completo"* dice lo mismo sin ser el precio.
+2. **Rangos y proporciones.** _"Menos de 50 dólares al mes por un gimnasio
+   completo"_ dice lo mismo sin ser el precio.
 3. **Cifra exacta, con permiso explícito de Emilio.** Es la opción con más
    tracción y la que más compromete a un tercero.
 
@@ -1998,21 +2007,21 @@ cosa.
 
 ## [2026-09-01] Primer resultado publicado del registro "opinión" — 4 a 1, y a favor del descartado
 
-Se publicaron **dos shorts en TikTok**, ambos escritos en el registro *opinión
-contra corriente* elegido el 20-ago. **+5 seguidores en el día: 4 para el de la
+Se publicaron **dos shorts en TikTok**, ambos escritos en el registro _opinión
+contra corriente_ elegido el 20-ago. **+5 seguidores en el día: 4 para el de la
 pregunta en inglés, 1 para el de los defaults de OpenClaw 2.** Sin vistas, o sea
 **sin tasa** — señal, no medida. El detalle completo y las advertencias están en
 [[absadev]].
 
 **Lo que obliga a anotar aquí:** el ganador es la variante de una pieza de la
-**lista de rechazo permanente** de esta misma página (*"junta en inglés"*,
-tumbada por *idioma y ambiente, no código*). Se salvó nombrando la herramienta
+**lista de rechazo permanente** de esta misma página (_"junta en inglés"_,
+tumbada por _idioma y ambiente, no código_). Se salvó nombrando la herramienta
 en cámara, pero su ángulo sigue siendo de dinámica de trabajo, no de código.
 
 **No se cambia la lista de rechazo con un día de datos.** Lo que sí queda
 escrito es la pregunta que este dato abre y que la lista no contemplaba:
 
-> El filtro *"esto es de dev"* fue diseñado para proteger **la identidad del
+> El filtro _"esto es de dev"_ fue diseñado para proteger **la identidad del
 > canal**. En TikTok, donde el export del 10-ago dejó confirmado que **la
 > audiencia es no-dev**, ese filtro puede estar cobrando **alcance**. No son
 > objetivos incompatibles, pero tampoco son el mismo objetivo, y hasta hoy esta
@@ -2020,8 +2029,8 @@ escrito es la pregunta que este dato abre y que la lista no contemplaba:
 
 **Condición para tocar el filtro:** que se repita con denominador — tres o más
 pares donde la pieza de ángulo no-técnico supere a la técnica **por 1.000
-vistas**, no por conteo bruto. Con eso se renegocia la frontera *por
-plataforma* (filtro estricto en YouTube, más ancho en TikTok), no se borra.
+vistas**, no por conteo bruto. Con eso se renegocia la frontera _por
+plataforma_ (filtro estricto en YouTube, más ancho en TikTok), no se borra.
 
 ⚠️ **Lo que este par no prueba:** ambos eran de opinión, así que **no dice nada**
 sobre confesión vs. opinión. Esa condición de refutación sigue abierta.
@@ -2030,9 +2039,9 @@ sobre confesión vs. opinión. Esa condición de refutación sigue abierta.
 
 Presentado el slate reescrito del 20-ago (4 episodios, cada uno abriendo por un
 hecho vivido), el usuario responde: **solo le gustó el #1** ("Subí de sueldo y a
-los tres meses estaba peor que antes" → *La carrera de la rata del programador
-moderno* → `024.` en Spotify / *Burnout de programador: por qué subir de sueldo
-no lo arregla* en YouTube). Preguntado qué hacer con #2-4, elige explícitamente:
+los tres meses estaba peor que antes" → _La carrera de la rata del programador
+moderno_ → `024.` en Spotify / _Burnout de programador: por qué subir de sueldo
+no lo arregla_ en YouTube). Preguntado qué hacer con #2-4, elige explícitamente:
 **grabar solo #1 por ahora; #2-4 quedan en pausa**, no reemplazados ni forzados.
 
 **Esto no es una corrección del slate — es una preferencia del creador que pesa
@@ -2065,18 +2074,18 @@ evitar. No se marca como error, solo como algo a vigilar en el próximo batch.
 copy (captions TikTok/IG/YouTube + tags) vive fuera del wiki, mismo criterio
 que los batches anteriores — aquí quedan el hecho y sus consecuencias.
 
-| Video | Serie / tema | Nota |
-|---|---|---|
-| Cómo vender mis automatizaciones | proyecto real (`save_the_date`) | primer contenido sobre la boda propia como side project: landing (Canva+Claude), validación de boletos, automatizaciones en Python/WhatsApp, agente propio de WhatsApp que reporta confirmaciones. **Cierra sin resolver cómo monetizarlo** — coincide en el tiempo con [[segunda-app-candidatas]] (save_the_date sale al mercado antes del 28-nov) |
-| Open Spec | Serie 6 — Código por gusto | ver actualización 2026-09-07 en [[fitexe]]: se grabó **antes** del ciclo propose→apply→archive que la propia página recomendaba esperar — brecha anotada, no corregida |
-| Sobre ingeniería / Clean Architecture | opinión contra corriente | formato encuesta directo ("¿qué opinan ustedes?"), el registro que el 20-ago se identificó como el de mejor conversión histórica en este canal |
-| Todavía lees código | opinión contra corriente | responde a un post de X que dice que leer/revisar código ya es obsoleto; ancla en testing (Playwright e2e) y equipo grande; cierra con pregunta |
-| Usa "screen", no "watch" | Serie 1 — Sobrevivir la chamba gringa | primer material grabado de esta serie desde que quedó en pausa el 2-sep junto al resto del slate #3; error de inglés real en el trabajo, pide otros errores en comentarios |
+| Video                                 | Serie / tema                          | Nota                                                                                                                                                                                                                                                                                                                                                |
+| ------------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cómo vender mis automatizaciones      | proyecto real (`save_the_date`)       | primer contenido sobre la boda propia como side project: landing (Canva+Claude), validación de boletos, automatizaciones en Python/WhatsApp, agente propio de WhatsApp que reporta confirmaciones. **Cierra sin resolver cómo monetizarlo** — coincide en el tiempo con [[segunda-app-candidatas]] (save_the_date sale al mercado antes del 28-nov) |
+| Open Spec                             | Serie 6 — Código por gusto            | ver actualización 2026-09-07 en [[fitexe]]: se grabó **antes** del ciclo propose→apply→archive que la propia página recomendaba esperar — brecha anotada, no corregida                                                                                                                                                                              |
+| Sobre ingeniería / Clean Architecture | opinión contra corriente              | formato encuesta directo ("¿qué opinan ustedes?"), el registro que el 20-ago se identificó como el de mejor conversión histórica en este canal                                                                                                                                                                                                      |
+| Todavía lees código                   | opinión contra corriente              | responde a un post de X que dice que leer/revisar código ya es obsoleto; ancla en testing (Playwright e2e) y equipo grande; cierra con pregunta                                                                                                                                                                                                     |
+| Usa "screen", no "watch"              | Serie 1 — Sobrevivir la chamba gringa | primer material grabado de esta serie desde que quedó en pausa el 2-sep junto al resto del slate #3; error de inglés real en el trabajo, pide otros errores en comentarios                                                                                                                                                                          |
 
 **Tres de los cinco (Clean Architecture, Todavía lees código, en menor medida
 Open Spec) son opinión/pregunta directa a la audiencia** — el registro que
 domina el batch, consistente con la preferencia declarada el 20-ago. Ninguno
-es tip puro sin anécdota, así que ninguno cae en el patrón de *Chamba Gringa*
+es tip puro sin anécdota, así que ninguno cae en el patrón de _Chamba Gringa_
 #1-3 (0.00 SPV, 0 comentarios).
 
 ## [2026-09-08] Dos resultados que confirman el registro identidad/journey — y uno que no estaba en ningún batch
@@ -2096,7 +2105,7 @@ ganando en conversión por encima de alcance. Open Spec, en particular, es la
 primera medición real del ángulo #6 de [[fitexe]] en cualquiera de sus dos
 versiones.
 
-**Lo que sí es nuevo:** *"mi trabajo ideal"* no aparece en ningún batch, slate
+**Lo que sí es nuevo:** _"mi trabajo ideal"_ no aparece en ningún batch, slate
 o script registrado en esta página hasta hoy — es contenido publicado sin
 guion previo documentado en el wiki. No cambia la lista de rechazo ni el
 mix recomendado (mitad pikacodes por delante), pero deja abierta una pregunta
@@ -2112,9 +2121,9 @@ confesión con el mismo rigor.
 
 ## [2026-09-09] Ángulo nuevo propuesto — "patrones agénticos con Claude" para Flutter
 
-El usuario propone en conversación: *"como dev de Flutter estaría chido que
+El usuario propone en conversación: _"como dev de Flutter estaría chido que
 hagamos videos hablando de patrones agénticos de IA con Claude para trabajar
-en apps"*. Es una intención declarada, no un guion ni un batch — se registra
+en apps"_. Es una intención declarada, no un guion ni un batch — se registra
 como tal.
 
 **No es un ángulo nuevo, es el que ya ganó.** Encaja en dos series existentes
@@ -2127,7 +2136,7 @@ nuevos, la mejor tasa de conversión medida en TikTok** hasta ahora (≥4.0/1.00
 contra la referencia de 1.60/1.000 del 10-ago). Ver [[fitexe]].
 
 **Lo que esto añade, no repite:** hasta hoy el ángulo #6 de [[fitexe]] era
-*"escribo docs para que los agentes trabajen en mi repo"* — una pieza aislada,
+_"escribo docs para que los agentes trabajen en mi repo"_ — una pieza aislada,
 condicionada a que existiera un ciclo `propose→apply→archive` completo (lo que
 no se cumplió: se grabó igual el 04-sep). Lo que el usuario pide ahora es
 distinto en alcance: **convertirlo en línea de contenido recurrente** —
@@ -2138,8 +2147,9 @@ sí es nuevo, y no tiene todavía ni lista de temas ni batch asignado.
 [[fitexe]] es una app Flutter real y en producción donde el usuario ya usa
 Claude/OpenSpec a diario — es el mismo argumento de
 [[hazlo-tan-bien-que-no-puedan-ignorarte]] que ya se usó para los ángulos de
-FitExe: *"así está armada"*, no *"creo que"*. Candidatos concretos, todos
+FitExe: _"así está armada"_, no _"creo que"_. Candidatos concretos, todos
 grounded en el repo real:
+
 - Cómo escribir un `openspec/config.yaml` y specs para que Claude las siga.
 - Un ciclo `propose → apply → archive` real, de principio a fin, cuando por
   fin ocurra uno (la brecha que el 02-sep ya recomendaba esperar).
@@ -2166,13 +2176,13 @@ Corrido de `yt_report.py` sobre la ventana 2026-08-10 → 2026-09-06 (28 días, 
 correrlo). Cifras completas en el snapshot de [[absadev]] de la misma fecha. Se pidió expresamente
 para verificar los cinco puntos que ya sostenía esta página sobre cómo revertir la tendencia.
 
-| Etapa | 2026-08-26 | 2026-09-02 | 2026-09-06 |
-|---|---|---|---|
-| Acquisition | 3.589 (−26%) | 4.716 (−9%) | **5.815 (+27%)** |
-| Activation | 5 coment./28d 🔴 | 9 coment./28d 🟡 | **12 coment./28d** 🟢 |
-| Retention | −4 neto, SPV −1.11 🔴🔴🔴 | −2 neto, SPV −0.42 🔴 | **+8 neto, SPV 1.38** 🟢 |
-| Referral | 13 shares | 11 shares | 11 shares |
-| Ritmo | 20 videos/28d (~5/sem) | 20 videos/28d (~5/sem) | **13 videos/28d (~3.25/sem)** |
+| Etapa       | 2026-08-26                | 2026-09-02             | 2026-09-06                    |
+| ----------- | ------------------------- | ---------------------- | ----------------------------- |
+| Acquisition | 3.589 (−26%)              | 4.716 (−9%)            | **5.815 (+27%)**              |
+| Activation  | 5 coment./28d 🔴          | 9 coment./28d 🟡       | **12 coment./28d** 🟢         |
+| Retention   | −4 neto, SPV −1.11 🔴🔴🔴 | −2 neto, SPV −0.42 🔴  | **+8 neto, SPV 1.38** 🟢      |
+| Referral    | 13 shares                 | 11 shares              | 11 shares                     |
+| Ritmo       | 20 videos/28d (~5/sem)    | 20 videos/28d (~5/sem) | **13 videos/28d (~3.25/sem)** |
 
 **Primera ventana con Retention positiva desde el 26-ago, y la primera vez que el ritmo cae por
 debajo del acuerdo de 3.5/semana en vez de por encima.** Las tres lecturas anteriores (26-ago, 02-sep)
@@ -2182,7 +2192,7 @@ en la dirección pedida.
 
 ⚠️ **Coincidencia, no causalidad confirmada — el mismo aviso del 26-ago se repite aquí en reversa.**
 Ritmo bajo y SPV alto se mueven juntos por primera vez; con n=1 no se puede afirmar que bajar el
-ritmo *causó* la recuperación del SPV, sólo que ambos datos, que llevaban meses correlacionados en
+ritmo _causó_ la recuperación del SPV, sólo que ambos datos, que llevaban meses correlacionados en
 la dirección mala, ahora están correlacionados en la buena. Se necesita una segunda ventana para
 tratarlo como confirmado.
 
@@ -2207,17 +2217,17 @@ en FitExe (escala mayor del ángulo #6 de [[fitexe]], ver la sección de arriba 
 **1 episodio de podcast**. El guion completo vive fuera del wiki (mismo criterio que los batches
 anteriores); aquí quedan los títulos, el ángulo y la decisión pendiente.
 
-| # | Título | Registro |
-|---|---|---|
-| 1 | Le doy specs a Claude antes que código | utilidad/proceso |
-| 2 | El día que Claude corrigió mi arquitectura sin que se lo pidiera | confesión — mayor potencial del lote |
-| 3 | Cómo escribo un `openspec/changes/` para que no invente alcance | utilidad, ejemplo real |
-| 4 | Riverpod visto por un agente: el contexto que necesita para no romperme el patrón | comparación |
-| 5 | Lo que NO le confío a Claude en una app con usuarios reales | identidad, pone límite |
-| 6 | Vibecoding vs. spec-driven: la diferencia que viví en un día | comparación, cruza con [[vibecoding-y-spec-driven-design]] |
-| 7 | El primer ciclo propose→apply→archive completo | el artefacto pendiente desde el 02-sep en [[fitexe]] — solo grabable cuando ocurra |
+| #   | Título                                                                            | Registro                                                                           |
+| --- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| 1   | Le doy specs a Claude antes que código                                            | utilidad/proceso                                                                   |
+| 2   | El día que Claude corrigió mi arquitectura sin que se lo pidiera                  | confesión — mayor potencial del lote                                               |
+| 3   | Cómo escribo un `openspec/changes/` para que no invente alcance                   | utilidad, ejemplo real                                                             |
+| 4   | Riverpod visto por un agente: el contexto que necesita para no romperme el patrón | comparación                                                                        |
+| 5   | Lo que NO le confío a Claude en una app con usuarios reales                       | identidad, pone límite                                                             |
+| 6   | Vibecoding vs. spec-driven: la diferencia que viví en un día                      | comparación, cruza con [[vibecoding-y-spec-driven-design]]                         |
+| 7   | El primer ciclo propose→apply→archive completo                                    | el artefacto pendiente desde el 02-sep en [[fitexe]] — solo grabable cuando ocurra |
 
-**Podcast:** *"Cómo trabajo de verdad con un agente de IA (no en una demo)"* — candidato para
+**Podcast:** _"Cómo trabajo de verdad con un agente de IA (no en una demo)"_ — candidato para
 reemplazar uno de los slots en pausa (#2-4) del slate actual del podcast (ver sección del 02-sep).
 Cold open con el mismo incidente del short #2, cierre sin CTA de suscripción (misma regla que
 "9 años, 0 consistencia").
@@ -2266,7 +2276,6 @@ dato real de este ángulo. Se sugirió grabar primero los shorts #2 y #6 (mayor 
 identidad/conversación) y decidir el resto según respuesta, en vez de comprometer las 7 piezas de
 una — condición ya anotada arriba, no nueva.
 
-
 ## [2026-10-07] Serie de noviembre — "FitExe con IA" (8 shorts) + calendario del 2 al 27-nov
 
 > ⚠️ **2026-10-15: reemplazada por completo, sin haberse grabado.** Lo decidió el usuario. Noviembre ahora es el
@@ -2274,8 +2283,8 @@ una — condición ya anotada arriba, no nueva.
 > los episodios 026–028, y sin clips en el calendario. Esta sección queda como estaba, como registro y como banco.
 
 **Pedido del usuario (2026-10-07):** hacer la siguiente serie partiendo del video de OpenSpec en
-FitExe (*"a este video le fue muy bien"*), y dejar noviembre programado desde octubre porque en
-noviembre *"solo tengo boda"*.
+FitExe (_"a este video le fue muy bien"_), y dejar noviembre programado desde octubre porque en
+noviembre _"solo tengo boda"_.
 
 ### Por qué este ángulo, con datos (no solo con la impresión)
 
@@ -2286,11 +2295,11 @@ noviembre *"solo tengo boda"*.
 - **YouTube:** "Probe open spec en un side project" da **8.85 subs por cada 1,000 vistas** en sus
   primeros 14 días. Es el mejor de los videos con volumen real del reporte del 2026-10-07
   (`raw/blackicelabs/absadev-yt-report-2026-10-07.txt`). n chico (148 vistas, +1).
-- Con la regla *identidad > utilidad* de vuelta a hipótesis, este video es el mejor dato orgánico
+- Con la regla _identidad > utilidad_ de vuelta a hipótesis, este video es el mejor dato orgánico
   que queda, y **mezcla los dos registros**: caso propio + algo que se puede copiar.
 
-⚠️ **La segunda prueba del ángulo ya está programada.** El 2026-09-09 se pidió *"un segundo video del
-mismo ángulo que repita o supere la tasa"* antes de tratarlo como pilar. Los 4 shorts de OpenSpec/IA
+⚠️ **La segunda prueba del ángulo ya está programada.** El 2026-09-09 se pidió _"un segundo video del
+mismo ángulo que repita o supere la tasa"_ antes de tratarlo como pilar. Los 4 shorts de OpenSpec/IA
 que salen del **12 al 18-oct** (los del batch de patrones agénticos, ver arriba) son esa prueba.
 **Leerlos hacia el 25-oct, antes de la segunda sesión de grabación.** Si no repiten, se cambian los
 episodios 5–8.
@@ -2299,38 +2308,40 @@ episodios 5–8.
 
 No es una serie nueva. Es **Serie 7 "IA en mi chamba real"** sobre el material de [[fitexe]], con
 nombre y número para que funcione el mecanismo de retención. Formato de título (regla del 14-ago):
-**búsqueda primero, serie al final**, p. ej. *"¿Por qué mis usuarios no podían recuperar su
-contraseña? | FitExe con IA #1"*.
+**búsqueda primero, serie al final**, p. ej. _"¿Por qué mis usuarios no podían recuperar su
+contraseña? | FitExe con IA #1"_.
 
 Cada episodio sale de un **artefacto real del repo** `app_fitexe` (revisado el 2026-10-07), no de
 una idea. Van alternados por registro, **4 de identidad (I) y 4 de utilidad (U)**, para medir en
 noviembre qué convierte en cada red, ahora que la regla anterior quedó contaminada por la promoción.
 
-| # | Reg. | Título de trabajo | Artefacto real |
-|---|---|---|---|
-| 1 | I | Mis usuarios no podían recuperar su contraseña (por una línea de un tutorial) | `openspec/changes/fix-password-reset-redirect-url/`: el reset mandaba el redirect del quickstart de Supabase (`io.supabase.flutterquickstart://`), Supabase lo descartaba y **el atleta bloqueado no tenía forma de volver** (issue #46). Fix del 22-sep (`e0e73be`) |
-| 2 | U | Errores que tu usuario sí entiende: de FE001 a FE013 | el proposal archivado del 03-sep: las RPC de reservas devuelven códigos específicos (lleno, ya empezó, membresía inválida, fuera de plazo) que se muestran **legibles, no como "error genérico"** |
-| 3 | I | El webhook de Stripe que nunca llegó | `documentation/stripe_bug_context_export.md`: en Test Mode `account.updated` no llegaba, el portal decía éxito y se quedaba en "Stripe no vinculado" → verificación activa con `checkStatus` |
-| 4 | U | Cómo le paso un bug a Claude en un archivo, no en el chat | el mismo documento abre con *"Usa este archivo para pasarlo de contexto en otra conversación"*: **Context Offloading** de [[patrones-diseno-agenticos]] hecho a mano |
-| 5 | I | Te enseñé OpenSpec a medias. Este es el ciclo completo | `openspec/changes/archive/2026-09-03-add-class-scheduling-mobile/` + `openspec/specs/class-schedule-mobile/`: el **propose → apply → archive** que el reel del 04-sep no alcanzó a mostrar (ver [[fitexe]]) |
-| 6 | U | Por qué Claude escribe código que parece mío | el proposal pide el módulo nuevo *"mirroring `movements`"*: la estructura por feature ([[clean-architecture-feature-first]]) es el contexto que el agente copia |
-| 7 | I | Así se ve de verdad construir una app con trabajo de tiempo completo | `git log` de `app_fitexe` (revisado el 2026-10-07): **127 commits del 22-jul-2025 al 22-sep-2026**, con meses de 25 (ago-25) y meses de 1 (ene-26) o 2 (nov-25, mar-26, may-26, ago-26); **66 de 127 hechos entre las 7 p.m. y las 7 a.m.**; el martes es el día fuerte (38) y el domingo casi no existe (3). Cruza con el *"9 años, 0 consistencia"* de [[absadev]]: el mismo patrón de rachas, pero en código |
-| 8 | U | Contrato primero: mi app web y mi app móvil no se rompen entre sí | `fitexe-contracts` (tag `contract-v1-class-scheduling`): el portal crea las clases y la app solo consume el contrato, *"sin tabla, RLS ni RPC nuevas"* |
+| #   | Reg. | Título de trabajo                                                             | Artefacto real                                                                                                                                                                                                                                                                                                                                                                                                  |
+| --- | ---- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | I    | Mis usuarios no podían recuperar su contraseña (por una línea de un tutorial) | `openspec/changes/fix-password-reset-redirect-url/`: el reset mandaba el redirect del quickstart de Supabase (`io.supabase.flutterquickstart://`), Supabase lo descartaba y **el atleta bloqueado no tenía forma de volver** (issue #46). Fix del 22-sep (`e0e73be`)                                                                                                                                            |
+| 2   | U    | Errores que tu usuario sí entiende: de FE001 a FE013                          | el proposal archivado del 03-sep: las RPC de reservas devuelven códigos específicos (lleno, ya empezó, membresía inválida, fuera de plazo) que se muestran **legibles, no como "error genérico"**                                                                                                                                                                                                               |
+| 3   | I    | El webhook de Stripe que nunca llegó                                          | `documentation/stripe_bug_context_export.md`: en Test Mode `account.updated` no llegaba, el portal decía éxito y se quedaba en "Stripe no vinculado" → verificación activa con `checkStatus`                                                                                                                                                                                                                    |
+| 4   | U    | Cómo le paso un bug a Claude en un archivo, no en el chat                     | el mismo documento abre con _"Usa este archivo para pasarlo de contexto en otra conversación"_: **Context Offloading** de [[patrones-diseno-agenticos]] hecho a mano                                                                                                                                                                                                                                            |
+| 5   | I    | Te enseñé OpenSpec a medias. Este es el ciclo completo                        | `openspec/changes/archive/2026-09-03-add-class-scheduling-mobile/` + `openspec/specs/class-schedule-mobile/`: el **propose → apply → archive** que el reel del 04-sep no alcanzó a mostrar (ver [[fitexe]])                                                                                                                                                                                                     |
+| 6   | U    | Por qué Claude escribe código que parece mío                                  | el proposal pide el módulo nuevo _"mirroring `movements`"_: la estructura por feature ([[clean-architecture-feature-first]]) es el contexto que el agente copia                                                                                                                                                                                                                                                 |
+| 7   | I    | Así se ve de verdad construir una app con trabajo de tiempo completo          | `git log` de `app_fitexe` (revisado el 2026-10-07): **127 commits del 22-jul-2025 al 22-sep-2026**, con meses de 25 (ago-25) y meses de 1 (ene-26) o 2 (nov-25, mar-26, may-26, ago-26); **66 de 127 hechos entre las 7 p.m. y las 7 a.m.**; el martes es el día fuerte (38) y el domingo casi no existe (3). Cruza con el _"9 años, 0 consistencia"_ de [[absadev]]: el mismo patrón de rachas, pero en código |
+| 8   | U    | Contrato primero: mi app web y mi app móvil no se rompen entre sí             | `fitexe-contracts` (tag `contract-v1-class-scheduling`): el portal crea las clases y la app solo consume el contrato, _"sin tabla, RLS ni RPC nuevas"_                                                                                                                                                                                                                                                          |
 
-**Cambio del mismo día en el 7.** La primera versión era *"Tenemos un gimnasio pagándonos"*, y el
-usuario avisó que **ya está publicado**: es *"Por fin nos están pagando: Fitexe, el software para
-gimnasios…"*, del 11-ago en YouTube (`raw/blackicelabs/absadev-youtube-api-2026-10-07.md`). Se
+**Cambio del mismo día en el 7.** La primera versión era _"Tenemos un gimnasio pagándonos"_, y el
+usuario avisó que **ya está publicado**: es _"Por fin nos están pagando: Fitexe, el software para
+gimnasios…"_, del 11-ago en YouTube (`raw/blackicelabs/absadev-youtube-api-2026-10-07.md`). Se
 reemplazó por la historia del ritmo real de commits.
+
 - ⚠️ Los commits miden actividad en este repo, no horas. El portal web está en otro repo y no
   se cuenta. En cámara se dice "commits", no "horas trabajadas".
 - ⚠️ El guion no puede atribuirle a la IA el repunte de septiembre (10 commits). Coincide con
   OpenSpec, pero eso no prueba que lo haya causado.
 
-**Suplente del 7:** *"Lo que encontró Claude al escribir los tests del AuthRepository"*. Existe el
+**Suplente del 7:** _"Lo que encontró Claude al escribir los tests del AuthRepository"_. Existe el
 commit `119cb71`, pero no se sabe qué encontró: necesita la historia del usuario antes de guionizarse.
 
 **Descartados:**
-- **Garmin/Strava:** `smartwatch-integration.md` está en *"Planificación"*. Sería anunciar algo no
+
+- **Garmin/Strava:** `smartwatch-integration.md` está en _"Planificación"_. Sería anunciar algo no
   empezado, justo lo que la regla de Swift prohíbe.
 - **"Lo que no le delego a Claude":** ya lo cubre el clip 6 del [[episodio-028-patrones-agenticos]].
 - **"Claude corrigió mi arquitectura":** sale el 15-oct.
@@ -2341,12 +2352,12 @@ Los clips de podcast **reemplazan** slots, no se apilan (condición #1 del 19-ag
 elegidos: del 027 el 1 contra el 7 ([[episodio-junior-sin-ia]]) y del 028 el 3 y el 5, que se
 entienden sin el episodio y no repiten historias de la serie.
 
-| Semana | Lunes | Miércoles | Viernes |
-|---|---|---|---|
-| 2–6 nov | FitExe con IA #1 (I) | clip 027 #1 | FitExe con IA #2 (U) |
-| 9–13 nov | #3 (I) | clip 028 #3 | #4 (U) |
-| 16–20 nov | #5 (I) | clip 027 #7 | #6 (U) |
-| 23–27 nov | #7 (I) | clip 028 #5 | #8 (U) |
+| Semana    | Lunes                | Miércoles   | Viernes              |
+| --------- | -------------------- | ----------- | -------------------- |
+| 2–6 nov   | FitExe con IA #1 (I) | clip 027 #1 | FitExe con IA #2 (U) |
+| 9–13 nov  | #3 (I)               | clip 028 #3 | #4 (U)               |
+| 16–20 nov | #5 (I)               | clip 027 #7 | #6 (U)               |
+| 23–27 nov | #7 (I)               | clip 028 #5 | #8 (U)               |
 
 **Total: 12 shorts en 4 semanas, 3 por semana**, debajo del techo de 3.5. Todo programado antes del
 **31-oct**. La boda es el 28-nov y el último slot es el 27.
@@ -2357,21 +2368,21 @@ entienden sin el episodio y no repiten historias de la serie.
 - **Sesión B (~24–25 oct):** #5–#8, **después de leer** los shorts del 12–18 oct.
 - **B-roll:** grabación de pantalla de los archivos de OpenSpec y del código. ⚠️ Nunca `.env`, keys de
   Supabase/Stripe ni `firebase_options.dart` en pantalla.
-- **Opcional, si sobran horas:** un video largo buscable, *"OpenSpec con Claude en una app Flutter real:
-  de la propuesta al archive"* (~10 min, pantalla), publicado con el #5. Es el formato que más
+- **Opcional, si sobran horas:** un video largo buscable, _"OpenSpec con Claude en una app Flutter real:
+  de la propuesta al archive"_ (~10 min, pantalla), publicado con el #5. Es el formato que más
   convierte en YouTube (ver [[absadev]]). Los Shorts de la serie lo ligan como video relacionado.
 
 ### Cómo se mide (corte el 2-dic)
 
 - **Sin promoción pagada en noviembre.** Si no, se repite la contaminación del 9-sep.
 - ~~**YouTube:** `yt_report.py` sobre la ventana del 2 al 29-nov. Éxito: SPV ≥ 1.7; cambio de escalón:
-  ≥ 3.0. Más la comparación I vs U a misma edad.~~ *(criterio del 07-oct, sustituido el 15-oct; ver abajo)*
+  ≥ 3.0. Más la comparación I vs U a misma edad.~~ _(criterio del 07-oct, sustituido el 15-oct; ver abajo)_
 - **YouTube, criterio vigente (decidido por el usuario el 2026-10-15):** se comparan **los shorts entre sí**,
   ya no las métricas del canal.
   - **Por qué cambia:** el SPV del canal lo mueven los largos y el catálogo, porque el largo convierte
     ~17 veces más que el short. Con ese criterio, la serie no se podía medir. Ver la sexta y la séptima
     lectura.
-  - **Qué se mide:** para cada uno de los 8 shorts, en sus **primeros 7 días**: *% eligió verlo*, subs
+  - **Qué se mide:** para cada uno de los 8 shorts, en sus **primeros 7 días**: _% eligió verlo_, subs
     netos por cada 1,000 vistas, vistas y comentarios. Se pide a Ask Studio o al export de Studio.
   - **La comparación:** las medianas de los 4 de identidad contra los 4 de utilidad.
   - **La referencia** son los shorts del 15-sep al 12-oct grabados a propósito: **52% eligió verlo y
@@ -2408,23 +2419,24 @@ Flutter vs RN para [[blackicelabs-podcast]].
 podcast también rindió (top-6 por plays). Es **Serie 3 "Comparaciones sin choro"** en formato largo.
 
 **Regla del pool (2026-08-25):** cada candidato declara su artefacto. Todos salen del stack real de
-[[fitexe]], así que el diferenciador es *"lo elegí y vivo con la consecuencia"*, no *"leí benchmarks"*.
+[[fitexe]], así que el diferenciador es _"lo elegí y vivo con la consecuencia"_, no _"leí benchmarks"_.
 
-| # | Título (búsqueda primero) | Ángulo propio | Artefacto en pantalla | ⚠️ Antes de grabar |
-|---|---|---|---|---|
-| A | Flutter vs React Native, un año después: con una app en producción | la secuela del video que más convierte, ahora con 14 meses de FitExe | `app_fitexe` (127 commits), Impeller activado, App Distribution | qué opinión de febrero cambió y cuál no: la decide el usuario |
-| B | ¿Por qué no hice todo en Flutter? Flutter vs React para web | la app es Flutter, el portal de coaches React/Vite y la landing Astro | los tres repos + `fitexe-contracts` | [RELLENAR: por qué se eligió React para el portal] |
-| C | Supabase vs Firebase: por qué mi app usa los dos | Supabase es todo el backend; Firebase solo mensajería y distribución de pruebas | `pubspec`, las Edge Functions, el script de App Distribution | ninguno: el stack está en el repo |
-| D | Stripe vs compras dentro de la app para cobrar suscripciones | FitExe cobra membresías de gimnasio con Stripe Connect desde el portal | `stripe_bug_context_export.md`, los tres estados del portal | ⚠️ **verificar las reglas actuales de Apple y Google** para servicios físicos antes de afirmar nada |
-| E | Flutter vs SwiftUI: ¿vale la pena aprender nativo si ya sabes Flutter? | ya publicó "Una semana con Swift"; la licencia de Apple (US$100) es para FitExe iOS | el proyecto Xcode de la semana de Swift | ⚠️ la promesa de Swift está pausada: es una comparación, **no anunciar un arco** |
-| F | Riverpod vs Bloc en una app real | FitExe usa Riverpod como estado + inyección de dependencias | providers reales del repo | [RELLENAR: ¿hay experiencia propia con Bloc? Si no, no pasa el filtro] |
+| #   | Título (búsqueda primero)                                              | Ángulo propio                                                                       | Artefacto en pantalla                                           | ⚠️ Antes de grabar                                                                                  |
+| --- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| A   | Flutter vs React Native, un año después: con una app en producción     | la secuela del video que más convierte, ahora con 14 meses de FitExe                | `app_fitexe` (127 commits), Impeller activado, App Distribution | qué opinión de febrero cambió y cuál no: la decide el usuario                                       |
+| B   | ¿Por qué no hice todo en Flutter? Flutter vs React para web            | la app es Flutter, el portal de coaches React/Vite y la landing Astro               | los tres repos + `fitexe-contracts`                             | [RELLENAR: por qué se eligió React para el portal]                                                  |
+| C   | Supabase vs Firebase: por qué mi app usa los dos                       | Supabase es todo el backend; Firebase solo mensajería y distribución de pruebas     | `pubspec`, las Edge Functions, el script de App Distribution    | ninguno: el stack está en el repo                                                                   |
+| D   | Stripe vs compras dentro de la app para cobrar suscripciones           | FitExe cobra membresías de gimnasio con Stripe Connect desde el portal              | `stripe_bug_context_export.md`, los tres estados del portal     | ⚠️ **verificar las reglas actuales de Apple y Google** para servicios físicos antes de afirmar nada |
+| E   | Flutter vs SwiftUI: ¿vale la pena aprender nativo si ya sabes Flutter? | ya publicó "Una semana con Swift"; la licencia de Apple (US$100) es para FitExe iOS | el proyecto Xcode de la semana de Swift                         | ⚠️ la promesa de Swift está pausada: es una comparación, **no anunciar un arco**                    |
+| F   | Riverpod vs Bloc en una app real                                       | FitExe usa Riverpod como estado + inyección de dependencias                         | providers reales del repo                                       | [RELLENAR: ¿hay experiencia propia con Bloc? Si no, no pasa el filtro]                              |
 
-**Solo para shorts (demasiado nicho para un episodio):** *AutoRoute vs GoRouter* (FitExe usa AutoRoute)
-e *Impeller vs Skia*. Este último trae una historia real: el commit `aad9bad` (07-abr-2026) corrigió
+**Solo para shorts (demasiado nicho para un episodio):** _AutoRoute vs GoRouter_ (FitExe usa AutoRoute)
+e _Impeller vs Skia_. Este último trae una historia real: el commit `aad9bad` (07-abr-2026) corrigió
 el nombre del meta-data de Impeller en el `AndroidManifest`
 (`io.flutter.app.android.EnableImpeller` → `io.flutter.embedding.android.EnableImpeller`).
 
 **Descartados:**
+
 - **Kotlin Multiplatform y Expo:** no hay artefacto propio, serían comparaciones de lectura.
   Mismo filtro que rechazó 8 de 9 propuestas el 20-ago.
 
@@ -2447,17 +2459,17 @@ pendientes), luego B. El podcast va a 1 por mes, y noviembre ya está lleno con 
 
 ### Sus pilares contra los nuestros
 
-| Ask Studio | Dónde ya vive en este wiki |
-|---|---|
-| A — La realidad del programador | registro de identidad / "lo que me pasa" (20-ago), [[episodio-024-carrera-de-la-rata]], [[episodio-junior-sin-ia]] |
-| B — IA aplicada a código real | [[serie-fitexe-con-ia]] (noviembre), [[episodio-026-flujo-freelance-claude]] |
-| C — Patrones agénticos y arquitectura | línea del 2026-09-09, [[patrones-diseno-agenticos]], [[episodio-028-patrones-agenticos]] |
-| D — Flutter vs RN / mobile | pilar 2 (Comparaciones, 16-jul), pool de comparaciones móviles (07-oct) |
+| Ask Studio                            | Dónde ya vive en este wiki                                                                                         |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| A — La realidad del programador       | registro de identidad / "lo que me pasa" (20-ago), [[episodio-024-carrera-de-la-rata]], [[episodio-junior-sin-ia]] |
+| B — IA aplicada a código real         | [[serie-fitexe-con-ia]] (noviembre), [[episodio-026-flujo-freelance-claude]]                                       |
+| C — Patrones agénticos y arquitectura | línea del 2026-09-09, [[patrones-diseno-agenticos]], [[episodio-028-patrones-agenticos]]                           |
+| D — Flutter vs RN / mobile            | pilar 2 (Comparaciones, 16-jul), pool de comparaciones móviles (07-oct)                                            |
 
 - **Convergencia:** los cuatro ya existen. La plataforma no descubre una línea nueva. Lo que hace es
   confirmar, desde los comentarios, las que ya están en el calendario. Esa es la parte útil.
-- ⚠️ **Lo que no aparece en su lectura es la apuesta de posicionamiento:** el pilar 1, *sobrevivir la
-  chamba gringa*, que era el monopolio frente a @devcaress. Puede ser porque casi no se ha publicado de
+- ⚠️ **Lo que no aparece en su lectura es la apuesta de posicionamiento:** el pilar 1, _sobrevivir la
+  chamba gringa_, que era el monopolio frente a @devcaress. Puede ser porque casi no se ha publicado de
   eso (el 026 con invitado sigue sin grabarse) o porque no conecta. **Con este dato no se puede saber
   cuál de las dos**, así que no se toca. Queda como pregunta abierta.
 
@@ -2467,7 +2479,7 @@ pendientes), luego B. El podcast va a 1 por mes, y noviembre ya está lleno con 
 2. **Gancho en los primeros 5 s:** ya estaba, y más estricto (0–3 s en el formato por beats).
 3. **Nada de analogías fuera de tema al inicio:** esto sí es nuevo como regla, y sale del caso
    Hidalgo. Ojo con el alcance: Hidalgo no estaba al inicio sino en 0:32. La regla que de verdad
-   respalda el caso es *"una analogía fuera de dominio necesita llegar ya anclada al problema técnico"*,
+   respalda el caso es _"una analogía fuera de dominio necesita llegar ya anclada al problema técnico"_,
    y es una opinión de la IA con n=1.
 4. **CTA para suscribirse "rumbo a los 10K":** ⚠️ **choca con dos cosas registradas.**
    - Los CTA acordados son de fricción (comentario y share), porque el cuello que se diagnosticó es
@@ -2481,8 +2493,8 @@ pendientes), luego B. El podcast va a 1 por mes, y noviembre ya está lleno con 
 ### Sus 4 ideas, mapeadas a líneas existentes (no hay serie nueva)
 
 - **"Un agente autónomo programa una app Flutter por 24 h":** cae en la línea de patrones agénticos.
-  ⚠️ Pero contradice lo que el 028 defiende en cámara (Approval Gates; *"lo que nunca le dejo a Claude"*).
-  Sólo funcionaría planteado como experimento de lo que pasa *sin* gates, y no hay artefacto.
+  ⚠️ Pero contradice lo que el 028 defiende en cámara (Approval Gates; _"lo que nunca le dejo a Claude"_).
+  Sólo funcionaría planteado como experimento de lo que pasa _sin_ gates, y no hay artefacto.
 - **"Ser Senior ya no te garantiza nada":** cae en el registro de opinión, junto al 027. Además tiene
   material real: el ascenso a Senior de dic-2026 en [[slalom]].
 - **"Migrar una app de React Native a Flutter con Claude Code":** cae en el pool de comparaciones
@@ -2501,6 +2513,7 @@ afirmación.** Se aplica a los clips de reserva del 027 y del 028 sin costo extr
 > **vida corta**. Lo de vida larga es la regla que sale al final.
 
 **Hechos:**
+
 - **Shorts** (17 videos, 15-sep → 12-oct): 9,083 vistas y **+2** subs, o sea 0.22 por cada 1,000.
   - Clips del podcast: 0 por cada 1,000 y 29% eligió verlo.
   - Shorts grabados a propósito: 0.47 por cada 1,000 y 52% eligió verlo.
@@ -2509,6 +2522,7 @@ afirmación.** Se aplica a los clips de reserva del 027 y del 028 sin costo extr
 - **El CTR de los 4 largos va de 1.75% a 2.83%**, todos por debajo del 3.86% del canal (09-sep).
 
 **El embudo, actualizado:**
+
 - **Retention**, el muro, **no es un problema de todo el canal: es de formato.** El largo sí retiene;
   el short no.
 - El cuello de botella del largo está antes de Retention, **en el clic**: es Acquisition del largo.
@@ -2517,13 +2531,14 @@ afirmación.** Se aplica a los clips de reserva del 027 y del 028 sin costo extr
 
 ### ⚠️ La doctrina de dos títulos (19-ago) cumple su condición de refutación
 
-La condición era: *"si los títulos de YouTube no superan la línea base de CTR del canal, la doctrina se
-reescribe"*. **Ninguno de los 4 la supera.** Y el dato es peor que eso:
-- Los 3 que llevan título de búsqueda al estilo YouTube (*"Cuánto cobrar…"* 2.03%, *"¿Alcanza el plan de
-  $20…?"* 1.75%, *"Un junior no necesita…"* 2.37%) quedan **por debajo** del único que salió con el
+La condición era: _"si los títulos de YouTube no superan la línea base de CTR del canal, la doctrina se
+reescribe"_. **Ninguno de los 4 la supera.** Y el dato es peor que eso:
+
+- Los 3 que llevan título de búsqueda al estilo YouTube (_"Cuánto cobrar…"_ 2.03%, _"¿Alcanza el plan de
+  $20…?"_ 1.75%, _"Un junior no necesita…"_ 2.37%) quedan **por debajo** del único que salió con el
   título al estilo Spotify.
-- Ese es *"La carrera de la rata del programador moderno"*, con **2.83%**. El título de búsqueda que se
-  había planeado para él (*"Burnout de programador: …"*) no se usó.
+- Ese es _"La carrera de la rata del programador moderno"_, con **2.83%**. El título de búsqueda que se
+  había planeado para él (_"Burnout de programador: …"_) no se usó.
 - Con n=4, temas distintos, edades distintas (el 027 tiene 3 días) y miniaturas que no conocemos,
   esto **no prueba lo contrario**. Pero la hipótesis ya no tiene a su favor ni un solo dato.
 - **Se mantiene escrita como estaba arriba.** La corrección es esta nota.
@@ -2543,7 +2558,7 @@ reescribe"*. **Ninguno de los 4 la supera.** Y el dato es peor que eso:
    - Con las mismas impresiones, pasar del ~2.3% al 3.9% del canal serían ~70% más vistas largas, y
      esas vistas ya convierten. Es aritmética mía, no un pronóstico.
    - Además **resta horas en vez de sumarlas**: cuesta menos cortar 7 clips por episodio y dedicar ese
-     tiempo a 2–3 miniaturas y títulos que se puedan probar con *Test & Compare* de Studio.
+     tiempo a 2–3 miniaturas y títulos que se puedan probar con _Test & Compare_ de Studio.
    - La cadencia de ~8.3 videos por semana del 07-oct ya rebasaba el techo de 3.5 que se había fijado.
 2. **Bajar la prioridad de los clips de reserva del 027 y 028.** No se trata de prohibirlos (traen
    alcance), pero no se cuentan como motor de suscriptores. Si se cortan, que sea con la regla de entrar
@@ -2551,7 +2566,7 @@ reescribe"*. **Ninguno de los 4 la supera.** Y el dato es peor que eso:
 3. **⚠️ La medición de noviembre está mal calibrada** para una serie que es solo de shorts.
    - El criterio de "SPV del canal ≥ 1.7" va a medir sobre todo si sale un episodio largo en
      noviembre y cómo rinde el catálogo, no la [[serie-fitexe-con-ia]].
-   - Propuesta: comparar identidad contra utilidad **dentro de los shorts**, con *% eligió verlo* y
+   - Propuesta: comparar identidad contra utilidad **dentro de los shorts**, con _% eligió verlo_ y
      subs por cada 1,000.
    - Y usar como referencia los **0.47** de los shorts grabados a propósito, no el 1.7.
    - **No lo cambio sin que el usuario lo confirme.**
@@ -2567,6 +2582,7 @@ cada 1,000 en el largo.
 > correcciones van anotadas allá, junto a cada punto.
 
 **Hechos que cambian la lectura:**
+
 - En Browse, el CTR del largo ya asentado está en **4.2–4.5%**, por encima del 3.86% del canal. El CTR
   total sale bajo por las impresiones de Sugeridos.
 - **Búsqueda le da al largo nuevo el 1–2% de sus impresiones, y Shorts el 0%.**
@@ -2579,7 +2595,7 @@ casi todas de quien ya conoce el canal. Activation (el clic) y Retention (los su
 ### La doctrina de dos títulos, otra vez: la premisa se cae
 
 - La refutación de la mañana (CTR por debajo del canal) **se queda corta**. El problema de fondo es que
-  la doctrina daba por hecho que el largo llega por Búsqueda (*"frío, llegando por búsqueda"*).
+  la doctrina daba por hecho que el largo llega por Búsqueda (_"frío, llegando por búsqueda"_).
 - Para los episodios de opinión **eso no pasa**: llegan por Browse, a gente que ya conoce el canal.
 - Un título armado para la consulta de búsqueda está optimizando una superficie que no le manda
   impresiones a estos videos.
@@ -2617,7 +2633,7 @@ largo es el que alguien busca.**
 
 ## [2026-10-15, noche] Batch de largos: las 6 comparaciones, 2 por mes desde diciembre
 
-**Pedido del usuario:** *"hagamos un nuevo batch de videos largos con todo lo que sabes ahora"*, después de
+**Pedido del usuario:** _"hagamos un nuevo batch de videos largos con todo lo que sabes ahora"_, después de
 preguntar si los shorts lo acercan a los 10K. La respuesta a eso fue no: unos 3–6 subs por los 12 shorts.
 
 **Decisión:** el batch no es nuevo, es **el pool de comparaciones A–F con los ajustes v2**
@@ -2627,7 +2643,7 @@ sobreextensión de siempre.
 
 - **Cadencia:** el podcast pasa de 1 a **2 episodios por mes**. Las horas salen de dejar de cortar clips
   para YouTube.
-- **Orden:** C → E → A → B → D → F, del 9-dic al 17-feb. A va en enero para salir como *"2027"*.
+- **Orden:** C → E → A → B → D → F, del 9-dic al 17-feb. A va en enero para salir como _"2027"_.
 - **Grabación por adelantado** (corrección del usuario, el mismo día): C, E, A y B se graban en **una sola sesión
   ~25-oct**, para tener 2 meses de colchón y grabar con menos estrés. Editar va aparte, en bloques, antes de cada
   publicación.
@@ -2686,35 +2702,35 @@ decidir fecha de publicación con el usuario antes de agendar.
 1. **#1 — "Por qué nunca deberías reescribir tu app desde cero"** (cold open / hook de la serie).
    Cuenta el caso Netscape en 15 segundos: reescribieron todo desde cero, tardaron casi 3 años en
    sacar la versión 6.0, y mientras tanto su cuota de mercado se desplomó frente a Internet
-   Explorer. Cierre: *"llevo [X] semanas migrando una app sin apagarla — te cuento cómo en esta
-   serie. ¿Alguna vez te tocó decidir entre reescribir o arreglar?"*
+   Explorer. Cierre: _"llevo [X] semanas migrando una app sin apagarla — te cuento cómo en esta
+   serie. ¿Alguna vez te tocó decidir entre reescribir o arreglar?"_
 2. **#2 — "Ese código feo que quieres borrar no es un desastre"**. Postura: cada línea rara del
    código viejo suele ser un bug real que alguien encontró en producción y arregló — no
    descuido. Borrarlo no es limpiar, es tirar conocimiento que no está documentado en ningún otro
-   lado. Cierre: *"¿cuál es la línea más fea que has visto en un código que en realidad resolvía
-   algo importante?"*
+   lado. Cierre: _"¿cuál es la línea más fea que has visto en un código que en realidad resolvía
+   algo importante?"_
 3. **#3 — "Por qué todo programador cree que el código ajeno es basura"**. Postura: es más difícil
    leer código que escribirlo, así que el cerebro siempre concluye que el código de otro (o el
    tuyo de hace un año) es un desastre — no porque lo sea, sino porque entenderlo cuesta más que
-   reescribirlo de cero te haría creer. Cierre: *"¿te ha pasado que abres tu propio código de hace
-   un año y quieres tirarlo todo?"*
+   reescribirlo de cero te haría creer. Cierre: _"¿te ha pasado que abres tu propio código de hace
+   un año y quieres tirarlo todo?"_
 4. **#4 — "El verdadero costo de reescribir no es el tiempo, es lo que dejas de lanzar"**.
    Postura: el costo real de una reescritura no es cuánto tarda, es la ventana ciega — meses o
    años sin poder sacar nada nuevo mientras la competencia sigue lanzando. Ahí es donde se regala
-   la ventaja. Cierre: *"¿has visto un proyecto morir por quedarse 'reescribiendo' mientras el
-   mercado seguía?"*
+   la ventaja. Cierre: _"¿has visto un proyecto morir por quedarse 'reescribiendo' mientras el
+   mercado seguía?"_
 5. **#5 — "Cómo estoy migrando Sistema MP sin apagar nada"** (el ancla real). Postura: en vez de
    tirar la app web en producción, la nueva versión en Next.js convive con la anterior hasta que
    está lista — nada se apaga de golpe. ⚠️ Nota de guion: esto ilustra la **alternativa**
    incremental del ensayo, no su advertencia central (la reescritura total) — el backend
    Go/Echo y la app móvil no se tocan, así que no exagerar la comparación en cámara. Cierre:
-   *"¿tú harías la migración de golpe o poco a poco? cuéntame tu experiencia."*
+   _"¿tú harías la migración de golpe o poco a poco? cuéntame tu experiencia."_
 6. **#6 — "Netscape, Borland y Word: tres reescrituras que casi matan a la empresa"** (cierre de
    la serie). Repasa los tres casos citados por el ensayo (Netscape 6.0, Borland con dBase/Quattro
    Pro, y el intento fallido de Microsoft de reescribir Word bajo el nombre en código "Pyramid") y
    cierra la serie con la regla resumida: refactoriza pieza por pieza, optimiza solo lo lento,
-   nunca tires todo de una vez. Cierre: *"de estas 6, ¿cuál te tocó vivir en carne propia? cuéntamela
-   y sale un video respondiéndote."* (engancha directo con la Serie 4, el motor de comentarios).
+   nunca tires todo de una vez. Cierre: _"de estas 6, ¿cuál te tocó vivir en carne propia? cuéntamela
+   y sale un video respondiéndote."_ (engancha directo con la Serie 4, el motor de comentarios).
 
 ⚠️ **Límite de la fuente, anotado también en [[nunca-reescribas-desde-cero]]:** los tres casos
 (Netscape, Borland, Word/Pyramid) vienen de un ensayo de blog del año 2000, no verificados de
@@ -2884,128 +2900,128 @@ grabar #5**, o suavizar esa parte a lo que sí es cierto.
 
 - Objetivo algorítmico: Hold Rate (retención en los primeros 3s). Duración: 45-50s.
 - **(0:00-0:03)** [ON SCREEN, rojo/blanco: "NUNCA reescribas tu app de cero 🛑"] — primer plano:
-  *"Si tu equipo de desarrollo te propone tirar todo el código a la basura y empezar desde cero...
-  huye: te están vendiendo una trampa mortal."*
+  _"Si tu equipo de desarrollo te propone tirar todo el código a la basura y empezar desde cero...
+  huye: te están vendiendo una trampa mortal."_
 - **(0:03-0:15)** [B-ROLL: transición rápida, logo/estética retro de Netscape] —
-  *"Año 2000. Netscape dominaba más del 80% de internet. Decidieron que su código era un desastre
-  y congelaron todo para programar el navegador 'perfecto' desde una hoja en blanco."*
+  _"Año 2000. Netscape dominaba más del 80% de internet. Decidieron que su código era un desastre
+  y congelaron todo para programar el navegador 'perfecto' desde una hoja en blanco."_
 - **(0:15-0:26)** [B-ROLL: gráfica cayendo, logo de Internet Explorer subiendo] —
-  *"Tardaron casi tres años en lanzar la versión 6.0. ¿El resultado? Mientras ellos programaban
+  _"Tardaron casi tres años en lanzar la versión 6.0. ¿El resultado? Mientras ellos programaban
   'limpio', Internet Explorer se quedó con todo el mercado. Cuando Netscape por fin lanzó, la
-  empresa ya estaba prácticamente muerta."*
+  empresa ya estaba prácticamente muerta."_
 - **(0:26-0:38)** [B-ROLL: pantalla del proyecto real, editor con Next.js/React] —
-  *"Justo ahora estoy migrando la app web de un cliente de React a Next.js. ¿La regla de oro? No
+  _"Justo ahora estoy migrando la app web de un cliente de React a Next.js. ¿La regla de oro? No
   apagué nada. La versión vieja sigue facturando en producción mientras la nueva se construye al
-  lado."*
+  lado."_
 - **(0:38-0:48)** [ON SCREEN: "¿Te pasó en tu trabajo? Comenta 👇"] — primer plano:
-  *"Reescribir de cero casi nunca es una decisión técnica: suele ser una trampa de ego. ¿Alguna vez
-  viste morir un proyecto por querer rehacerlo entero? Cuéntamelo en los comentarios."*
+  _"Reescribir de cero casi nunca es una decisión técnica: suele ser una trampa de ego. ¿Alguna vez
+  viste morir un proyecto por querer rehacerlo entero? Cuéntamelo en los comentarios."_
 
 **Video 2 — "Ese código feo que quieres borrar no es un desastre"**
 
 - Objetivo algorítmico: Comment Velocity. Duración: 45s.
 - **(0:00-0:03)** [ON SCREEN: "¡NO BORRES ESA LÍNEA! 💣"] — acercamiento brusco con teclado en
-  mano: *"Esa línea de código horrible que estás a punto de borrar... probablemente sostiene a toda
-  la empresa."*
+  mano: _"Esa línea de código horrible que estás a punto de borrar... probablemente sostiene a toda
+  la empresa."_
 - **(0:03-0:14)** [B-ROLL: VS Code, zoom a un condicional absurdo o `// No tocar, rompe safari`] —
-  *"Abres un archivo viejo, ves un condicional sin sentido o un retraso forzado de 50 milisegundos
-  y dices: 'Qué desastre, esto lo arreglo en cinco minutos'."*
+  _"Abres un archivo viejo, ves un condicional sin sentido o un retraso forzado de 50 milisegundos
+  y dices: 'Qué desastre, esto lo arreglo en cinco minutos'."_
 - **(0:14-0:26)** [primer plano, luz lateral seria] —
-  *"Alto ahí. Esa línea fea casi nunca es descuido: es una cicatriz. Alguien pasó un fin de semana
-  entero resolviendo un caso límite brutal en producción que tú ni te imaginas."*
+  _"Alto ahí. Esa línea fea casi nunca es descuido: es una cicatriz. Alguien pasó un fin de semana
+  entero resolviendo un caso límite brutal en producción que tú ni te imaginas."_
 - **(0:26-0:36)** [B-ROLL: animación de git diff eliminando la línea, sonido de error 500] —
-  *"Cuando la borras para que el archivo se vea 'elegante', estás tirando años de experiencia que
-  no están en la documentación ni en Jira. Solo vivían ahí."*
+  _"Cuando la borras para que el archivo se vea 'elegante', estás tirando años de experiencia que
+  no están en la documentación ni en Jira. Solo vivían ahí."_
 - **(0:36-0:45)** [ON SCREEN: "¿Cuál fue tu línea más bizarra? 👇"] —
-  *"¿Cuál es la línea más bizarra que te ha tocado ver en un sistema y que resultó ser obligatoria?
-  Cuéntamela abajo."*
+  _"¿Cuál es la línea más bizarra que te ha tocado ver en un sistema y que resultó ser obligatoria?
+  Cuéntamela abajo."_
 
 **Video 3 — "Por qué todo programador cree que el código ajeno es basura"**
 
 - Objetivo algorítmico: Share Rate. Duración: 42-45s.
 - **(0:00-0:03)** [ON SCREEN: "La verdad incómoda del código ajeno 🤡"] — sonrisa irónica:
-  *"Para ti, cualquier código que no escribiste tú... es una porquería. Y te pasa incluso con el
-  tuyo de hace un año."*
+  _"Para ti, cualquier código que no escribiste tú... es una porquería. Y te pasa incluso con el
+  tuyo de hace un año."_
 - **(0:03-0:13)** [B-ROLL: terminal con `git blame` revelando que el autor del código feo eres tú
-  mismo] — *"Abres un repositorio heredado y tu primer impulso siempre es: 'Esto es insalvable, lo
-  reescribo mejor yo'. Calma, no es arrogancia técnica, es un sesgo de tu cerebro."*
+  mismo] — _"Abres un repositorio heredado y tu primer impulso siempre es: 'Esto es insalvable, lo
+  reescribo mejor yo'. Calma, no es arrogancia técnica, es un sesgo de tu cerebro."_
 - **(0:13-0:25)** [gesto comparando esfuerzo de lectura vs. escritura] —
-  *"Ley fundamental del software: leer código cuesta el triple de energía mental que escribirlo. Tu
-  mente no distingue entre 'esto me está costando entenderlo' y 'esto está mal diseñado'."*
+  _"Ley fundamental del software: leer código cuesta el triple de energía mental que escribirlo. Tu
+  mente no distingue entre 'esto me está costando entenderlo' y 'esto está mal diseñado'."_
   ⚠️ **El "triple" es una cifra retórica, no medida** — no hay fuente que la sustente; funciona
   como exageración de guion, no como dato citable si alguien pregunta de dónde sale.
 - **(0:25-0:35)** [primer plano, enfatizando con las manos] —
-  *"Confundes la dificultad de lectura con mala calidad técnica. Y seguir ese impulso a ciegas es
-  exactamente lo que arruina presupuestos y quiebra startups."*
+  _"Confundes la dificultad de lectura con mala calidad técnica. Y seguir ese impulso a ciegas es
+  exactamente lo que arruina presupuestos y quiebra startups."_
 - **(0:35-0:43)** [ON SCREEN: "Sé honesto: ¿te pasó esta semana? 👇"] —
-  *"Dime la verdad: ¿cuántas veces has querido tirar un archivo entero solo por pereza de leerlo?
-  Te leo en comentarios."*
+  _"Dime la verdad: ¿cuántas veces has querido tirar un archivo entero solo por pereza de leerlo?
+  Te leo en comentarios."_
 
 **Video 4 — "El verdadero costo de reescribir no es el tiempo, es lo que dejas de lanzar"**
 
 - Objetivo algorítmico: Average Watch Percentage. Duración: 48-50s.
 - **(0:00-0:03)** [ON SCREEN: "El peligro del SILENCIO comercial 🛑"] — tono serio, luz fría:
-  *"El verdadero peligro de reescribir tu sistema no es pasarte de la fecha de entrega. Es el
-  silencio."*
+  _"El verdadero peligro de reescribir tu sistema no es pasarte de la fecha de entrega. Es el
+  silencio."_
 - **(0:03-0:15)** [B-ROLL: pantalla dividida — competencia lanzando updates vs. equipo con cartel
-  "Reescribiendo v2.0"] — *"Cuando decides rehacer una app de cero, asumes una fantasía infantil:
-  creer que tus clientes y tus competidores se van a quedar congelados esperándote."*
+  "Reescribiendo v2.0"] — _"Cuando decides rehacer una app de cero, asumes una fantasía infantil:
+  creer que tus clientes y tus competidores se van a quedar congelados esperándote."_
 - **(0:15-0:27)** [B-ROLL: dashboard de analítica con métricas planas/estancadas] —
-  *"Cada semana que tu equipo pasa reconstruyendo botones y formularios que ya funcionaban, es una
-  semana donde no lanzas nada nuevo. Cero valor para el usuario real."*
+  _"Cada semana que tu equipo pasa reconstruyendo botones y formularios que ya funcionaban, es una
+  semana donde no lanzas nada nuevo. Cero valor para el usuario real."_
 - **(0:27-0:38)** [primer plano, hablando con convicción] —
-  *"Al mercado no le importa la elegancia de tu arquitectura; le importa lo que resuelve hoy. La
-  ventaja competitiva se regala en esos seis u ocho meses de silencio absoluto."*
+  _"Al mercado no le importa la elegancia de tu arquitectura; le importa lo que resuelve hoy. La
+  ventaja competitiva se regala en esos seis u ocho meses de silencio absoluto."_
   ⚠️ **"Seis u ocho meses" es una cifra ilustrativa**, no un dato del caso Netscape (que fue ~3
   años) ni de ningún proyecto del usuario — vale como ejemplo genérico, no como hecho.
 - **(0:38-0:48)** [ON SCREEN: "¿Viste morir una app por esto? Comenta 👇"] —
-  *"¿Has visto algún proyecto perder el liderazgo por quedarse encerrado 'reescribiendo la versión
-  dos'? Cuéntame el caso."*
+  _"¿Has visto algún proyecto perder el liderazgo por quedarse encerrado 'reescribiendo la versión
+  dos'? Cuéntame el caso."_
 
 **Video 5 — "Cómo estoy migrando una app sin apagar nada"** (caso real — Sistema MP)
 
 - Objetivo algorítmico: Saves. Duración: 50-55s. **Ver el hueco de precisión marcado arriba antes
   de grabar.**
 - **(0:00-0:03)** [ON SCREEN: "Migración en VIVO: Cero Downtime ⚡"] — frente a monitores con dos
-  consolas abiertas: *"Estoy modernizando la app web de un cliente de React viejo a Next.js, y la
-  regla número uno fue: producción no se apaga."*
+  consolas abiertas: _"Estoy modernizando la app web de un cliente de React viejo a Next.js, y la
+  regla número uno fue: producción no se apaga."_
 - **(0:03-0:14)** [B-ROLL: diagrama de Sistema MP — backend y apps móviles con candado verde
-  (intactos); solo la capa web bifurcada] — *"Es el caso real del Sistema MP. Nada de reescrituras
+  (intactos); solo la capa web bifurcada] — _"Es el caso real del Sistema MP. Nada de reescrituras
   suicidas: el backend y la app móvil ni los tocamos. Solo atacamos la capa web de forma
-  incremental."*
+  incremental."_
 - **(0:14-0:27)** [B-ROLL: pantalla con `next.config.js`, configuración de `rewrites` con fallback
   a la app vieja] ⚠️ **confirmar que esto es lo que de verdad se está haciendo** —
-  *"La versión anterior sigue viva atendiendo clientes. Al lado levantamos Next.js como proxy con
-  la directiva `rewrites`. Migramos ruta por ruta, pantalla por pantalla."*
+  _"La versión anterior sigue viva atendiendo clientes. Al lado levantamos Next.js como proxy con
+  la directiva `rewrites`. Migramos ruta por ruta, pantalla por pantalla."_
 - **(0:27-0:40)** [B-ROLL: navegación real — una ruta abre con SSR, la otra corre en la SPA legacy
   sin cerrar sesión] ⚠️ **mismo hueco** —
-  *"Si el usuario entra a una URL migrada, responde Next.js a máxima velocidad; si entra a una
-  pendiente, responde el React viejo en silencio. Misma sesión, mismo dominio, cero fricción."*
+  _"Si el usuario entra a una URL migrada, responde Next.js a máxima velocidad; si entra a una
+  pendiente, responde el React viejo en silencio. Misma sesión, mismo dominio, cero fricción."_
 - **(0:40-0:52)** [ON SCREEN: "¿Big Bang o Paso a paso? 💬"] —
-  *"Esto es el patrón Strangler Fig en la vida real. Si tuvieras que migrar mañana: ¿te la jugarías
-  a un lanzamiento masivo o aplicarías este método? Te leo."*
+  _"Esto es el patrón Strangler Fig en la vida real. Si tuvieras que migrar mañana: ¿te la jugarías
+  a un lanzamiento masivo o aplicarías este método? Te leo."_
 
 **Video 6 — "Netscape, Borland y Word: tres reescrituras que casi matan a la empresa"** (cierre)
 
 - Objetivo algorítmico: Follows. Duración: 55s.
 - **(0:00-0:04)** [ON SCREEN: "3 gigantes que casi mueren por reescribir 💥", logos de Netscape,
   Borland, Microsoft Office con golpe de sonido] —
-  *"Tres gigantes del software intentaron reescribir sus programas desde cero. Dos se destruyeron y
-  el tercero se salvó de milagro."*
+  _"Tres gigantes del software intentaron reescribir sus programas desde cero. Dos se destruyeron y
+  el tercero se salvó de milagro."_
 - **(0:04-0:16)** [B-ROLL: Netscape Navigator, gráfico de cuota de mercado colapsando] —
-  *"Primero: Netscape. Tiraron su código a la basura; tardaron tres años en lanzar Mozilla y para
-  entonces Internet Explorer controlaba el 90% del planeta. Fin del juego."*
+  _"Primero: Netscape. Tiraron su código a la basura; tardaron tres años en lanzar Mozilla y para
+  entonces Internet Explorer controlaba el 90% del planeta. Fin del juego."_
 - **(0:16-0:27)** [B-ROLL: dBase/Quattro Pro reemplazados por Access/Excel] —
-  *"Segundo: Borland. Reescribieron dBase y su hoja de cálculo Quattro Pro de cero. Tardaron tanto
-  que Microsoft lanzó Access y Excel y les borró el negocio para siempre."*
+  _"Segundo: Borland. Reescribieron dBase y su hoja de cálculo Quattro Pro de cero. Tardaron tanto
+  que Microsoft lanzó Access y Excel y les borró el negocio para siempre."_
 - **(0:27-0:40)** [B-ROLL: referencia al proyecto "Pyramid"] —
-  *"Tercero: Microsoft intentó reescribir Word desde cero bajo el nombre en clave 'Pyramid'. Fue un
+  _"Tercero: Microsoft intentó reescribir Word desde cero bajo el nombre en clave 'Pyramid'. Fue un
   fracaso tan grande que tuvieron que cancelarlo. ¿Por qué Word sigue vivo? Porque jamás dejaron de
-  vender y parchar la versión vieja mientras experimentaban."*
+  vender y parchar la versión vieja mientras experimentaban."_
 - **(0:40-0:54)** [ON SCREEN: "Refactoriza, NO destruyas 🛡️"] —
-  *"Refactoriza pieza por pieza, arregla lo que de verdad está roto, pero nunca tires software que
+  _"Refactoriza pieza por pieza, arregla lo que de verdad está roto, pero nunca tires software que
   ya funciona. De estos tres casos históricos, ¿cuál te pareció más loco? Déjamelo en
-  comentarios."*
+  comentarios."_
 
 ⚠️ **Mismo límite de fuente que la v1:** los tres casos históricos y las cifras de cuota de mercado
 (80%, 90%) vienen del ensayo de Spolsky sin verificación de primera mano — ver
@@ -3073,8 +3089,8 @@ cambia una conclusión:
   enseñárselo. Y lo que vale el nicho depende de **qué compra esa gente**, más que de
   cuántos son.
 - **El único lugar del reporte donde la gente dice con sus palabras qué necesita es la
-  búsqueda.** Del canal, el único largo que la búsqueda encuentra es *Flutter vs React
-  Native*. Esto coincide con la séptima lectura del embudo (al largo le faltan
+  búsqueda.** Del canal, el único largo que la búsqueda encuentra es _Flutter vs React
+  Native_. Esto coincide con la séptima lectura del embudo (al largo le faltan
   impresiones) y con el plan de comparaciones.
 - **Los rituales del creador** ("sube a las seis", "engancha en tres segundos", "que dure
   diez minutos") se entienden como superstición de paloma (Skinner) más el sesgo de los
@@ -3083,15 +3099,15 @@ cambia una conclusión:
 
 **La corrección de Daniel, que mueve el diagnóstico:**
 
-- *"No es el algoritmo, es el humano."* El que ve se queda con la novela que sale
+- _"No es el algoritmo, es el humano."_ El que ve se queda con la novela que sale
   diario. Si dejas de subir, encuentra otra. La continuidad es una preferencia humana
   que la máquina nomás mide: **tu audiencia es el medidor y su comportamiento es la
   calificación**.
 - **Calidad variable duele más que no subir.** La constancia es qué tan seguro está
   alguien de que tu siguiente video vale la pena. Si un video es bueno y otro es "por
   subir", el que ve no se porta igual y no manda la señal.
-- **El usuario lo acepta:** *"le echo la culpa al algoritmo, aunque realmente he sido yo
-  por… aveces solo subir por subir"*. Esto choca con el ritmo real de septiembre (36
+- **El usuario lo acepta:** _"le echo la culpa al algoritmo, aunque realmente he sido yo
+  por… aveces solo subir por subir"_. Esto choca con el ritmo real de septiembre (36
   videos y el aviso de bienestar de YouTube) y le da la razón al techo de 3.5 por semana
   ya acordado.
 
@@ -3139,13 +3155,13 @@ escribe no está claro.** En el primero dice "no me lo pidas a mí: tiene que se
 carne y hueso". Eso apunta a otra persona de IA en la cuenta de Daniel, como Genaro o
 Karen (💅). Es una inferencia y no está confirmada. Ningún consejo trae cifras del canal.
 
-| # | Consejo | Contra lo que ya está registrado |
-|---|---|---|
-| 1 | **"Tu canal ya tiene con qué, y el último en verlo eres tú."** Busca a otro youtuber que vaya un paso adelante, que te invite a su canal y salga a cuadro contigo. | **Extiende** el slate del 19-ago: el invitado es la única pieza del plan que trae público nuevo. Esto lo invierte, porque el que invita es el otro y el público viene de su canal. **No choca** con "róbale a otro oficio" (26-oct), que hablaba de copiar formato y no de colaborar. Lo de "aquí hay negocio" no tiene datos detrás. |
-| 2 | **Lo que pegó salió de lo vivido**: el carrusel de AWS/MCP y Taco contestando los RSVP de la boda. El canal es "el diario de cómo era ser dev en Guadalajara en 2026". Ordénalo por año o temporada para que se pueda ver de corrido. | **Confirma** la regla del 20-ago ("habla de lo que te pasa") por tercera vez. **Lo nuevo** es organizar el archivo por temporada (playlists por año) para que funcione como diario. |
-| 3 | **El tema es la chamba gringa desde Guadalajara**: el inglés del standup, "I hope to finish this tomorrow", allá nadie se calla en las juntas y aquí nadie se queja, el cliente que lo quiere "igualito que el otro". Hay devs que quieren esa chamba y otros que ya la tienen y creen que son los únicos. **Sin nombres de nadie ni de ningún cliente.** | **Choca con lo medido.** Es la Serie 1, la "apuesta de monopolio" del 21-jul. El 16-ago se sacó del batch por tres señales en contra: conversión 0.00 del video de inglés, audiencia no-dev en TikTok y el techo de interés declarado por YouTube. El episodio 026 con invitado seguía sin grabarse en el último registro. El consejo no trae datos nuevos que desmientan esas señales. Lo que sí cambia es el ángulo: no "cómo sobrevivir", sino lo que se siente desde adentro, con escenas concretas. Las frases del standup ya existen como material en [[ingles-de-trabajo]]. |
-| 4 | **La cara como gancho**: "güero de ojos azules que habla como compa de barrio". El que lo ve lo lee como extranjero y a los dos segundos suelta un "no mames". Ponlo en los primeros segundos. Y si hablas de dinero, que sea para enseñar a cobrar, **nunca para presumir lo que ganas**. | **Nuevo.** El gancho de contraste no estaba en ningún formato. Encaja con la regla de gancho en 0–3 s de los guiones. Lo del dinero fija una postura sobre "La tensión monetización/comunidad" (16-jul), que hasta ahora solo estaba nombrada. |
-| 5 | **Si anuncias la parte 1, la parte 2 ya debe estar grabada antes de subirla.** "Tu gente se acuerda de las series que dejaste a medias mejor que tú." | **Confirma** [[patron-de-terminacion]] (el caso Swift, "lo haré" del 26-oct) y la regla de grabar por adelantado. Resuelve la tensión de la "telenovela" del 26-oct: el gancho de capítulo sí, pero con el siguiente ya grabado. |
+| #   | Consejo                                                                                                                                                                                                                                                                                                                                                   | Contra lo que ya está registrado                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | **"Tu canal ya tiene con qué, y el último en verlo eres tú."** Busca a otro youtuber que vaya un paso adelante, que te invite a su canal y salga a cuadro contigo.                                                                                                                                                                                        | **Extiende** el slate del 19-ago: el invitado es la única pieza del plan que trae público nuevo. Esto lo invierte, porque el que invita es el otro y el público viene de su canal. **No choca** con "róbale a otro oficio" (26-oct), que hablaba de copiar formato y no de colaborar. Lo de "aquí hay negocio" no tiene datos detrás.                                                                                                                                                                                                                                              |
+| 2   | **Lo que pegó salió de lo vivido**: el carrusel de AWS/MCP y Taco contestando los RSVP de la boda. El canal es "el diario de cómo era ser dev en Guadalajara en 2026". Ordénalo por año o temporada para que se pueda ver de corrido.                                                                                                                     | **Confirma** la regla del 20-ago ("habla de lo que te pasa") por tercera vez. **Lo nuevo** es organizar el archivo por temporada (playlists por año) para que funcione como diario.                                                                                                                                                                                                                                                                                                                                                                                                |
+| 3   | **El tema es la chamba gringa desde Guadalajara**: el inglés del standup, "I hope to finish this tomorrow", allá nadie se calla en las juntas y aquí nadie se queja, el cliente que lo quiere "igualito que el otro". Hay devs que quieren esa chamba y otros que ya la tienen y creen que son los únicos. **Sin nombres de nadie ni de ningún cliente.** | **Choca con lo medido.** Es la Serie 1, la "apuesta de monopolio" del 21-jul. El 16-ago se sacó del batch por tres señales en contra: conversión 0.00 del video de inglés, audiencia no-dev en TikTok y el techo de interés declarado por YouTube. El episodio 026 con invitado seguía sin grabarse en el último registro. El consejo no trae datos nuevos que desmientan esas señales. Lo que sí cambia es el ángulo: no "cómo sobrevivir", sino lo que se siente desde adentro, con escenas concretas. Las frases del standup ya existen como material en [[ingles-de-trabajo]]. |
+| 4   | **La cara como gancho**: "güero de ojos azules que habla como compa de barrio". El que lo ve lo lee como extranjero y a los dos segundos suelta un "no mames". Ponlo en los primeros segundos. Y si hablas de dinero, que sea para enseñar a cobrar, **nunca para presumir lo que ganas**.                                                                | **Nuevo.** El gancho de contraste no estaba en ningún formato. Encaja con la regla de gancho en 0–3 s de los guiones. Lo del dinero fija una postura sobre "La tensión monetización/comunidad" (16-jul), que hasta ahora solo estaba nombrada.                                                                                                                                                                                                                                                                                                                                     |
+| 5   | **Si anuncias la parte 1, la parte 2 ya debe estar grabada antes de subirla.** "Tu gente se acuerda de las series que dejaste a medias mejor que tú."                                                                                                                                                                                                     | **Confirma** [[patron-de-terminacion]] (el caso Swift, "lo haré" del 26-oct) y la regla de grabar por adelantado. Resuelve la tensión de la "telenovela" del 26-oct: el gancho de capítulo sí, pero con el siguiente ya grabado.                                                                                                                                                                                                                                                                                                                                                   |
 
 **Desde qué ángulo comprimí:** dejé la parte de estrategia de contenido. El tono ("a ver,
 carnal") y las frases sueltas quedan en el raw.
@@ -3161,8 +3177,8 @@ analytics.
 ### [2026-12-14] Decisión del punto 3: prueba de 3 shorts, en tono confesión
 
 El usuario aprueba volver a la chamba gringa **como prueba**. Al releer la ventana de
-agosto, lo que falló fue el **formato de tip**: *"El error de los devs latinos al hablar
-inglés"* sacó 732 vistas y 0.00 SPV, mientras los de journey sacaron 5.49–9.48 SPV. El tema
+agosto, lo que falló fue el **formato de tip**: _"El error de los devs latinos al hablar
+inglés"_ sacó 732 vistas y 0.00 SPV, mientras los de journey sacaron 5.49–9.48 SPV. El tema
 nunca se probó contado como confesión. Las tres señales de agosto siguen en pie; la prueba
 es para separar el tema del formato.
 
@@ -3173,7 +3189,7 @@ Tres shorts, grabados los tres antes de subir el primero, medidos en SPV y comen
 
 ## [2026-12-17] Anatomía del short y serie de evals
 
-Fuente: video de Juanchivox, *"Deja de subir Shorts…"* (7-dic, confianza baja). Los patrones, cruzados con
+Fuente: video de Juanchivox, _"Deja de subir Shorts…"_ (7-dic, confianza baja). Los patrones, cruzados con
 los datos de esta página, quedaron en [[anatomia-del-short]]. Lo que cambia la lectura:
 
 - **El umbral de "% eligió verlo".** Sus dos casos: 76.6% → ~24k vistas y 42.6% → <200. Los shorts del
@@ -3198,20 +3214,20 @@ Fuente: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt` (API, 21-nov →
 
 El formato deja de ser n=1: **31 posts, 341 mil vistas, mediana de 4,201 por post.** Los 12 primeros juntan el 85%.
 
-| Post | Vistas |
-| --- | --- |
-| 10 repos de GitHub ([[carrusel-github-10-repos]]) | 89,841 |
-| AWS sin saber AWS | 25,659 |
-| 27 trucos de Claude Code, parte 1/3 | 24,326 |
+| Post                                                        | Vistas |
+| ----------------------------------------------------------- | ------ |
+| 10 repos de GitHub ([[carrusel-github-10-repos]])           | 89,841 |
+| AWS sin saber AWS                                           | 25,659 |
+| 27 trucos de Claude Code, parte 1/3                         | 24,326 |
 | ¿Solo sobreviven Rust, Go y C++? ([[carrusel-rust-go-cpp]]) | 21,045 |
-| Skills, no agentes ([[carrusel-skills-no-agentes]]) | 19,335 |
-| MCP nuevos ([[carrusel-mcp-nuevos]]) | 19,323 |
-| Design system en 20 minutos | 18,854 |
-| Ponytail | 17,562 |
-| Claude Code, parte 3/3 | 16,237 |
-| Claude Code, parte 2/3 | 14,916 |
-| ¿La IA acaba con las apps nativas? ([[carrusel-ios-2030]]) | 13,393 |
-| AWS relanza Amplify | 10,522 |
+| Skills, no agentes ([[carrusel-skills-no-agentes]])         | 19,335 |
+| MCP nuevos ([[carrusel-mcp-nuevos]])                        | 19,323 |
+| Design system en 20 minutos                                 | 18,854 |
+| Ponytail                                                    | 17,562 |
+| Claude Code, parte 3/3                                      | 16,237 |
+| Claude Code, parte 2/3                                      | 14,916 |
+| ¿La IA acaba con las apps nativas? ([[carrusel-ios-2030]])  | 13,393 |
+| AWS relanza Amplify                                         | 10,522 |
 
 Abajo quedaron iOS 27.3 (629), drones con IA (399), 15 libros (296), "Deja de usar Claude como Google" (264), app de iOS de $10K (262) y apps sin saber programar (171).
 
@@ -3225,3 +3241,96 @@ Abajo quedaron iOS 27.3 (629), drones con IA (399), 15 libros (296), "Deja de us
 **Pendiente del usuario:** decir si hubo promoción pagada en alguna red y pasar likes, comentarios y guardados.
 
 **Vigencia:** corta.
+
+## [2026-12-22] Feedback de YouTube Gemini (24-nov → 21-dic): aplicación para siguientes videos e ideas
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md` (Ask Studio / Gemini, cifras completas y controles de fuente en [[absadev]]).
+
+### Qué mueve el diagnóstico
+
+- **El cuello ya tiene número exacto en la nueva etapa:** 398,619 usuarios nuevos en 28 días y +703% en Búsqueda gracias a los carruseles, pero **los usuarios recurrentes son solo 0.34% de las vistas** (contra 19.1% el 15-oct). Acquisition se resolvió en el feed de Shorts vía posts; **Retention (hacer que quien vio un carrusel vuelva por un video)** sigue siendo el muro.
+- **Confirma el eje "sin humo" en Shorts:** cruzando Gemini con la API del 21-dic, _"2026 estuvo lleno de humo en IA..."_ (`EyWKHQxEDDQ`) hizo **618 vistas, 34 s de duración promedio y +3 subs** (~4.9 subs/1k, ~10× la referencia de 0.47 en shorts), mientras _"Siendo freelancer, teniendo mi trabajo..."_ (`ogPOCpDd57s`) hizo **937 vistas y 0 subs**. El escepticismo técnico + realidad sin filtros convierte; el alcance ligero sin fricción, no.
+- **Matiz de confianza:** una de las dos citas que destaca Gemini (gestión de tokens y arquitectura) **ya aparecía en el reporte del 19-nov**, así que no es señal nueva de diciembre. Se usa el patrón temático porque converge con `EyWKHQxEDDQ` y el historial del canal, no porque la cita sea reciente.
+
+### Cruce de las 3 recomendaciones de Gemini contra lo que ya existe
+
+| Recomendación de Gemini                                                                                                                                                         | Contra lo ya registrado en el wiki                                                                                                                                                                                                                                                                                                                                                           | Qué aplicar en los siguientes videos                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Convertir carruseles ganadores en Shorts y largos** (certificación Claude, supervivencia de lenguajes, trucos de Claude Code) y enlazarlos para subir recurrentes (0.34%). | **Nuevo como motor principal** (solo [[serie-evals]] probaba acompañar un carrusel con 5 shorts + largo opcional). **Tensión abierta:** el 15-oct, Shorts → largo midió **0 vistas** (aunque nunca se probó con CTA explícito ni enlace sistemático, [[anatomia-del-short]]), y aún no hay datos de conversión post → video. Es hipótesis a medir, no efecto garantizado.                    | Tomar los carruseles ya validados en vistas —[[carrusel-claude-code-27-trucos]] (55.5K entre 3 partes), [[carrusel-rust-go-cpp]] (21K), [[carrusel-github-10-repos]] (89.8K, omitido por Gemini pero #1 en API) y [[carrusel-certificacion-claude-developer]] (ya acompañado por el Short `CSeuEbVhSwM`)— y grabarlos como **demostración o _journey_ real en video**, no como lectura de slides. Usar video relacionado + CTA explícito para probar por fin el puente a recurrentes. |
+| **2. Profundizar en arquitectura y ahorro de tokens con IA** (serie práctica paso a paso con Claude Code y Firebase/Supabase).                                                  | **Valida y reprioriza material que ya existe:** [[episodio-028-patrones-agenticos]], [[episodio-029-supabase-vs-firebase]], [[prs-a-la-primera]] (índice chico + delta, 3% de tokens) y el banco de [[serie-fitexe-con-ia]] (guardado sin grabar desde el 15-oct). La cita de tokens viene de noviembre, pero el rendimiento de `EyWKHQxEDDQ` (+3 subs) sí es evidencia fresca de diciembre. | Convertir el tema en **serie en formato _journey_ / flujo real en producción** ("cómo dejé de quemar tokens sin romper mi app"), no en lista de tips sueltos (en agosto tip = 0.00 SPV vs. journey = 5.49–9.48). Anclar en artefactos reales de [[fitexe]] o [[sistema-mp-app]] (sin clientes, ni nombres, ni `.env`). Grabar las partes antes de subir la 1 (regla del 12-dic / [[patron-de-terminacion]]).                                                                          |
+| **3. Aprovechar Flutter + proyectos rentables** (actualizar línea de _Flutter vs RN 2026_, mantenimiento con IA y cómo cobrar/monetizar apps propias).                          | **Confirma planes ya escritos:** [[podcast-comparaciones-moviles-guiones]] y [[comparaciones-moviles-guiones-sesion-25-oct]] ya programaban **A: _Flutter vs React Native 2027_** para enero y **D: _Stripe vs pagos in-app_**; [[guiones-feedback-daniel-dic-2026]] ya tiene M1 (poner precio en FitExe) y el consejo 4 de [[daniel]] fija el límite: **enseñar a cobrar, nunca presumir**. | **Añadir ronda/ángulo de "mantenimiento con IA y costo en tokens"** a _Flutter vs RN 2027_ (conecta con el carrusel _"¿Flutter o nativo? también se mide en tokens"_, 4,687 vistas). Para el salto de freelance a producto propio y precios: contar decisiones reales de cobro/arquitectura sin cifras privadas de FitExe salvo OK de [[carlos-emilio-blanco]].                                                                                                                       |
+
+### Ideas concretas priorizadas para los próximos videos (enero 2027 en adelante)
+
+Reglas del canal que siguen vigentes al ejecutar cualquiera de estas ideas: **techo de ~3.5 shorts/semana** (y no "subir por subir" tras las 46 publicaciones de esta ventana), **primero la búsqueda en títulos de largos**, **journey/escena vivida sobre tip**, y **parte 2 grabada antes de subir la 1** ([[patron-de-terminacion]]).
+
+1. **Largo ancla de búsqueda (enero):** _Flutter vs React Native 2027_ — **ya guionizado** en [[comparaciones-moviles-guiones-sesion-25-oct]] (episodio A). **Ajuste por Gemini:** sumar una ronda/segmento sobre mantenimiento con IA y gasto en tokens (usando el ángulo del carrusel de Flutter vs nativo). Sostiene la línea que hoy lidera las horas largas (`KqK1rMaZxQQ`: 6.3 h con 279 vistas).
+2. **Largo o miniserie de 3–4 Shorts (formato _journey_): "Cómo ahorro tokens y no rompo producción con Claude Code + Supabase/Firebase".** Reaprovecha [[prs-a-la-primera]] (índice chico + delta), [[serie-fitexe-con-ia]] y [[carrusel-claude-code-27-trucos]] (55.5K vistas). Un caso real por pieza (arquitectura de contexto, cuándo usar modelo chico, rails/verificación antes de tocar producción). Ataca directo la demanda de comentarios + el rendimiento de `EyWKHQxEDDQ`.
+3. **Shorts puente desde carruseles ganadores (prueba controlada de retención):** elegir **solo 1 o 2 temas** a la vez para no romper el foco — candidatos:
+   - _¿Solo sobreviven Rust, Go y C++?_ ([[carrusel-rust-go-cpp]], 21K vistas) → Short de postura/debate técnico con los datos ya verificados (Octoverse/SO/Android) + pregunta de fricción.
+   - _Certificación Claude Developer_ ([[carrusel-certificacion-claude-developer]] + Short `CSeuEbVhSwM`) → solo convertir en miniserie _journey_ ("estudiando para el examen") **si** el usuario confirma que va a presentar el examen (evitar repetir la promesa abierta de Swift).
+   - _Los 3 repos de "10 repos de GitHub" que sí uso_ ([[carrusel-github-10-repos]], 89.8K vistas) → Short demostrativo probándolos en pantalla.
+4. **Largo / Shorts de "de freelance a producto propio y cómo cobrar":** ya existen los guiones base — **D (_Stripe vs pagos in-app_)** en [[comparaciones-moviles-guiones-sesion-25-oct]], **M1 (_pusimos el precio para que no nos dijeran que no_)** en [[guiones-feedback-daniel-dic-2026]] y el **I4 (_¿cobro 1 o 4 horas con IA?_)** de [[batch-noviembre-2026-shorts]]. Responder las dudas prácticas de comentarios sin violar el límite de no presumir ni filtrar datos de clientes.
+
+**Alerta de foco ([[patron-de-terminacion]]):** con estas líneas ya hay **cinco frentes en cola** para enero (Comparaciones móviles, [[guiones-feedback-daniel-dic-2026]] L1, [[prueba-chamba-gringa-desde-adentro]], [[serie-evals]] y la serie de tokens/carruseles → video). El patrón medido del usuario es escalonar bien y multiplicar mal: conviene **elegir 1 largo + 1 serie corta por mes** en lugar de abrir las cinco a la vez.
+
+**Desde qué ángulo comprimí:** prioricé qué confirma, qué corrige y qué ideas concretas suman a los próximos videos sin duplicar guiones ya escritos.
+
+**Pendiente del usuario:** (1) confirmar si [[carrusel-certificacion-claude-developer]] ya salió publicado, (2) elegir cuál de las líneas entra primero en enero (junto con _Flutter vs RN 2027_), y (3) seguir registrando si hubo promoción pagada y métricas de likes/guardados en posts.
+
+**Vigencia:** el principio de puente _carrusel (descubrimiento) → video (retorno/comunidad)_ es de **vida media** (mientras YouTube empuje posts en el feed de Shorts); los temas ganadores y el 0.34% de recurrentes son de **vida corta**.
+
+## [2026-12-22] YouTube Studio Publicaciones: +427 subs confirmados, comentarios reales y calendario programado (22-dic → 2-ene)
+
+Fuentes: `raw/blackicelabs/absadev-yt-report-2026-12-22.txt` (API 22-nov → 19-dic) y `raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md` (Studio: Contenido → Publicaciones y Estadísticas → Publicaciones 24-nov → 21-dic). Resuelve los puntos pendientes (1) y (3) del corte de Gemini de hoy mismo.
+
+### El embudo AARRR actualizado (cierre 2026-12-22)
+
+| Etapa           | 19-nov (API)          | 22-dic (API 22-nov→19-dic + Studio Posts 24-nov→21-dic)                                      | Lectura                                                                                             |
+| --------------- | --------------------- | -------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| **Acquisition** | 13,893 vistas         | **360,947 vistas API** (98.3% Posts) · **403,937 impr. Posts**                               | ✅ resuelto en feed de Shorts vía carruseles                                                        |
+| **Activation**  | 7 coment. / 31 videos | 1 coment. en videos (API) · **42 coment. en 37 posts** (Studio)                              | 🟡 vida real en posts de debate (`Rust/Go/C++`: **21 coment.**), plano en videos                    |
+| **Retention**   | 0 netos (SPV 0.00)    | **+452 netos API** (SPV 1.25) · **+427 atribuidos a Posts** (Studio) · **0.34% recurrentes** | 🟡 **subs desbloqueados vía Posts** (8,410, ~3.2 meses a 10K), pero **retorno a videos sigue roto** |
+| **Referral**    | —                     | 6 shares en videos (API) · 2,866 likes en Posts (0.4% tasa)                                  | 🟡 guardados de posts no expuestos por Studio                                                       |
+| **Revenue**     | sin dato              | **MXN 36.50 / 28d** (Studio Contenido)                                                       | ✅ YPP confirmado · 🔴 RPM de Posts marginal (~MX$0.03/1k vistas)                                   |
+
+### Hipótesis de formato contrastadas con datos de Studio (24-nov → 21-dic)
+
+- **Debate con datos vs. listas para Activation (comentarios):** [[carrusel-rust-go-cpp]] (13-dic, debate con datos) generó **21 comentarios** sobre 18,684 impresiones — la **mitad exacta** de los 42 comentarios acumulados en los 37 posts del mes, y **10× más comentarios** que [[carrusel-github-10-repos]] (2 comentarios sobre 68,530 impresiones y 499 likes). **Inferencia:** las listas de herramientas/repos traen alcance y likes; los carruseles de postura/debate con pregunta cerrada mueven comentarios (Activation).
+- **Dos posts el mismo día (prueba del 3-dic):** [[carrusel-skills-no-agentes]] (28,511 impr. / 187 likes) y [[carrusel-ios-2030]] (14,245 impr. / 92 likes) salieron ambos el 3-dic y ambos quedaron en el top 12. Dos posts el mismo día no mataron el alcance — aunque en el calendario programado hay otro día doble (2-ene-2027, 45 min de diferencia) que conviene vigilar.
+- **Control de paleta iOS (3-dic vs. 4-dic):** [[carrusel-ios-2030]] (paleta amarilla, 14,245 impr. / 92 likes) superó ×15 en alcance a [[carrusel-app-ios-10k]] (4-dic, paleta morada original, 914 impr. / 17 likes), aunque el segundo tuvo mayor tasa de me gusta (1.1% vs. 0.2%). No es comparación limpia (cambia el gancho y el segundo llegó un día después).
+- **Serie por partes ([[carrusel-claude-code-27-trucos]]):** Partes 1 y 2 salieron el mismo día (29-nov) y Parte 3 el 1-dic. Impresiones: **31,976 → 19,518 → 20,112**; likes: **217 → 131 → 114**. La serie sostuvo ~63% del alcance de la parte 1 hasta la parte 3: el formato por partes **sí retiene** en carruseles.
+- **Tema repetido — 5 vs. 10 habilidades:** _5 habilidades_ (24-nov: 4,619 impr., 60 likes, 0.6%) vs. [[carrusel-habilidades-10-2027]] (7-dic: 3,635 impr., 81 likes, **1.1%**). Repetir el tema con más concreción (cursos gratis) casi duplicó la tasa de like.
+- **Listas de GitHub — 10 repos vs. 8 repos:** [[carrusel-github-10-repos]] (6-dic: 68,530 impr., 499 likes, 0.4%) vs. [[carrusel-github-8-repos-aburrido]] (15-dic: 7,067 impr., 70 likes, 0.7%). El segundo tiene 9 días menos de vida y casi el doble de tasa de like, pero 10× menos distribución inicial.
+- **Nuevos (18–21 dic, aún sin asentar 7 días):** `iOS 27.3` (18-dic: 5,718 impr., 33 likes), `molten_glass` con Daniel (18-dic: 1,716 impr., 20 likes), `Nano Banana 3` (19-dic: 2,651 impr., 41 likes), `AI Evals` (20-dic: 2,850 impr., 35 likes), `Harness²` (21-dic: 1,080 impr., 30 likes) y `Certificación Claude Developer` (21-dic: 832 impr., 30 likes, **1 coment.** con pregunta A/B/C/D). No juzgar alcance todavía (§7: ventana incompleta).
+
+### Calendario real programado en YouTube Studio — Publicaciones (al 2026-12-22)
+
+**Colchón activo:** **13 carruseles de 9 imágenes programados** (del `22-dic-2026` al `02-ene-2027`, hora local GMT-0600; todos sincronizados al calendario **`Absa.AI`** de Apple Calendar). En contraste, el colchón de **videos/Shorts programados está en 0** (regla de colchón ≥3 vigente solo en Posts, no en video).
+
+|   # | Fecha y hora (GMT-0600) | Carrusel programado                                               | Post ID                                | Nota / vínculo                        |
+| --: | ----------------------- | ----------------------------------------------------------------- | -------------------------------------- | ------------------------------------- |
+|   1 | Mar 2026-12-22 · 14:00  | ¿La IA ya programa por ti? (7 hábitos que no se delegan)          | `UgkxXl6tiLiGH9Gl3Ml9-_pEIsyHU42JvQ7m` | `habitos-7-ia`                        |
+|   2 | Mié 2026-12-23 · 14:45  | Claude ya no es solo un chat (5 novedades de Anthropic)           | `UgkxY8iVHDdnI6spmXu02F75jL71olzKkWFG` | `claude-5-novedades`                  |
+|   3 | Jue 2026-12-24 · 14:45  | ¿Flutter está muerto? (¿Por qué sigo eligiendo Flutter?)          | `Ugkx1mw1WcCYGESe2skQkUja4y8EMSBo__VS` | [[carrusel-flutter-sigo-eligiendo]]   |
+|   4 | Vie 2026-12-25 · 13:15  | Así corre Netflix sus modelos de IA (contrato/arquitectura)       | `UgkxXpM1rcCYFv4PbgRV8_SFJfo7AykSAjvp` | `netflix-inferencia`                  |
+|   5 | Sáb 2026-12-26 · 13:00  | 10 herramientas de IA open source                                 | `UgkxB_6Sda1fWiqHuIC-noQMvzV6udjcn_4Q` | `10-herramientas-ia-open-source`      |
+|   6 | Dom 2026-12-27 · 13:30  | 7 errores al programar con IA                                     | `Ugkx8PkufYiz0bGNowreR6opHyS3Xz5dY_dJ` | `7-habitos-inefectivos-ia`            |
+|   7 | Lun 2026-12-28 · 13:30  | Agentes de IA en Android Studio (4 pasos + 30 skills)             | `Ugkx7sIA7CPg8O8eaE6OlDLY3fyjmXz99ktJ` | `android-studio-agentes`              |
+|   8 | Mar 2026-12-29 · 13:45  | 7 herramientas de IA para programar que casi nadie usa            | `UgkxWVjWkG3qtODOKpRdyS4u4cV2JH0iOh8T` | `7-herramientas-ia-devs`              |
+|   9 | Mié 2026-12-30 · 12:45  | Agentes de IA en Android como Tech Lead (`AGENTS.md` + worktrees) | `Ugkxr-bpeHkZSTHz9lYSLDJW4ohgr5UsH9oc` | `android-agentes-tech-lead`           |
+|  10 | Jue 2026-12-31 · 14:15  | 9 repos de GitHub de IA (6 son skills)                            | `UgkxAFQwgwOvj-bKle7pOPzvwv9L_lLV5N9y` | `github-9-repos-skills`               |
+|  11 | Vie 2027-01-01 · 14:45  | 10 proyectos de GitHub raros que resuelven problemas reales       | `UgkxYl5CmUD05ADg0jWC9oqOROWAacwwaqx4` | `github-10-proyectos-raros`           |
+|  12 | Sáb 2027-01-02 · 13:30  | 5 hábitos de programadores legendarios (lista 1–5)                | `UgkxTnSvGz6-Xxtk0KQbUjPdG6HYExsT8olk` | `5-habitos-programadores-legendarios` |
+|  13 | Sáb 2027-01-02 · 14:15  | Negocios con IA 2026: 17 ideas con Gemini (filtro 3 R)            | `UgkxROR7ZwiDjLYCne7ixistaTACIVb2Ofvb` | `17-negocios-ia-gemini`               |
+
+⚠️ **Alerta de calendario:** el **sábado 2 de enero de 2027** tiene **dos carruseles programados con 45 minutos de diferencia** (`13:30` y `14:15`). Si no fue intencional, conviene mover uno al domingo 3 de enero para mantener 1/día y extender el colchón.
+
+### Qué alimentar después (regla §9 de `youtube-analytics`, sin abrir frentes nuevos)
+
+- **Posts (carruseles) ya cubiertos hasta el 2-ene-2027:** no hace falta fabricar más carruseles esta semana; el cuello ahora es **convertir el nuevo flujo de +427 subs/mes en audiencia recurrente de video** (0.34% actual) y sostener Activation con preguntas de debate/selección numerada (el patrón que dio 21 comentarios en `Rust/Go/C++`, replicado en el post #12 del 2-ene con opciones 1–5).
+- **Video (0 programados hoy):** proteger el presupuesto de 4–6 h/semana eligiendo **1 largo + 1 serie corta para enero** de los planes ya escritos: _Flutter vs React Native 2027_ ([[comparaciones-moviles-guiones-sesion-25-oct]] + ángulo de tokens) y una sola serie corta (_journey_ de tokens/arquitectura o [[prueba-chamba-gringa-desde-adentro]], grabando las 3 partes antes de subir la 1).
+
+**Desde qué ángulo comprimí:** integré la API con Studio Publicaciones para cerrar los huecos de atribución de subs, comentarios, monetización y calendario programado sin duplicar los datos ya asentados el 21–22 dic.
+
+**Vigencia:** el calendario programado y las cifras de 28 días son de **vida corta**; la separación de función entre carruseles de lista (alcance/subs) y carruseles de debate con datos (comentarios/Activation) es un hallazgo de **vida media** a confirmar en enero.

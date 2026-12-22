@@ -12,6 +12,7 @@ where type is `ingest`, `query`, or `lint`.
 ## [2026-07-08] setup | Initial second brain creation
 
 ## [2026-07-14] ingest | Call with Daniel (notes-ai) — reflections
+
 Created entity page for Daniel (dev friend/colleague, own second-brain
 builder). Created three concept pages: End of the App Store (LLM
 generation kills app-store exclusivity, network effects survive),
@@ -25,6 +26,7 @@ Synthesized from a long, unstructured spoken conversation — cleaned up
 into discrete ideas rather than transcribing the raw dialogue.
 
 ## [2026-07-15] ingest | How to Build a Billion Dollar App — books
+
 Created entity page for the book (Kindle highlights export, no title-page
 metadata — author attribution flagged as recalled knowledge, not
 source-traceable). Created concept page for AARRR growth metrics + viral
@@ -33,6 +35,7 @@ personal highlights export — a compression of the book by the user's own
 highlighting choices, then compressed again here.
 
 ## [2026-07-15] ingest | Creando Unicornios — books
+
 Created entity page for the book (Mexican startup/unicorn ecosystem +
 founder profiles: Clip, Bitso, Kavak, Stori, Nowports, Merama, Clara,
 Konfío, Incode). Created concept page for "unicorn" as a startup
@@ -46,6 +49,7 @@ across Clip, Bitso, Casai, and Nowports founders in this book).
 Cross-linked the new book entity to [[how-to-build-a-billion-dollar-app]].
 
 ## [2026-07-15] ingest | Vida 3.0 (Life 3.0) — books, masters
+
 Created entity page for the book (Max Tegmark, recalled attribution, not
 stated in the raw file). Source is an unusually sparse Kindle highlights
 export (~8 highlights across the whole book) — flagged explicitly as too
@@ -57,6 +61,7 @@ substrate-agnostic definition), loosely cross-referenced to
 expertise/intelligence. Tagged `masters`.
 
 ## [2026-07-15] ingest | Hábitos para ser millonario — books, reflections
+
 Created entity page for the book (likely Brian Tracy's "Million Dollar
 Habits" in Spanish translation — low confidence on exact title/edition
 match). Mostly generic self-help/productivity content (goal-setting
@@ -69,6 +74,7 @@ recorded on both pages as an unresolved contradiction between sources,
 not silently picked one way.
 
 ## [2026-07-15] ingest | Hábitos atómicos (Atomic Habits) — books, reflections
+
 Created entity page for the book (James Clear, recalled attribution, not
 stated in the raw file). Created concept page for the habit loop / Four
 Laws of Behavior Change / identity-based habits (cue-craving-response-
@@ -81,6 +87,7 @@ two self-help books, not adjudicated. Cross-linked both book entity pages
 to the comparison.
 
 ## [2026-07-15] ingest | System Design Interview (Vol. I) — books, masters
+
 Created entity page for the book (Alex Xu, recalled attribution, not
 stated in the raw file). Source is sparse (9 highlights across chapters
 1, 3, 4, 8, 9 — flagged explicitly as scattered pointers, not full chapter
@@ -90,6 +97,7 @@ scalability building blocks (caching, CDN fallback, stateless web tier,
 message queues, sharding-key selection).
 
 ## [2026-07-15] ingest | Esencialismo (Essentialism) — books, reflections
+
 Created entity page for the book (Greg McKeown, recalled attribution, not
 stated in the raw file; coverage is uneven — several chapters only appear
 as bookmarks with no highlighted text). Created concept page for the
@@ -103,6 +111,7 @@ tension (volume/hustle vs. less-but-better) alongside the existing
 goals-vs-systems comparison.
 
 ## [2026-07-15] ingest | Dinero: domina el juego — books, finance
+
 Created entity page for the book (Tony Robbins, recalled attribution, not
 stated in the raw file) — the densest highlight set ingested so far,
 spanning all 7 parts. Created concept page for the investment
@@ -115,6 +124,7 @@ Clear's systems side, a third independent book pointing the same
 direction). First book tagged `finance` — personal investing, not startup finance.
 
 ## [2026-07-15] ingest | Deep Work + De cero a uno (Zero to One) — books, reflections
+
 Created entity page for Deep Work (Cal Newport, recalled attribution).
 No new standalone concept page — its ideas (Deep Work Hypothesis,
 busyness-as-proxy-for-productivity, ritual-based willpower reduction)
@@ -132,6 +142,7 @@ contradiction) between Thiel's "secret/monopoly first" framing and
 [[creando-unicornios]]'s "gana el que ejecuta."
 
 ## [2026-07-15] ingest | Building a Second Brain + 21 Lecciones para el Siglo XXI — books, reflections, masters
+
 Created entity page for Building a Second Brain (Tiago Forte, recalled
 attribution) and concept page for the CODE method (Capture, Organize,
 Distill, Express) — notably relevant since this book describes the same
@@ -153,6 +164,7 @@ treating intelligence as substrate-independent capacity, diverging on
 scope.
 
 ## [2026-07-15] lint | Full wiki review after 10 book ingests
+
 Report written to `wiki/reports/2026-07-15.md`. No strict orphans found.
 One near-orphan flagged ([[end-of-the-app-store]], 0 incoming links,
 overlaps with [[monopoly-vs-competition-zero-to-one]] on network effects).
@@ -165,6 +177,7 @@ Nothing fixed automatically — awaiting user confirmation per the lint
 workflow.
 
 ## [2026-07-15] ingest | 6 books: Piensa como Amazon, Mindset, Read Write Own, Sapiens, The SaaS Playbook, Sin Esfuerzo
+
 Largest single batch so far. Created entity pages for all six (all
 recalled-attribution, same caveat as prior ingests; the Amazon book's raw
 filename has a stray non-breaking-space character, handled via a direct
@@ -207,6 +220,7 @@ though Mindset and Sin Esfuerzo both added further independent evidence
 for it.
 
 ## [2026-07-16] lint | Full wiki review after 6-book batch
+
 Report written to `wiki/reports/2026-07-16.md`. New near-orphan found:
 [[piensa-como-amazon]] (0 real incoming links, only mentioned in this
 log). Noted a one-directional link ([[sapiens]] → [[21-lecciones-siglo-xxi]]
@@ -221,6 +235,7 @@ contradictions or obsolete claims found. Nothing fixed automatically —
 awaiting user confirmation.
 
 ## [2026-07-16] fix | Applied 2026-07-16 lint recommendations (user-confirmed)
+
 User confirmed applying items 1–3 from the report above (left items 5-6,
 the `masters` domain-scope question and the `habitos-para-ser-millonario`
 review, to the user's own judgment as originally framed).
@@ -240,6 +255,7 @@ Did not touch the "define a finish line" watch-item (item 4, below the
 action threshold) or create any new pages for items 5-6.
 
 ## [2026-07-16] fix | Applied remaining lint items 5–6 (user follow-up)
+
 User clarified "apply everything suggested" was meant to include items
 5-6 as well, not just leave them to later judgment. Applied both:
 
@@ -260,6 +276,7 @@ User clarified "apply everything suggested" was meant to include items
   forgiveness chapters).
 
 ## [2026-07-16] advisor | Content strategy for Absadev — blackicelabs
+
 First `blackicelabs`-domain content and first non-book
 material in the wiki. Advisor session (not a raw ingest): built a social-
 media growth strategy from the user's own account + shared YouTube Studio
@@ -275,6 +292,7 @@ AND the video that felt most like him). Locked constraints: Spanish/LatAm, commu
 YouTube+repurpose, 4-6 h/week.
 
 ## [2026-07-16] advisor | Absadev — first batch defined + anecdote captured — blackicelabs
+
 Updated [[estrategia-contenido-absadev]]: closed the open "which
 comparisons to batch first" item with a concrete 3-video first batch
 (Flutter vs React Native / Amo Flutter y voy a aprender Swift / Lo que
@@ -287,6 +305,7 @@ batch #2 topics from what actually performs (views + comments), to review
 with the user next week.
 
 ## [2026-07-21] advisor | Absadev — growth diagnosis, reference creators, 8 series, content calendar — blackicelabs
+
 Large update to [[estrategia-contenido-absadev]] across one session.
 
 - **Milestone recorded:** the user broke a 9-year inconsistency streak —
@@ -329,6 +348,7 @@ web-search data on the two reference creators; no `raw/` file exists for
 it, so it is recorded at the confidence levels stated on the page.
 
 ## [2026-07-22] advisor | Absa Garcia — second creator brand + podcast history — blackicelabs
+
 Created entity [[absa-garcia]], the user's **non-tech lifestyle/running**
 creator brand (Instagram/YouTube/TikTok @absa.garcia), sibling to
 [[absadev]]. Historically diverse in topic; the user stated on 2026-07-22
@@ -366,6 +386,7 @@ pending YouTube Studio CSV exports into `raw/blackicelabs/` (currently
 empty).
 
 ## [2026-07-21] advisor | Absadev — streak broken, growth diagnosis, 4 series + calendar — blackicelabs
+
 Major update to [[estrategia-contenido-absadev]]. **Milestone: the user
 actually recorded and scheduled the first batch of 3** (Tue/Thu/Sat this
 week) — the first break in 9 years of self-described inconsistency;
@@ -375,6 +396,7 @@ matters more than these 3 videos' numbers.
 
 Applied two of the user's own concept pages as the growth analysis rather
 than generic advice — the cross-domain payoff this wiki is built for:
+
 - [[aarrr-growth-metrics]] mapped onto the channel → **10k subs is a
   RETENTION problem, not a reach problem** (34.5K views but +7 subs and 1
   comment/60 days; the funnel leaks at stage 3). Math: +7/28 days ⇒ 25
@@ -428,7 +450,7 @@ formato con retención real en el CSV). **El usuario lo rechazó**: las
 fiestas son solo en enero, y no quiere ser recordado por hacer videos del
 pueblo de su papá. Recomendación retirada y conservada tachada en
 [[absa-garcia]] con la corrección al lado, junto con el error de método:
-*los datos dicen qué funcionó, no qué quiere el usuario* — sesgo de
+_los datos dicen qué funcionó, no qué quiere el usuario_ — sesgo de
 "punto de vista del compresor" ([[second-brain-epistemic-design]])
 aplicado a analítica en vez de a texto.
 
@@ -447,6 +469,7 @@ binario inmediato y fue prematuro. Nuevo riesgo marcado: el fin de la
 maestría es justo cuando se rearma el patrón de sobre-extensión de 9 años.
 
 ## [2026-07-23] schema | Removed empty domain `agave-startup` (user-requested)
+
 Dropped `agave-startup` from CLAUDE.md's domain list. It was a reserved/placeholder
 domain (disease detection in agave plants, on-device ML) with **zero content** — no
 pages tagged, no mentions anywhere in the wiki, no `raw/agave-startup/` folder. User
@@ -454,6 +477,7 @@ confirmed it never arrived, so removed it to avoid a phantom domain in the schem
 No wiki pages needed retagging (nothing used it).
 
 ## [2026-07-23] schema | New domain `swe` added (user-requested)
+
 Added a `swe` (software-engineering craft) domain to CLAUDE.md's domain list —
 the technical counterpart to `finance`, for craft knowledge not tied to one
 product (patterns, architecture, SOLID, languages, tooling, scalability).
@@ -463,6 +487,7 @@ domain; AI/ML coursework → `masters`; dev-as-content-topic (Absadev) →
 domain" issue.
 
 Seed pages tagged `swe`:
+
 - [[typescript-5-design-patterns]] → `books, swe`.
 - [[system-design-interview]] → `books, swe`.
 - [[system-design-scalability-building-blocks]] → `books, swe`.
@@ -474,6 +499,7 @@ subject is professions/AI generally, dev is just one example) and the Absadev pa
 boundary). `index.md` domain lines updated.
 
 ## [2026-07-23] fix | Applied all 2026-07-23 lint items (user-confirmed "haz todo")
+
 User confirmed applying everything actionable in the report. Done:
 
 - **Item 1 (reciprocal gap):** added the forward link
@@ -481,7 +507,7 @@ User confirmed applying everything actionable in the report. Done:
   Link graph re-checked across all 65 content pages: no orphans, no dangling links.
 - **Item 4a + 5 (new concept):** created [[internal-scorecard]] — silent ego / don't
   seek external recognition, merged with "compete with your past/ideal self, not
-  others." Moved the internal-standard thread *out* of [[growth-vs-fixed-mindset]]
+  others." Moved the internal-standard thread _out_ of [[growth-vs-fixed-mindset]]
   (left a pointer) and cross-linked the five sources ([[atrevete-a-no-gustar]],
   [[haz-cosas-dificiles]], [[el-arte-de-gastar-dinero]],
   [[de-que-hablo-cuando-hablo-de-correr]], [[mindset-la-actitud-del-exito]]).
@@ -503,6 +529,7 @@ User confirmed applying everything actionable in the report. Done:
 Two new concept pages added to `index.md`; retagged domain lines updated there too.
 
 ## [2026-07-23] lint | Full wiki review after the 12-book batch
+
 Report written to `wiki/reports/2026-07-23.md`. Link graph checked across all
 62 content pages: **no orphans, no dangling links** — the batch's cross-linking
 held. Findings: one reciprocal gap to close ([[hazlo-tan-bien-que-no-puedan-ignorarte]]
@@ -528,13 +555,14 @@ the retrospective-integrity rule); **[[typescript-5-design-patterns]] set to `hi
 (technical reference, definitions are the book's own).
 
 **Compressor's-POV note:** across a 12-book batch I compressed toward each
-book's *transferable operating idea and its cross-links to what's already here*,
+book's _transferable operating idea and its cross-links to what's already here_,
 over plot/biography/implementation detail. Called out explicitly on the two most
 compressed sources ([[elon-musk]] — kept the method, dropped the life narrative;
 [[typescript-5-design-patterns]] — kept "when a pattern earns its complexity,"
 dropped code).
 
 New concept pages:
+
 - [[first-principles-and-the-algorithm]] (from [[elon-musk]]) — first principles +
   the 5-step Algorithm; its **delete-before-optimize** ordering is the engineering
   twin of [[esencialismo]] / [[effortless-action-principles]] / the "don't
@@ -542,7 +570,7 @@ New concept pages:
   [[essentialism-less-but-better]] and [[pattern-recognition-professions]].
 - [[career-capital-craftsman-mindset]] (from [[hazlo-tan-bien-que-no-puedan-ignorarte]])
   — don't-follow-passion / career capital; applied directly into
-  [[estrategia-contenido-absadev]] (the channel's positioning *is* career-capital
+  [[estrategia-contenido-absadev]] (the channel's positioning _is_ career-capital
   content) and cross-linked to [[monopoly-vs-competition-zero-to-one]] ("a mission
   needs a market").
 - [[attention-economy-and-pleasure-pain]] — synthesis of [[generacion-dopamina]] +
@@ -550,6 +578,7 @@ New concept pages:
   a recorded teleology-vs-mechanism tension against [[atrevete-a-no-gustar]].
 
 Updates to existing pages (kept links bidirectional):
+
 - [[goal-setting-vs-systems-based-habits]] — [[piense-y-hagase-rico]] added as a
   **third, oldest instance** of the write-and-read-goals-aloud ritual (contested side).
 - [[systems-over-willpower]] — [[minimalismo-digital]]'s seasonal/weekly leisure
@@ -592,10 +621,11 @@ aprender formato nuevo, es cambiarle el tema a uno que ya domina.
 Marcados: regla de captura (celular, sin producción, grabar aunque no se
 publique — Absadev conserva las 4-6 h/semana), ruteo por la regla
 "¿le importaría a una audiencia dev?", y un **riesgo físico**: no entrenar
-de más por conseguir material; si el cuerpo pide bajarle, eso *es* el
+de más por conseguir material; si el cuerpo pide bajarle, eso _es_ el
 episodio.
 
 ## [2026-07-24] update | Absadev batch #2 scheduled — blackicelabs
+
 User reported (screenshot) the second week of Absadev videos already
 scheduled: maestría-recommendation video (Mon 27 jul), then S1E1 + S1E2 of
 "Sobrevivir la chamba gringa" (Wed 29 / Fri 31 jul). Second consecutive
@@ -611,7 +641,7 @@ Creado [[maximo-rendimiento]] (Stulberg & **Magness**, 2017) más dos conceptos:
 [[stress-rest-growth-equation]] (esfuerzo + descanso = crecimiento — dosis,
 retos apenas manejables, bloques 50–90 min, y toda la mitad de recuperación:
 pausas, caminar, meditación, recuperación social, sueño 7–9 h, días libres
-programados *después* del estrés) y [[purpose-as-performance-amplifier]]
+programados _después_ del estrés) y [[purpose-as-performance-amplifier]]
 (propósito autotrascendente como palanca sobre la tolerancia al esfuerzo, el
 procedimiento valores→declaración→señales visuales→reflexión nocturna, y "dar
 es un antídoto contra el agotamiento").
@@ -625,7 +655,7 @@ en ambas páginas y en el índice para que este wiki no lo cuente dos veces.
 Actualizados: [[deep-work]] (le añade duración concreta de bloque + la mitad de
 recuperación; hallazgo del móvil más fuerte que el de Newport),
 [[systems-over-willpower]] (octava fuente — con caveat: su mecanismo de
-"recipiente único" es *ego depletion*, que replicó mal después de 2016;
+"recipiente único" es _ego depletion_, que replicó mal después de 2016;
 registrado como dicho-por-la-fuente, no avalado), [[esencialismo]]
 (minimalista-para-ser-maximalista; lo nuevo es la periodización),
 [[attention-economy-and-pleasure-pain]] ("no nos volvemos adictos a ganar; nos
@@ -647,7 +677,7 @@ antes/después, no una corrección. Sección de resultados en
 [[estrategia-contenido-absadev]].
 
 **El titular: se rompió la sequía de comentarios.** El número que definía todo
-el diagnóstico era *1 comentario / 60 días* en TikTok. Semana 1: **~19
+el diagnóstico era _1 comentario / 60 días_ en TikTok. Semana 1: **~19
 comentarios** entre las dos plataformas (9 en un solo TikTok). Es la primera vez
 que se mueve la etapa de **Activación** del embudo AARRR — y es la única métrica
 que él controla directamente.
@@ -694,6 +724,7 @@ ciclo, no una semana después. Buffer real: ~5 videos contando el S1E2 del 31 ju
 Detalle en [[estrategia-contenido-absadev]].
 
 Lo notable:
+
 - **El video flagship está programado**: "9 años, 0 consistencia" (7 ago) — el
   que se juzgó el más importante del año. Dejó de ser guion y tiene fecha.
 - **La promesa de Swift se re-enmarcó en vez de morir**: vuelve como "Una semana
@@ -715,7 +746,7 @@ A pedido del usuario ("grabamos ahora con todo lo que sabes de mí"). Cuatro
 videos, cada 2 días, en [[estrategia-contenido-absadev]]. Lógica de selección:
 pesar al ganador medido (chamba gringa, 3.4x), **cerrar el hueco de la Serie 4**
 (el motor de comentarios, desbloqueado por los comentarios de la semana 1) y
-probar por fin las dos series que sirven a la meta declarada de *disfrutarlo* y
+probar por fin las dos series que sirven a la meta declarada de _disfrutarlo_ y
 que nunca se habían tocado (8 correr, 6 código por gusto).
 
 11 ago Serie 4 (respondiendo un comentario real de los 9 del TikTok de Swift) ·
@@ -749,7 +780,7 @@ Flutter + Supabase + Riverpod + AutoRoute + Freezed.
 
 **Modelo de producto**: el coach define planes → el atleta se suscribe → el
 sistema confirma pago → **se desbloquea la rutina**. La decisión de diseño
-interesante: el gate no es elegir plan, es *confirmar el pago*; el atleta queda
+interesante: el gate no es elegir plan, es _confirmar el pago_; el atleta queda
 en `pending_confirmation` y no se le cierra la app, se le retiene la rutina del
 coach — justo lo que fue a buscar.
 
@@ -763,7 +794,7 @@ Tensión registrada, no resuelta.
 
 **Uso de contenido** ([[estrategia-contenido-absadev]]): es el activo que le
 faltaba a los pilares de Flutter/comparaciones — hasta ahora alimentados por
-*opinión*, no por una app en producción. Seis ángulos listados. ⚠️ Bloqueante:
+_opinión_, no por una app en producción. Seis ángulos listados. ⚠️ Bloqueante:
 permiso/propiedad sin confirmar (segundo colaborador) — arquitectura y stack son
 contenido normal, **las reglas de negocio y precios no lo son** hasta que él
 confirme. Y nunca mostrar `.env` ni llaves en cámara. No va al batch #4.
@@ -773,7 +804,7 @@ confirme. Y nunca mostrar `.env` ni llaves en cámara. No va al batch #4.
 Pregunta abierta de hoy, cerrada por el usuario:
 
 - **¿Suyo, sociedad o cliente?** **Sociedad.** Creada [[carlos-emilio-blanco]]
-   ("Emilio"), socio 50/50, 19 commits en el repo.
+  ("Emilio"), socio 50/50, 19 commits en el repo.
 
 **El hecho más importante del día: FitExe ya tiene un cliente pagando.** Un
 gimnasio paga **MX$600/mes**, 300 y 300. Sale de la categoría de proyecto
@@ -783,6 +814,7 @@ MX$28.53/mes de YouTube** tras 9 años de contenido — el producto ya es el mej
 negocio de los dos.
 
 Tres cosas que el número expone, anotadas en [[fitexe]]:
+
 - **El modelo documentado y el dinero real no coinciden**: los docs describen
   atletas suscribiéndose a planes de su coach (per-coach, casi B2C); lo que se
   cobra es **un gimnasio con cuota fija mensual** (B2B, una factura). Registrado
@@ -797,7 +829,7 @@ Tres cosas que el número expone, anotadas en [[fitexe]]:
   mayor palanca a revisar antes del #2.
 
 Contenido ([[estrategia-contenido-absadev]]): se desbloquea el ángulo más fuerte
-del canal — *"tenemos un gimnasio pagándonos por nuestra app"*, mitad pikacodes
+del canal — _"tenemos un gimnasio pagándonos por nuestra app"_, mitad pikacodes
 (identidad/journey) sobre algo que casi ningún canal dev puede decir. Restricción
 estrechada: publicar detalle de negocio es **decisión conjunta con Emilio** e
 involucra a un cliente real; la versión segura conserva la historia completa
@@ -815,10 +847,10 @@ subs totales bajaron de 7,861 a 7,850. El SPV cayó de 1.67-1.78 a **0.21**, má
 cerca de la referencia de [[absa-garcia]] (0.11) que de las propias del canal.
 
 **Corrección registrada junto a la lectura del 28-jul** (no encima): el video
-*"El error de los devs latinos al hablar inglés"*, leído entonces como primera
+_"El error de los devs latinos al hablar inglés"_, leído entonces como primera
 evidencia de la apuesta de monopolio por su 3.4x en vistas, cerró su ventana de
 14 días en **732 vistas y 0.00 SPV**. El error no fue el dato sino la métrica:
-se juzgó en *Acquisition*, la etapa que la propia estrategia dice desde el
+se juzgó en _Acquisition_, la etapa que la propia estrategia dice desde el
 21-jul que no es el problema. Los que convirtieron fueron los personales/journey
 (Swift 9.48 SPV, tesis 5.49). Debilita la premisa de selección del batch #4, ya
 grabado — a decidir antes del batch #5.
@@ -828,7 +860,7 @@ grabado — a decidir antes del batch #5.
 riesgo marcado el 22-jul al terminar la maestría. La palanca #1 pasó de "no
 publica" a "publica de más".
 
-Anotado también: *Activation* no consolidó (8 comentarios / 28 días = 0.4 por
+Anotado también: _Activation_ no consolidó (8 comentarios / 28 días = 0.4 por
 video, contra ~19/7d de la semana 1); la corrección #1 del 16-jul sigue sin
 aplicarse (Xiaomi y fútbol en el canal dev, y el de Xiaomi fue el más visto de
 la ventana); y Búsqueda al 33.4% contra Sugeridos+Browse al 8.8%.
@@ -845,28 +877,28 @@ Actualizados [[absadev]] (cuarto snapshot, los tres anteriores intactos) y
 [[estrategia-contenido-absadev]] (embudo cruzado YouTube↔TikTok; la tabla AARRR
 sólo-YouTube de esta misma mañana se conserva tal como se escribió).
 
-**El muro de *Retention* es un muro de YouTube, no del creador.** +11 seguidores
+**El muro de _Retention_ es un muro de YouTube, no del creador.** +11 seguidores
 sobre 6,865 vistas (02–08 ago) = **1.60 por 1.000**, contra **0.21 SPV** en la
 ventana paralela de YouTube: ~7.6×. Misma persona, mismos videos recortados, una
 plataforma sí retiene. ⚠️ Un follow no equivale a una suscripción (menos fricción),
 así que la comparación es de dirección, no de equivalencia — pero YouTube es la
 plataforma casa por una decisión del 16-jul que nunca se re-examinó con datos.
 
-**Corrige la lectura de *Activation* del mismo día.** Esta mañana se anotó "no
+**Corrige la lectura de _Activation_ del mismo día.** Esta mañana se anotó "no
 consolidó" (8 comentarios / 28 d en YouTube). Con TikTok medido: **39 comentarios
 en 30 días**, sostenidos, contra 1 en 60 días de línea base. Ambas son ciertas —
 la etapa se movió y se quedó en TikTok. La Serie 4 (motor de comentarios, agendada
 11 ago) ya sabe de dónde sacar material.
 
 **Segunda medición independiente que no respalda la Serie 1.** Los tres videos de
-*Chamba Gringa* son los de menor alcance en TikTok (553/565/348) contra
+_Chamba Gringa_ son los de menor alcance en TikTok (553/565/348) contra
 6,601–10,072 de café/home-office/gadgets. Convierte en confirmación numérica la
 hipótesis del 28-jul (audiencia de TikTok ≠ audiencia dev). Con la corrección de
 YouTube de esta mañana, la premisa de selección del batch #4 queda debilitada por
 las dos plataformas; se mantiene no reabrir el batch grabado, pero **decidirlo
 antes del #5** pasó de conveniente a necesario.
 
-**Regresión que ninguna lectura anterior detectó:** *Referral* estaba ✅ sano con
+**Regresión que ninguna lectura anterior detectó:** _Referral_ estaba ✅ sano con
 147 shares el 16-jul; ahora **0.69 shares por 1.000 vistas (−87%)**, con **0, 0 y 0
 shares** en los tres Chamba Gringa. En TikTok el share es el vector de distribución.
 La regla del CTA produce comentarios pero no reenvíos: dos mecanismos distintos,
@@ -898,16 +930,16 @@ Creada [[blackicelabs-podcast]]; actualizadas [[absa-garcia]], [[absadev]] e
 
 **Hallazgo principal: había un podcast activo que el wiki no conocía.** 23
 episodios dev entre el **2025-08-21 y el 2026-06-08**. Las páginas sólo tenían
-*Café con Absa* (cerrado por Spotify en 2023), *Absa con Café* (dormido) y
-*Coffee and Code*. Queda abierto si BLACK ICE LABS es *Coffee and Code*
+_Café con Absa_ (cerrado por Spotify en 2023), _Absa con Café_ (dormido) y
+_Coffee and Code_. Queda abierto si BLACK ICE LABS es _Coffee and Code_
 rebautizado o un cuarto show; el export no lo dice y no se infiere.
 
 **Matiza el diagnóstico central de la estrategia.** 2.4 episodios/mes durante 9.5
 meses sin fallar es la **mejor consistencia documentada del usuario**, y ocurrió
 mientras el wiki lo describía como crónicamente inconsistente. La observación
 original era sobre YouTube y ahí sigue en pie; lo que se cae es la generalización
-a la persona. Consecuencia práctica anotada: no repetir *"nunca he sido
-consistente"* como identidad en guiones futuros (ver
+a la persona. Consecuencia práctica anotada: no repetir _"nunca he sido
+consistente"_ como identidad en guiones futuros (ver
 [[four-laws-of-behavior-change]]). El flagship ya publicado no se retira.
 
 **Se detuvo subiendo, no cayendo.** feb 66 / abr 60 / may 62 plays/mes son los
@@ -919,10 +951,10 @@ sobre-extensión — pero ese acuerdo se tomó creyendo que se hablaba de revivi
 de 2023, no de reanudar algo detenido hacía seis semanas.
 
 **Banco de guiones:** 23 episodios sobre los mismos pilares del canal, con datos
-de qué tema jaló. *Flutter vs React Native* es top-6 aquí y fue top-3 en YouTube;
-*monetizar apps Flutter* es #2. **El formato comparación gana en los tres medios
+de qué tema jaló. _Flutter vs React Native_ es top-6 aquí y fue top-3 en YouTube;
+_monetizar apps Flutter_ es #2. **El formato comparación gana en los tres medios
 probados** — la señal más transferible del día. Anotado también que
-*"Yo tenía la ilusión de vivir de YouTube"* (28 abr, 7 plays) es el mismo tema que
+_"Yo tenía la ilusión de vivir de YouTube"_ (28 abr, 7 plays) es el mismo tema que
 el flagship del 7 ago: una comparación medible cuando el video cumpla 14 días.
 
 ⚠️ **Límite registrado, y bloquea una decisión:** el export **no trae duración de
@@ -975,16 +1007,16 @@ que eligió verlo, duración media, % promedio visto, likes/encuestas — **no
 incluyen suscriptores, comentarios ni shares**, que son las tres sobre las que se
 construyó todo el análisis AARRR de este canal. No se cambia de métrica (el
 objetivo declarado es comunidad, no alcance), pero se separa explícitamente
-*métricas de distribución* de *métricas de objetivo*: arreglar Activation no va a
+_métricas de distribución_ de _métricas de objetivo_: arreglar Activation no va a
 destapar el alcance. De lo medido en el canal, el único número que sí es señal
 oficial es la **duración media de 1m 40s / 27.3%**.
 
-**Tres cosas que la doctrina refuerza y una que despeja:** (1) *"no hay cadencia
-mínima… elige por audiencia y bienestar"* es el **tercer apoyo independiente**
+**Tres cosas que la doctrina refuerza y una que despeja:** (1) _"no hay cadencia
+mínima… elige por audiencia y bienestar"_ es el **tercer apoyo independiente**
 —con [[stress-rest-growth-equation]] y la API del 10-ago— para bajar de ~5/semana
 a ~3.5; (2) "No me interesa"/ignorar son señales negativas nombradas, lo que le da
 **mecanismo declarado** a la corrección #1 (matar el contenido fuera de nicho), aún
-sin aplicar desde el 16-jul; (3) *interés en el tema* + *competencia* explican el
+sin aplicar desde el 16-jul; (3) _interés en el tema_ + _competencia_ explican el
 techo de la Serie 1 como **tamaño de mercado, no ejecución** — no se rompe con
 empaquetado, y es la tercera señal en cinco días que no respalda ponderarla en el
 batch #5; (4) los Shorts **no** perjudican al video largo, lo que quita un miedo
@@ -997,7 +1029,7 @@ de serie ("Chamba Gringa #3: Cómo NO alargar la daily") no coinciden con ningun
 búsqueda real. Propuesta que conserva ambos mecanismos: **consulta buscable
 delante, número de serie detrás**. Cero minutos de grabación.
 
-⚠️ Sube la urgencia del **export de Studio**: con el *% que eligió verlo*
+⚠️ Sube la urgencia del **export de Studio**: con el _% que eligió verlo_
 confirmado como señal de ranking, impresiones/CTR es el único dato que separa
 "falla por empaquetado" de "falla por distribución" — abierto desde el 10-ago.
 
@@ -1021,7 +1053,7 @@ techo de alcance de la Serie 1 no se esquiva pasando a formato largo** — el v�
 de 8-12 min planeado enfrenta el mismo pool pequeño.
 
 **La diferencia que más pesa: el grafo de co-visionado.** En largos YouTube nombra
-*"los vídeos que suelen verse seguidos"*, cláusula ausente en Shorts. Es el segundo
+_"los vídeos que suelen verse seguidos"_, cláusula ausente en Shorts. Es el segundo
 mecanismo en dos días detrás de la corrección #1 (matar el contenido fuera de
 nicho), y es peor que el de ayer: no sólo trae público ajeno, **coloca al canal en
 un vecindario de co-visionado** — y eso aplica al catálogo de 898 vídeos ya
@@ -1030,7 +1062,7 @@ plataforma equivocada: la captura del 28-jul de creadores co-vistos en TikTok no
 tiene un solo dev. **Petición de dato nueva y gratis:** Studio → Audiencia →
 "otros vídeos y canales que ve tu público", el análogo directo en YouTube.
 
-**Hipótesis registrada sin adoptar:** el *tiempo dedicado a un canal* es señal en
+**Hipótesis registrada sin adoptar:** el _tiempo dedicado a un canal_ es señal en
 largos y desaparece de la lista de Shorts, lo que sugeriría que los shorts
 construyen afinidad de **tema** y el largo afinidad de **canal** — explicación
 mecánica del SPV 0.21 y del 8.8% de Sugeridos+Browse. Marcada como inferencia
@@ -1070,7 +1102,7 @@ ocurrió solo**.
 **Resuelve por accidente una decisión aplazada.** El batch no incluye Serie 1, y
 la Serie 1 ya acumulaba tres señales independientes en contra (conversión 0.00
 del video de inglés, audiencia no-dev en TikTok, interés-en-el-tema como techo
-declarado por YouTube). La pregunta *"¿reponderar la Serie 1?"* quedó contestada
+declarado por YouTube). La pregunta _"¿reponderar la Serie 1?"_ quedó contestada
 por la audiencia, en la dirección que los datos apuntaban.
 
 **Dos correcciones pendientes se aplican por primera vez a un slate real:** la
@@ -1104,13 +1136,13 @@ Producido el copy (fuera del wiki, según lo acordado); actualizadas
 (corrección sobre Swift).
 
 **Lo que de verdad cambia: la promesa de Swift se declara detenida.** El usuario
-cambió el guion entero del quinto video — *no lo estudió como quería porque
-otras prioridades ganaron* — y decidió decirlo en cámara. Registrado sin
+cambió el guion entero del quinto video — _no lo estudió como quería porque
+otras prioridades ganaron_ — y decidió decirlo en cámara. Registrado sin
 reescribir el pasado: 23-jul se anuncia, 30-jul se incumple la fecha dura,
-9-ago se re-enmarca como *"una semana **con** Swift"*, 18-ago se declara
+9-ago se re-enmarca como _"una semana **con** Swift"_, 18-ago se declara
 detenido. **Es el mismo compromiso fallando tres veces por el mecanismo que el
 wiki ya nombró como el problema #1 del canal** (consistencia, no algoritmo).
-Consecuencia editorial: en [[absadev]], *"quiere aprender Swift"* pasa a leerse
+Consecuencia editorial: en [[absadev]], _"quiere aprender Swift"_ pasa a leerse
 como deseo declarado, no actividad en curso.
 
 ⚠️ **Costo nombrado, no minimizado:** el anuncio de Swift es el video de **mayor
@@ -1118,7 +1150,7 @@ SPV del canal (9.48** contra 0.21 de la ventana de agosto): hay suscriptores que
 llegaron por esa promesa y este video les dice que el arco se detuvo, con
 Retention ya en negativo. Prueba falsable registrada: si supera 0.4
 comentarios/video y no pierde subs por encima de la media, la apuesta de
-honestidad —la misma de *"9 años, 0 consistencia"*— se sostiene; si no, la
+honestidad —la misma de _"9 años, 0 consistencia"_— se sostiene; si no, la
 lección es **no anunciar arcos que no se han empezado**, no "no ser honesto".
 
 ⚠️ **Colisión de calendarios destapada:** este batch **no es el batch #5**, que
@@ -1146,20 +1178,20 @@ Actualizado [[blackicelabs-podcast]] con tabla enriquecida (plays + oyentes
    **5 h 23 min**, media **14:02**, y **104.8 h** como techo absoluto si cada uno
    de los 471 plays fuera escucha completa. Las 39 h equivalen a 37% de escucha.
    Falta un único dato para cerrar el cálculo: **% de escucha real**.
-2. **Corrección de ranking.** *"Works on My Phone"* lideraba con 40 plays, pero
+2. **Corrección de ranking.** _"Works on My Phone"_ lideraba con 40 plays, pero
    tiene sólo **18 oyentes únicos** (ratio 2.22 vs. 1.27 del show): es el más
-   *repetido*, no el más escuchado. Por audiencia real manda **010. La carrera de
+   _repetido_, no el más escuchado. Por audiencia real manda **010. La carrera de
    la rata** (25). La tesis de que el formato comparación rinde **sobrevive**
    (003 y Node vs Python siguen arriba); el episodio citado como #1, no.
    Tabla anterior conservada — era correcta para la métrica que existía.
 3. **Deriva de duración.** Media 2025 **12:55** → 2026 **15:16** (+18%), con
    correlación negativa duración↔oyentes (r = −0.22 global, −0.38 en 2026).
    Marcado como **hipótesis, no hallazgo**: n=23 y confound fuerte con la fecha.
-4. **Correcciones menores.** Total de por vida 469 → **471** (*Claude + Flutter*
+4. **Correcciones menores.** Total de por vida 469 → **471** (_Claude + Flutter_
    subió 20→22, único movimiento en 9 días: confirma que el catálogo sigue frío,
    ahora con dos cortes temporales). Tres fechas aparecen un día antes que en el
-   export del 10-ago (zona horaria, sin efecto en conclusiones); *005* y
-   *IA para automatizar* salieron el mismo día (7 oct 2025).
+   export del 10-ago (zona horaria, sin efecto en conclusiones); _005_ y
+   _IA para automatizar_ salieron el mismo día (7 oct 2025).
 
 Índice actualizado. Sin páginas nuevas: no había entidad ni concepto nuevo que
 justificara una.
@@ -1170,8 +1202,8 @@ Fuente: `raw/books/El cisne negro.md` (~75 highlights de Kindle, densos en las
 partes I–II y casi ausentes en la parte técnica IV). Libro **long-lived**: es
 epistemología, no datos; nada aquí caduca.
 
-**Lente declarada** (regla #2 del CLAUDE.md): se comprimió como *manual de
-higiene epistémica* para un wiki que ya carga mucho material con sabor a
+**Lente declarada** (regla #2 del CLAUDE.md): se comprimió como _manual de
+higiene epistémica_ para un wiki que ya carga mucho material con sabor a
 previsión — tesis de startup, planes financieros y proyecciones de crecimiento
 de canal. Quien buscara el ángulo de trading/gestión de riesgo, o la matemática
 fractal de Mandelbrot, habría conservado otras líneas. Los highlights de
@@ -1207,14 +1239,14 @@ Creadas 4 páginas:
    ([[investment-bucket-strategy]], [[principios-nuevo-orden-mundial]]).
 
 También se añadió a [[second-brain-epistemic-design]] una **confirmación
-independiente**: la tercera propiedad del Cisne Negro (explicabilidad *a
-posteriori*) es literalmente el riesgo #1 de esa página, nombrado desde la
+independiente**: la tercera propiedad del Cisne Negro (explicabilidad _a
+posteriori_) es literalmente el riesgo #1 de esa página, nombrado desde la
 probabilidad y ~19 años antes de que existiera este wiki.
 
 Contradicción interna del propio Taleb marcada en su página: "reunir tantas
 oportunidades de Cisne Negro" (cap. prólogo) contra "tener muchas noticias
 medianamente buenas es preferible a una única noticia fantástica" (cap. 7). La
-reconciliación tipo *barbell* **no está en los highlights** y queda anotada como
+reconciliación tipo _barbell_ **no está en los highlights** y queda anotada como
 inferencia, no como contenido con fuente. Otra laguna explícita: de las tres
 falacias de prever sin índice de error sólo se conserva la primera.
 
@@ -1228,7 +1260,7 @@ porque no sabe de IA). Sin archivo en `raw/`.
 
 **Batch #7 diseñado** — 9 shorts, 14→30 sep en días alternos (el calendario ya
 estaba cubierto hasta el 12 sep por el batch #5 y el batch grabado el 18-ago).
-Mix: 3 de nivel de entrada (Serie 9 nueva, *IA sin jerga*), 3 de identidad/arco
+Mix: 3 de nivel de entrada (Serie 9 nueva, _IA sin jerga_), 3 de identidad/arco
 (medio maratón cumplido, Swift condicional, 3 meses publicando), 2 de utilidad
 dev, 1 de bucle comentario→video. Registradas dos advertencias: la cadencia sube
 a 3.7/semana (decisión explícita del usuario, no descuido) y 9 shorts no caben en
@@ -1239,7 +1271,7 @@ batch del 18-ago (anunciar el hito, no la intención).
 **La decisión de fondo: test acotado, no pivote.** El feedback confirma desde
 fuera lo que el export de TikTok ya decía (motor de alcance no-dev), pero el
 precedente del video de inglés (alcance alto, conversión 0.00) dice que ancho ≠
-comunidad. Se separa explícitamente que *"qué es un modelo de IA"* **no es
+comunidad. Se separa explícitamente que _"qué es un modelo de IA"_ **no es
 off-niche** — cambia la profundidad, no el tema, y el pool de búsqueda es órdenes
 de magnitud mayor. Condición de refutación registrada: si los 3 videos repiten el
 patrón alcance-alto/conversión-baja, la Serie 9 se cierra.
@@ -1251,7 +1283,7 @@ acceso directo al creador; los que no entendieron y scrollearon no dejan rastro
 **Hueco de medición nuevo: la edad.** No hay un solo dato de edad en el
 expediente — el export de TikTok trae género y territorios pero ningún archivo de
 edad, y el snapshot de la API de YouTube tampoco incluyó demografía. La pregunta
-del usuario (*¿aplica a otras edades?*) queda **no respondible con lo que hay**;
+del usuario (_¿aplica a otras edades?_) queda **no respondible con lo que hay**;
 se separa en su lugar que "no-dev" son dos públicos distintos (dev aspirante vs.
 profesional de otro campo) con embudos distintos.
 
@@ -1286,13 +1318,13 @@ después: (1) los clips **reemplazan** el calendario de shorts —el usuario ven
 en 4.3 videos/semana con dos slates colisionando, y apilar sería el patrón de
 sobre-extensión disfrazado de apalancamiento; **refutación: >3.5 videos/semana
 dos semanas seguidas = el plan está fallando aunque suban los números**—; (2) los
-clips se cortan en confesión/opinión, no en tip (*Chamba Gringa* #1/#2/#3:
+clips se cortan en confesión/opinión, no en tip (_Chamba Gringa_ #1/#2/#3:
 0.00 SPV y 0 comentarios los tres); (3) sólo se batchean temas evergreen, porque
 media parrilla histórica del show es de noticia y a 1/mes el episodio #4 saldría
 con material de 4 meses.
 
-**Doctrina nueva, del usuario:** *"YouTube y Spotify para podcast jalan
-diferente"* → **dos títulos por grabación**. Spotify = oyente ya suscrito
+**Doctrina nueva, del usuario:** _"YouTube y Spotify para podcast jalan
+diferente"_ → **dos títulos por grabación**. Spotify = oyente ya suscrito
 hojeando un feed (`0NN. Tema declarativo`, el número ordena); YouTube = frío por
 búsqueda (consulta buscable delante, sin número). Se apoya en dato propio —
 **35.0% del tráfico es Búsqueda contra 9.9% de Sugeridos+Browse** — y extiende la
@@ -1313,7 +1345,7 @@ el techo de atención (0 → 104.8 h).
 ### [2026-08-19] revisión del batch #7 — frontera Absadev / Absa Garcia
 
 El usuario revisó el slate el mismo día: **siete videos aprobados sin cambios**,
-dos descartados (*medio maratón* y *3 meses publicando: los números reales*).
+dos descartados (_medio maratón_ y _3 meses publicando: los números reales_).
 Sustituidos por dos de la Serie 5 (FitExe / el error de mis primeros años) para
 no invertir la ponderación identidad↔utilidad.
 
@@ -1321,7 +1353,7 @@ Lo relevante no son los dos videos: es que **el running se declara territorio de
 [[absa-garcia]], no de [[absadev]]** — primera vez que la frontera entre las dos
 marcas se enuncia como regla y no se decide caso por caso. Registrada la
 discrepancia sin reescribir el pasado: el 29-jul esta misma página programó el
-crossover *a propósito*, y el batch grabado el 18-ago **ya incluye** un video de
+crossover _a propósito_, y el batch grabado el 18-ago **ya incluye** un video de
 medio maratón en Absadev que se publica antes del 12 sep. El criterio cambió
 después de grabar. Ese video es justo el dato que podría reabrir la frontera.
 
@@ -1339,14 +1371,14 @@ en [[absadev]] y sección de contenido nueva en [[daniel]] (que pasa a tener
 también dominio `blackicelabs`). Actualizado `index.md`.
 
 **Por qué vale más que una opinión suelta:** converge con la tabla de SPV del
-10-ago (confesión 9.48 / tesis 5.49 contra 0.00 en los tres *Chamba Gringa*) y
+10-ago (confesión 9.48 / tesis 5.49 contra 0.00 en los tres _Chamba Gringa_) y
 con la condición #2 del podcast del 19-ago, **sin que Daniel haya visto esos
 números**. Evidencia independiente, no eco.
 
 ⚠️ **Registrado el contraejemplo, no barrido:** el video de mayor SPV del canal
-*es* un anuncio de aprendizaje ("voy a aprender Swift", 9.48) — y también es la
+_es_ un anuncio de aprendizaje ("voy a aprender Swift", 9.48) — y también es la
 promesa que se incumplió tres veces. El eje que la medición sí respalda es
-*contar vs. enseñar* y *hecho vivido vs. promesa futura*, no "aprender" como
+_contar vs. enseñar_ y _hecho vivido vs. promesa futura_, no "aprender" como
 tema. Se adopta como regla de guion (la primera frase es algo que le pasó), no
 como veto de temas; ningún slate cambia.
 
@@ -1366,7 +1398,7 @@ fechado en el wiki, más los 4 episodios del podcast reescritos por su apertura
 
 **Lo que entra y no estaba:** el video de la **promesa de Swift incumplida** — la
 deuda más vieja del canal, con suscriptores que llegaron por el short de 9.48 SPV
-y que nunca supieron qué pasó. Y el DM de Instagram sustituye a *Chamba Dev #8*
+y que nunca supieron qué pasó. Y el DM de Instagram sustituye a _Chamba Dev #8_
 como motor de bucle de audiencia, porque la Serie 1 hizo 0.00 SPV y 0 comentarios
 las tres veces.
 
@@ -1388,7 +1420,7 @@ El usuario rechaza 8 de los 9 shorts de la Serie 10 escritos horas antes; salva
 sólo el del segundo cerebro. Error de compresión mío, registrado como tal en
 [[estrategia-contenido-absadev]]: busqué fricción **del creador de contenido**
 (la promesa, la racha, el DM, la tesis) cuando lo que pedía era fricción **del
-dev**. Corrección de vida larga: *lo que me pasa* = lo que me pasa programando.
+dev**. Corrección de vida larga: _lo que me pasa_ = lo que me pasa programando.
 
 **A petición explícita del usuario queda una lista de rechazo pieza por pieza**
 con el motivo de cada caída, como filtro permanente para no repetir el molde.
@@ -1519,7 +1551,7 @@ sesgo que la propia ingesta había flagueado y luego cometido igual.
 Cambios:
 
 - **Nuevo dominio `fitness`** en `CLAUDE.md`, con sus fronteras escritas: el
-  entrenamiento propio va aquí; el contenido *sobre* correr sigue en
+  entrenamiento propio va aquí; el contenido _sobre_ correr sigue en
   `blackicelabs`; el software deportivo para terceros es `fitexe`;
   las ideas de libros sobre esfuerzo y descanso siguen en `books`+`reflections`
   y sólo ganan `fitness` cuando se aplican a datos medidos suyos.
@@ -1551,8 +1583,8 @@ Nuevas: [[composicion-corporal-2026]] y [[objetivos-carrera-2026-2027]]
 **Hallazgo 1 — la báscula esconde el 38% del progreso.** De 101.5 kg / 35.9% a
 95.0 kg / 27.3%: **−10.5 kg de grasa y +4.0 kg de masa magra**, con el peso
 bajando sólo 6.5 kg. Confirma con aritmética lo que él describe
-cualitativamente (*"a cualquier estímulo de pesas o de proteína recupero muy
-fácil la masa muscular"*) y **cambia qué métrica sirve para dirigirlo**: en su
+cualitativamente (_"a cualquier estímulo de pesas o de proteína recupero muy
+fácil la masa muscular"_) y **cambia qué métrica sirve para dirigirlo**: en su
 caso el peso corporal informa mal; el % de grasa y la magra sí.
 
 **Hallazgo 2 — el sub-2h y el sub-4h son el mismo ritmo.** Medio maratón en 2h
@@ -1562,7 +1594,7 @@ Proyección de Riegel desde Dolphy: **≈5h21 en maratón**, brecha de **~82 min
 Traducido a algo accionable: haría falta bajar su 10K de **70:50 a ~52:53**.
 
 **Hallazgo 3 — su fisiología juega contra su objetivo.** Quiere "definido, no
-inflado" *porque* quiere el maratón, y tiene razón; pero lleva ~56 kg de masa
+inflado" _porque_ quiere el maratón, y tiene razón; pero lleva ~56 kg de masa
 muscular, ganó 4 kg de magra en el proceso y admite ganar músculo con
 facilidad. **La contención tendrá que ser deliberada.** Esa decisión es de su
 nutrióloga y su coach — ninguno documentado aún en el wiki.
@@ -1585,8 +1617,8 @@ Y "masa muscular" (~56 kg, báscula) y "masa magra" (69.1 kg, calculada) son
 métricas distintas; quedan anotadas como tales para que nadie las reste entre
 sí más adelante.
 
-⚠️ **Ángulo del compresor, declarado:** se comprimió preguntando *"¿qué
-significa esto para las metas de carrera?"*. Un ángulo de salud pura (riesgo
+⚠️ **Ángulo del compresor, declarado:** se comprimió preguntando _"¿qué
+significa esto para las metas de carrera?"_. Un ángulo de salud pura (riesgo
 metabólico, densidad ósea, suficiencia energética, carga articular a 95 kg
 corriendo 42 km) **no se escribió** — y es terreno de su nutrióloga y su
 médico, no del wiki.
@@ -1605,8 +1637,8 @@ Actualizadas: [[composicion-corporal-2026]],
 
 **Datos nuevos:** el plan alimenticio arrancó el **2026-03-27**; en julio tocó
 **92.7 kg**; metas declaradas: **90 kg en báscula**, maratón el **8-nov-2026**
-(*"lo veo complicado"*) y **Medio Maratón de Guadalajara, 28-feb-2027, en
-2:15** (*"objetivo más real"*).
+(_"lo veo complicado"_) y **Medio Maratón de Guadalajara, 28-feb-2027, en
+2:15** (_"objetivo más real"_).
 
 **Hallazgo 1 — el peso no se frenó, se invirtió.** Con la fecha de inicio el
 proceso se parte en dos: 27-mar→12-jul a **−0.58 kg/semana**, y 12-jul→25-ago a
@@ -1617,15 +1649,15 @@ fecha de la medición del 27.3% y no hay composición del 12-jul.
 **Hallazgo 2 — la hipótesis de las pesas no se sostiene (pero no queda
 refutada).** El usuario propuso que subió por meterle más a las pesas. Los
 datos: jul = 7 sesiones / 3.36 h, igual que abril; **agosto = 2 sesiones /
-0.93 h, el mes más bajo del bloque**. No hubo tal aumento *en volumen de
-sesiones*. ⚠️ Pero Strava no registra series, repeticiones ni carga — las
+0.93 h, el mes más bajo del bloque**. No hubo tal aumento _en volumen de
+sesiones_. ⚠️ Pero Strava no registra series, repeticiones ni carga — las
 variables que producen hipertrofia — ni la proteína. **Sin apoyo, no
 descartada.** Explicación rival que los datos sí respaldan: agosto tuvo **9
 días activos de 25** por la lesión del 19-ago.
 
 **Hallazgo 3 — sus tres metas corporales son incompatibles.** 20% de grasa ·
 90 kg en báscula · no ganar músculo: sólo caben dos. Con la magra de hoy
-(69.1 kg), 90 kg da **23.3%**; 20% da **86.3 kg**; y 20% *y* 90 kg exigen
+(69.1 kg), 90 kg da **23.3%**; 20% da **86.3 kg**; y 20% _y_ 90 kg exigen
 **ganar +2.9 kg de músculo**, justo lo que dijo que no busca ahora. Para correr,
 lo ligero gana: su instinto ("definido, no inflado") apunta a 86, aunque el
 número que dijo fuera 90.
@@ -1642,10 +1674,10 @@ de febrero no puede ser preparación para noviembre. Y para el 8-nov quedan
 **10.7 semanas** desde una tirada máxima histórica de **12.02 km** (el maratón
 son 3.5×) con lesión reciente; una progresión convencional a un primer maratón
 ocupa 16-20. **El sub-4h el 8-nov no está sobre la mesa** (proyección 5h21,
-brecha 82 min); *terminarlo* es otra pregunta, y es de su coach.
+brecha 82 min); _terminarlo_ es otra pregunta, y es de su coach.
 
 ⚠️ **Cautela metodológica declarada:** el "~10 s/km al mes" sale de ritmos
-*medios de entrenamiento* y las metas están en ritmo *de carrera* — magnitudes
+_medios de entrenamiento_ y las metas están en ritmo _de carrera_ — magnitudes
 distintas, y el promedio arrastra los sesgos ya anotados (caminadora→exterior,
 agosto con 9 días activos). Es orden de magnitud, no proyección. Lo robusto es
 la **ordenación** 8.5 < 10 < 12.6, que no depende de esos sesgos.
@@ -1674,7 +1706,7 @@ mañana.** Se dejan registradas, no borradas:
 
 1. **"Peso inicial 101.5 kg"** → eran **100.7 kg**.
 2. **"Ganó 4.0 kg de masa magra"** → **la masa muscular medida BAJÓ 2.0 kg**
-   (56.0 → 54.0). El +4.5 kg era *masa libre de grasa* que yo derivé de
+   (56.0 → 54.0). El +4.5 kg era _masa libre de grasa_ que yo derivé de
    `peso × (1 − %grasa)`; la nutrióloga mide masa muscular con otra ecuación y
    le sale lo contrario. **Presenté una derivación propia con la misma
    confianza que una medición.**
@@ -1694,7 +1726,7 @@ imposible — es la menos fiable de las cuatro y sólo debe leerse como tendenci
 
 **Hallazgo 3 — lleva ~8.6 kg de músculo sobre la referencia.** El Sistema MP
 fija 45.4 kg para su posición (running); él va en 54.0, y arrancó en 56.0. Da
-contexto duro a su *"definido, no inflado"*.
+contexto duro a su _"definido, no inflado"_.
 
 **Hallazgo 4 — la incompatibilidad de metas de esta mañana era demasiado
 tajante.** Asumí masa libre de grasa constante; la serie muestra que sube
@@ -1708,7 +1740,7 @@ que importa: **ambas caen antes del Medio de Guadalajara (2027-02-28)**.
 
 **Discrepancia cerrada:** los 93.5 kg del perfil de Strava eran la medición del
 28-jul. No había contradicción, había un perfil sin actualizar. En cambio los
-"92.7 kg de julio" y el *"bajé 9.2 kg"* del 12-jul **no aparecen en la serie**
+"92.7 kg de julio" y el _"bajé 9.2 kg"_ del 12-jul **no aparecen en la serie**
 (el mínimo medido son 93.5): casi seguro báscula de casa. **La báscula de casa
 y la de la nutrióloga no dan lo mismo.**
 
@@ -1909,8 +1941,8 @@ por persona es **hipótesis mía**; no se declaró qué incluye.
 **Hallazgo 3 — el riesgo mayor es lo que no está en la lista.** Cinco renglones
 para 166 boletos, sin anillos, música, pastel, maquillaje, transporte,
 papelería, civil ni luna de miel — y sin saber si el salón/banquete está dentro
-de la cotización de Ale. La diferencia entre *"252,500 es el costo"* y
-*"252,500 es lo que llevamos contado"* es la diferencia entre un presupuesto y
+de la cotización de Ale. La diferencia entre _"252,500 es el costo"_ y
+_"252,500 es lo que llevamos contado"_ es la diferencia entre un presupuesto y
 una lista de pagos.
 
 **Dos renglones que no cuadraban, resueltos con una sola causa.** Somabela
@@ -1949,8 +1981,8 @@ y el índice.
 **La boda se paga, y con holgura.**
 
 **El hallazgo es metodológico, y es el más importante del día.** Hace unas horas
-este mismo log escribió *"el pendiente de la boda excede la capacidad de
-nómina"*. Era cierto **sobre el flujo** — y completamente engañoso, porque
+este mismo log escribió _"el pendiente de la boda excede la capacidad de
+nómina"_. Era cierto **sobre el flujo** — y completamente engañoso, porque
 faltaba el **stock**. El expediente tenía ingreso y tenía egresos, es decir un
 estado de resultados, y con eso emitió un diagnóstico dramático sobre un caso
 sano. **Un balance no se lee con un estado de resultados.** Queda como regla en
@@ -1997,13 +2029,13 @@ quincena = ≈15,000 al mes**, y **90,000 de los 145,000 en una cuenta que rinde
 [[boda-2026]], [[objetivos-vida-2026-2027]] y el índice.
 
 ⚠️ **Error de compresión del wiki, corregido en minutos.** La primera captura
-recogió *"separando como 7.500 aproximadamente"* **sin "por quincena"**, y el
+recogió _"separando como 7.500 aproximadamente"_ **sin "por quincena"**, y el
 wiki lo leyó como mensual. Publicó tres conclusiones sobre **la mitad de la tasa
 real**: gasto de vida de 36,651, boda con déficit de 2,271 y capacidad de 2027
 de 97,500. **Las tres están sustituidas por las de abajo.** El archivo `raw`
 original **no se editó** —es inmutable— y queda marcado como superado por el de
 corrección. Es el caso más claro del día del riesgo que el `CLAUDE.md` llama
-*el punto de vista del compresor*: la frase era ambigua y el wiki eligió una
+_el punto de vista del compresor_: la frase era ambigua y el wiki eligió una
 lectura sin señalarla.
 
 **Con esta pieza el estado financiero queda completo:** entrada, salidas, stock,
@@ -2059,8 +2091,8 @@ a la baja), **calendario deportivo** (obj. 3, contradicción con feb-2027) y
 **agenda** (13 y 14, dos podcasts sobre 4-6 h/semana).
 
 ⚠️ **Confianza `medium` en la fuente**, a diferencia de los tres ingests de
-dinero anteriores: el propio usuario dijo *"como 7.500 aproximadamente"* y
-*"como 18 pesos diarios"*. Son cifras redondeadas, no lecturas de estado de
+dinero anteriores: el propio usuario dijo _"como 7.500 aproximadamente"_ y
+_"como 18 pesos diarios"_. Son cifras redondeadas, no lecturas de estado de
 cuenta, y **todo lo derivado arriba hereda ese redondeo** — además de la
 ambigüedad de periodicidad que ya costó una corrección.
 
@@ -2075,8 +2107,8 @@ Fuente nueva: `raw/reflections/decisiones-2026-08-25.md`. **Creada**
 [[objetivos-carrera-2026-2027]], [[objetivos-vida-2026-2027]], [[fitexe]] y el
 índice.
 
-**Decisión 1 — el sub-2h pasa a 2027.** *"El medio maratón que sea el objetivo
-del 2027."* **La contradicción que el wiki detectó por la mañana la resuelve él
+**Decisión 1 — el sub-2h pasa a 2027.** _"El medio maratón que sea el objetivo
+del 2027."_ **La contradicción que el wiki detectó por la mañana la resuelve él
 la misma noche**, y por la vía correcta: no bajando la meta, sino poniéndole la
 fecha que la tendencia medida sostiene (~10 s/km al mes → sub-2h a mediados de
 2027). La escalera queda **Atlas 6-sep (calibración) → Medio GDL 28-feb-2027
@@ -2092,7 +2124,7 @@ premisa del propio objetivo.
 **Hallazgo 1 — no hace falta una idea; hace falta una ruta.** [[fitexe]] ya
 cumple **todo** lo que el objetivo 16 pide (side project · publicado en tienda y
 web · genera ingreso) **salvo la cifra**: su mitad son MX$300 de los 13,000. La
-formulación *"desarrollar un side project"* empuja a empezar algo nuevo, que es
+formulación _"desarrollar un side project"_ empuja a empezar algo nuevo, que es
 el movimiento equivocado cuando ya hay un cliente que paga.
 
 **Hallazgo 2 — el problema es el precio, no el volumen ni el producto.** Al ser
@@ -2101,11 +2133,11 @@ mitad sean 13,000. A **MX$600 son 43 gimnasios**; a **MX$2,500 son 11**. Pasar
 de 43 a 11 **no requiere una sola línea de código**. Y hay base para pensar que
 600 está mal puesto: son ~US$32/mes por gestionar un gimnasio entero, y la
 propia página de FitExe ya traía anotado —antes de esta conversación— que
-*"cobrar de menos es el error clásico del SaaS bootstrapped"*.
+_"cobrar de menos es el error clásico del SaaS bootstrapped"_.
 
 **Hallazgo 3 — le faltaba el escalón, y él sabe construirlos.** Hace laddering
-en YouTube (*"10K pero primero 8K"*), en TikTok (*"10K pero primero 5K"*) y en
-el ingreso del canal (*"1,000 pero primero 200"*). **El objetivo 16 es el único
+en YouTube (_"10K pero primero 8K"_), en TikTok (_"10K pero primero 5K"_) y en
+el ingreso del canal (_"1,000 pero primero 200"_). **El objetivo 16 es el único
 que escribió sin escalón intermedio**: saltó de 600 a 13,000. La escalera
 propuesta: validar precio (2,500) → **5 gimnasios = media renta** → 11
 gimnasios = objetivo cumplido.
@@ -2256,7 +2288,7 @@ termina cosas.**
 sostiene tiene **testigo + cadencia que no pone él + fecha que no puede mover**
 (coach y carreras · [[margarita-posada]] y sus citas · la quincena · Emilio y un
 cliente · el 28-nov). Todo lo que abandona **no tiene ninguna de las tres**:
-Swift, el podcast, *Absa con Café*, las ocho series de shorts.
+Swift, el podcast, _Absa con Café_, las ocho series de shorts.
 
 **Hallazgo 3 — la prueba más limpia: el podcast se detuvo en su mejor mes de
 audiencia.** Con los números subiendo, las ganas sobraban. **Se detuvo porque
@@ -2277,7 +2309,7 @@ metas que diseñó después no llevan ninguno de esos mecanismos.
 
 **La regla que faltaba: máximo un objetivo sin estructura activo a la vez.** De
 los 17: **5 con estructura** (boda, carro, medio 2027, grasa, bolsa si se
-automatiza) y **8 a la deriva**. Él **escalona bien** (*"10K pero primero 8K"*) y
+automatiza) y **8 a la deriva**. Él **escalona bien** (_"10K pero primero 8K"_) y
 **multiplica mal** — nunca puso límite de cosas en paralelo.
 
 **Secuencia propuesta:** cero objetivos nuevos hasta el 28-nov (los cinco
@@ -2285,7 +2317,7 @@ estructurados corren solos); el único movimiento activo es **abrir la
 conversación del ascenso en [[slalom]]**, que es la meta de mayor retorno y sólo
 necesita testigo. Primer espacio libre en diciembre. 2027, de uno en uno:
 canal con testigo ([[daniel]]) → objetivo 15 con definición de "hecho" →
-podcast con el batch grabado por delante. **Objetivo 13 (*Absa con Café*) no
+podcast con el batch grabado por delante. **Objetivo 13 (_Absa con Café_) no
 entra** hasta que el 14 lleve tres meses cumpliéndose.
 
 **Cuatro acciones de esta semana que no quitan tiempo a nada:** decirle a
@@ -2303,15 +2335,15 @@ es síntesis, no ingest.
 
 **Respuesta: el #4 — `027. El side project que por fin cobra — con Emilio`.**
 
-**Cambia el criterio del 19-ago.** Aquella sección decía *"los dos solos se
-graban ya; los dos con invitado dependen de agenda"*. **Siete días después
+**Cambia el criterio del 19-ago.** Aquella sección decía _"los dos solos se
+graban ya; los dos con invitado dependen de agenda"_. **Siete días después
 ninguno de los dos solos está grabado** y el show sigue sin publicar desde
 junio. Es [[patron-de-terminacion]] confirmándose en tiempo real: **lo que sólo
 depende de él se aplaza; lo que involucra a otra persona ocurre.** El criterio
 deja de ser "cuál es más fácil" y pasa a ser **"cuál trae estructura"** — y el
 #4 la trae de fábrica (invitado ⇒ fecha agendada ⇒ testigo).
 
-**Su material mejoró en 24 horas.** El 19-ago era *"FitExe cobra 600"*; hoy hay
+**Su material mejoró en 24 horas.** El 19-ago era _"FitExe cobra 600"_; hoy hay
 un episodio de aritmética real (43 gimnasios a 600 vs. 11 a 2,500; ~US$32/mes
 por gestionar un gimnasio; el 50/50) y **una confesión que sostiene el
 episodio: cobramos de menos y tardamos en darnos cuenta**. Eso además resuelve
@@ -2319,8 +2351,8 @@ la advertencia del 20-ago de que la apertura del #4 era **plantilla, no
 anécdota**.
 
 ⚠️ **Conflicto nuevo, no detectado hasta hoy.** El título de YouTube del #4
-promete *"cuánto y cómo"*, y [[fitexe]] tiene escrito desde el 2026-07-29 que
-el default seguro es *"ya tenemos un cliente que paga"* **sin revelar monto ni
+promete _"cuánto y cómo"_, y [[fitexe]] tiene escrito desde el 2026-07-29 que
+el default seguro es _"ya tenemos un cliente que paga"_ **sin revelar monto ni
 cliente**, con visto bueno de [[carlos-emilio-blanco]] para cualquier cifra.
 **El título promete justo lo que la regla pide no dar.** Tres salidas
 registradas, en orden: contar la lección sin la cifra · rangos · cifra exacta
@@ -2349,18 +2381,18 @@ como condición de que algo se termine.
 
 **Forma del guion:** 8-10 min · cold open por incidente **sin intro ni música**
 (regla del 20-ago) · 4 bloques · **8 cortes de clip marcados en confesión, no en
-tip** · un solo CTA, apuntado al cuello de botella medido (*Activation*).
+tip** · un solo CTA, apuntado al cuello de botella medido (_Activation_).
 
 **Cuatro libros, deliberadamente no más** —el catálogo creció +18% mientras la
 audiencia se encogía—: [[hazlo-tan-bien-que-no-puedan-ignorarte]] (capital de
-carrera: *nadie paga por una idea, pagan por algo que ya funciona*),
+carrera: _nadie paga por una idea, pagan por algo que ya funciona_),
 [[the-saas-playbook]] **en el corazón** (cobrar de menos como error clásico del
-bootstrapped), [[de-cero-a-uno]] (nicho estrecho: *no le vendimos al mercado
-fitness, le vendimos a un gimnasio*) y [[sin-esfuerzo]] (contra la mitología del
-startup: *lo chiquito no siempre es la etapa previa a lo grande*).
+bootstrapped), [[de-cero-a-uno]] (nicho estrecho: _no le vendimos al mercado
+fitness, le vendimos a un gimnasio_) y [[sin-esfuerzo]] (contra la mitología del
+startup: _lo chiquito no siempre es la etapa previa a lo grande_).
 
-**Callback que sostiene el bloque 1:** el episodio 021 fue *"5 ideas de side
-projects para pagar la renta"* — **y ninguna de las cinco era ésta**. Es el
+**Callback que sostiene el bloque 1:** el episodio 021 fue _"5 ideas de side
+projects para pagar la renta"_ — **y ninguna de las cinco era ésta**. Es el
 contraste que [[devtalles]] no puede replicar: allá el equivalente es
 hipotético, aquí cobra.
 
@@ -2371,8 +2403,8 @@ bueno explícito para cifras. Se mantiene además el argumento de negocio:
 publicar el precio actual antes de subirlo complica subirlo.
 
 **El bloque 4 es la parte que no es contenido:** tres preguntas a Emilio, la
-tercera es *"¿subimos el precio con el que ya tenemos, o lo dejamos y buscamos
-más?"* — **la conversación de socios que el wiki venía recomendando desde ayer,
+tercera es _"¿subimos el precio con el que ya tenemos, o lo dejamos y buscamos
+más?"_ — **la conversación de socios que el wiki venía recomendando desde ayer,
 grabada en vivo.** Con instrucción explícita de **no ensayarla**.
 
 **Cinco huecos marcados para que él los rellene** (cuál apertura es verdad, cómo
@@ -2395,11 +2427,11 @@ Horas después de confirmar a Emilio, el usuario decide grabar sin invitado.
    alguien, más fecha de publicación.** Sin eso, éste sería el cuarto documento
    excelente de la semana que no se convierte en episodio.
 2. **Este episodio ya no adquiere público.** El plan del 19-ago lo dice con
-   dato: *"el podcast solo no adquiere público — sólo recircula el que ya
-   existe; el invitado es la única pieza que trae audiencia nueva."*
+   dato: _"el podcast solo no adquiere público — sólo recircula el que ya
+   existe; el invitado es la única pieza que trae audiencia nueva."_
 
 **Y una ventaja real que compensa parte: la confesión es más limpia solo.** Con
-el socio delante no se puede decir *"nos equivocamos con el precio"* sin
+el socio delante no se puede decir _"nos equivocamos con el precio"_ sin
 implicarlo en vivo. **El episodio gana en honestidad lo que pierde en alcance.**
 
 **El cambio que salva el guion: pasa de pasado a presente.** El bloque 4 dejaba
@@ -2409,22 +2441,22 @@ buscar más) planteadas en voz alta **y dejadas abiertas**. Un episodio solo se
 sostiene peor contando algo terminado y mucho mejor contando algo sin resolver.
 
 **La frase que ahora es el episodio**, y que un episodio con invitado no habría
-podido decir sin incomodar a nadie: *"sé cuál es la respuesta de los libros
+podido decir sin incomodar a nadie: _"sé cuál es la respuesta de los libros
 —subir el precio, siempre subir el precio— y aun así no lo he hecho, porque el
 que paga no es un caso de estudio: es un señor con un gimnasio que confió en
-nosotros cuando la app estaba peor que hoy."*
+nosotros cuando la app estaba peor que hoy."_
 
 **El cabo suelto se vuelve deliberado:** cierra anunciando que se lo preguntará
 a Emilio y que **ese** episodio se graba juntos — con lo que el 027-bis (el que
 sí trae audiencia nueva) queda con razón de existir, y el CTA deja de ser
 decorativo: pide ayuda con una decisión real, que es justo lo que ataca el
-cuello de botella medido (*Activation*).
+cuello de botella medido (_Activation_).
 
-**Cambios menores:** cae el *"— con Emilio"* del título de Spotify; se propone
-título nuevo de YouTube con la consulta buscable delante (*"cuánto cobrar por un
-side project"*), conforme a la corrección del 14-ago y al 35.0% de tráfico de
-Búsqueda; entra [[el-cisne-negro]] en una sola frase (*"con una muestra de uno
-no se sabe si acertamos o tuvimos suerte"*), aprovechando que el wiki ya tenía
+**Cambios menores:** cae el _"— con Emilio"_ del título de Spotify; se propone
+título nuevo de YouTube con la consulta buscable delante (_"cuánto cobrar por un
+side project"_), conforme a la corrección del 14-ago y al 35.0% de tráfico de
+Búsqueda; entra [[el-cisne-negro]] en una sola frase (_"con una muestra de uno
+no se sabe si acertamos o tuvimos suerte"_), aprovechando que el wiki ya tenía
 registrada su contradicción frontal con [[de-cero-a-uno]].
 
 🚫 **La cifra queda fuera, y se cierra esa decisión.** El visto bueno de Emilio
@@ -2445,14 +2477,14 @@ hacer**. Regla candidata: **para lo que no tiene testigo, la estructura
 sustituta es la inmediatez.**
 
 **Hallazgo 1 — sus mejores frases son las que NO estaban en el guion.** Varias
-líneas escritas salieron casi textuales (el cierre del precio, *"menos de 50
-dólares al mes"*, *"y el producto es exactamente el mismo"*, el CTA entero),
-pero las cuatro frases más fuertes son improvisadas: *"son tres cafés de 303 que
-me he tomado para hacer este proyecto"*, *"la fatídica rutina por WhatsApp, y es
-algo que a mí me caga"*, *"ellos iban a ser nuestros conejillos de indias"* y —la
-mejor— *"de 2022 a 2026, **un Mundial después**, aquí estamos sacándolo y
-facturando"*. **Lección durable: el guion debe traer estructura y cifras, no
-frases de diálogo.** Él mismo dice en el 12:21 que *"me fui con el guion"*.
+líneas escritas salieron casi textuales (el cierre del precio, _"menos de 50
+dólares al mes"_, _"y el producto es exactamente el mismo"_, el CTA entero),
+pero las cuatro frases más fuertes son improvisadas: _"son tres cafés de 303 que
+me he tomado para hacer este proyecto"_, _"la fatídica rutina por WhatsApp, y es
+algo que a mí me caga"_, _"ellos iban a ser nuestros conejillos de indias"_ y —la
+mejor— _"de 2022 a 2026, **un Mundial después**, aquí estamos sacándolo y
+facturando"_. **Lección durable: el guion debe traer estructura y cifras, no
+frases de diálogo.** Él mismo dice en el 12:21 que _"me fui con el guion"_.
 
 **Hallazgo 2 — la prueba de duración queda contaminada.** Objetivo 8-10 min,
 real **13:46**: entre 38% y 72% por encima, dentro del rango del catálogo viejo.
@@ -2466,8 +2498,8 @@ hormiga), lo que **cambia la descripción de producto que [[fitexe]] tiene
 escrita**; y el diseño hecho con IA (Google Stitch, Claude) por falta de
 presupuesto.
 
-⚠️ **Dos avisos.** (1) En el 2:29 identifica al cliente como *"un CrossFit aquí
-en Guadalajara"* — categoría + ciudad no es el nombre, pero acota mucho contra
+⚠️ **Dos avisos.** (1) En el 2:29 identifica al cliente como _"un CrossFit aquí
+en Guadalajara"_ — categoría + ciudad no es el nombre, pero acota mucho contra
 la regla de [[fitexe]] de no identificar al gimnasio; evitable en los clips. (2)
 Sus cifras en cámara fueron **30/15/10 gimnasios**, no las 43/11 de
 [[ruta-a-13k-side-project]]; no se corrige el episodio, se anota que la
@@ -2488,12 +2520,13 @@ cuarta parte. No se toca la lista de rechazo; se escribe la condición para
 renegociarla (tres pares con denominador, por 1.000 vistas).
 
 ## [2026-09-02] query | ¿Podcast comparando tecnologías/IAs? — blackicelabs
+
 Usuario preguntó por un episodio de podcast comparando tecnologías/IAs.
 Verificado acceso a YouTube Analytics API (`yt_report.py`, ventana
 2026-08-03 → 2026-08-30) — corrido con éxito, snapshot añadido a
 [[absadev]]. Hallazgo citado: en el catálogo del podcast, las comparaciones
-de IA-como-noticia (*Copilot vs Gemini*) son el peor episodio por oyentes
-únicos (6), mientras que comparaciones evergreen (*Node vs Python*) están en
+de IA-como-noticia (_Copilot vs Gemini_) son el peor episodio por oyentes
+únicos (6), mientras que comparaciones evergreen (_Node vs Python_) están en
 el top-4. El slate aprobado del podcast (4 episodios, 19/20-ago) no incluye
 un tema de este tipo; se registró como candidato de pool, no como slate.
 Se destaca "Python vs Node.js: cuál aprender primero en 2026" (short
@@ -2501,6 +2534,7 @@ publicado 18-ago), primer dato directo en YouTube sobre el formato, aún sin
 ventana de 14 días cumplida.
 
 ## [2026-09-02] query | Usuario recorta el slate del podcast a 1 episodio — blackicelabs
+
 Presentado el slate de 4 episodios (rediseño 20-ago), el usuario dice que
 solo le gustó el #1 ("La carrera de la rata del programador moderno" /
 "Burnout de programador: por qué subir de sueldo no lo arregla").
@@ -2512,6 +2546,7 @@ episodio a episodio rompa la lógica de "batch de 4" pensada para sostener
 1/mes sin depender del ánimo del día.
 
 ## [2026-09-02] query | OpenSpec en app_fitexe, ¿video? — fitexe, swe, blackicelabs
+
 Usuario pregunta si vale la pena un video sobre OpenSpec (spec-driven dev con
 Claude), que empezó a usar en app_fitexe. Verificado directo en el repo:
 `openspec/config.yaml` y 6 skills instaladas, pero `openspec/specs/` y
@@ -2523,6 +2558,7 @@ concreto) que la regla del canal exige, en vez de grabar la herramienta sin
 caso propio.
 
 ## [2026-09-07] ingest | CSV 9x16 del episodio 024 grabado — blackicelabs
+
 Usuario pega el CSV de subtítulos con timecode (9x16, capa 1) del episodio ya
 grabado "La carrera de la rata del programador moderno" y pide 7 clips.
 Confirmado contra `raw/blackicelabs/episodio-024-carrera-de-la-rata-transcript-2026-09-04.md`:
@@ -2536,6 +2572,7 @@ Duración real (16:24) anotada como fuera del rango de prueba 8-10 min.
 Actualizado `wiki/index.md`.
 
 ## [2026-09-07] query | Objetivo TikTok: controversia y comentarios — blackicelabs
+
 Usuario aclara que el lote de 7 clips del episodio 024 va a TikTok con
 objetivo explícito de controversia, comentarios e interacción. Revisado
 [[episodio-024-carrera-de-la-rata]] contra el dato ya existente: consistente
@@ -2551,6 +2588,7 @@ confrontativo convierta mejor que la opinión sin filo — es extrapolación, no
 hallazgo, y el riesgo de comentarios hostiles sin conversión queda sin medir.
 
 ## [2026-09-07] query | Captions generados para los 7 clips (TikTok/IG/YouTube) — blackicelabs
+
 Generados captions completos para las 3 plataformas de los 7 clips de
 [[episodio-024-carrera-de-la-rata]], cada uno con su pregunta-CTA y (en
 Instagram) CTA de share explícito, siguiendo la doctrina de dos-CTA del
@@ -2561,6 +2599,7 @@ el más discutible) en vez de seguir el orden del episodio, para probar antes
 la hipótesis de controversia sin dato propio todavía.
 
 ## [2026-09-07] query | Los 7 clips ya se programaron: 24-sep a 6-oct — blackicelabs
+
 Usuario reporta que los 7 clips de [[episodio-024-carrera-de-la-rata]] ya
 quedaron programados en TikTok, Instagram y YouTube, del 24-sep al 6-oct.
 Contraste con lo escrito horas antes en la misma página: el plan proponía
@@ -2575,6 +2614,7 @@ cadencia y no por el contenido. Actualizada [[episodio-024-carrera-de-la-rata]]
 (sección Programación, sin borrar el plan original) y `wiki/index.md`.
 
 ## [2026-09-07] ingest | 5 reels de Absadev grabados 2026-09-04 — blackicelabs
+
 Usuario pide captions (TikTok/IG/YouTube) para 5 reels ya editados y pega los
 5 CSV con transcripción. Guardados en
 `raw/blackicelabs/absadev-reels-2026-09-04-*.csv`. Contenido: automatizaciones
@@ -2590,6 +2630,7 @@ resumen del batch a [[estrategia-contenido-absadev]]. Generados 15 captions
 Actualizados `wiki/index.md`, [[fitexe]] y `wiki/log.md`.
 
 ## [2026-09-07] ingest | Traspaso de accesos de Sistema MP — freelance, swe
+
 Fuente archivada en `raw/freelance/sistema-mp-traspaso-2026-09-07.md`: el
 usuario le pidió a [[margarita-posada]] iniciar el traspaso de accesos de su
 app **Sistema MP** desde un programador anterior (Víctor), y este respondió
@@ -2620,6 +2661,7 @@ credenciales en cuanto el traspaso concluya.
 Actualizados: `wiki/index.md`, [[margarita-posada]], [[segunda-app-candidatas]].
 
 ## [2026-09-07] update | Sistema MP: entra como freelance por hora — freelance, swe
+
 Cerrado el punto abierto en [[sistema-mp-app]] y [[segunda-app-candidatas]]:
 el usuario confirmó que entra al proyecto de Margarita **como freelance por
 hora**, no como socio ni dueño de una reescritura. Consecuencia registrada en
@@ -2629,6 +2671,7 @@ ambas páginas: **esto no es la candidata 2 y no cuenta para el objetivo 16**
 suyo) sigue sin construirse. Actualizado `wiki/index.md`.
 
 ## [2026-09-08] update | Resultados de dos TikToks (Open Spec, "mi trabajo ideal") — blackicelabs, fitexe
+
 El usuario reporta en conversación (sin export de plataforma, cifras
 aproximadas) los resultados de dos TikToks: el de **Open Spec en FitExe**
 (grabado 04-sep) hizo 2,000+ vistas, 8+ seguidores nuevos y "muchos
@@ -2640,6 +2683,7 @@ Actualizadas: [[absadev]], [[estrategia-contenido-absadev]], [[fitexe]],
 `wiki/index.md`.
 
 ## [2026-09-08] ingest | Journal personal — reflections, finance, fitness, blackicelabs
+
 Journal traído por el usuario a la conversación, guardado en
 `raw/reflections/journal-2026-09-08.md`. Toca seis hilos distintos:
 
@@ -2669,6 +2713,7 @@ Actualizadas: [[margarita-posada]], [[boda-2026]],
 [[sofi]]. Actualizado `wiki/index.md`.
 
 ## [2026-09-09] update | Corrección de nombre: Williams, no Víctor — freelance, swe
+
 El usuario aclaró que el programador saliente de Sistema MP se llama
 **Williams**, no Víctor — es quien envió el PDF de accesos y con quien se
 coordina el traspaso. "Víctor" era el nombre que el propio usuario escribió
@@ -2678,15 +2723,16 @@ de contaminación retrospectiva — queda abierto si Víctor es alguien distinto
 o un error de tecleo del primer mensaje.
 
 ## [2026-09-09] update | Resumen automático de TikTok — blackicelabs
+
 El usuario pegó el resumen generado por el "asistente" de TikTok (mismo tipo
 de fuente que el del 10-ago: sin fecha de ventana visible). Cifras de canal
 (+139.9% vistas, +53% tasa de likes, −54.5% tasa de comentarios, +2407%
 seguidores netos —solo porcentajes—, 30 videos vs. 14 antes) y tres videos con
 cifras reales. Dos de ellos **cierran huecos de medición abiertos desde
-agosto**: el ep. 7 de batch #5 (*"¿Qué habilidades…?"*, 18,267 vistas, 1,171
-likes) es el primer resultado real de ese batch; *"El trabajo que no
-quería"* (10,315 vistas, 24 comentarios) es el primer resultado del batch
-grabado 18-ago. El tercero (*"¿Qué significa GM?"*) confirma que el video
+agosto**: el ep. 7 de batch #5 (_"¿Qué habilidades…?"_, 18,267 vistas, 1,171
+likes) es el primer resultado real de ese batch; _"El trabajo que no
+quería"_ (10,315 vistas, 24 comentarios) es el primer resultado del batch
+grabado 18-ago. El tercero (_"¿Qué significa GM?"_) confirma que el video
 cripto de 2023 sigue acumulando vistas de catálogo. Ambos resultados nuevos
 refuerzan el patrón identidad > utilidad ya documentado. La recomendación
 final del texto (creadores de referencia genéricos) se descarta como filler
@@ -2694,6 +2740,7 @@ de plantilla, no como lectura del canal. Actualizadas: [[absadev]],
 [[estrategia-contenido-absadev]], `wiki/index.md`.
 
 ## [2026-09-09] update | Propuesta de línea de contenido — "patrones agénticos con Claude" en Flutter — blackicelabs, fitexe, swe
+
 El usuario propone hacer una línea de videos sobre patrones agénticos de IA
 con Claude para trabajar en apps, desde su lugar como dev de Flutter. No es
 un ángulo nuevo: encaja en las Series 2 y 7 de [[estrategia-contenido-absadev]]
@@ -2708,6 +2755,7 @@ por ahora es n=1. Actualizadas: [[fitexe]], [[estrategia-contenido-absadev]],
 `wiki/index.md`.
 
 ## [2026-09-09] ingest | Séptimo snapshot de YouTube vía skills/youtube-analytics (wa-agent) — blackicelabs
+
 Corrido de `yt_report.py` (ventana 2026-08-10 → 2026-09-06, 28 días) pedido
 para verificar cinco puntos que la página ya sostenía sobre cómo revertir la
 tendencia del canal. Se confirmó que no hay export de Studio en `raw/`: el
@@ -2725,6 +2773,7 @@ identidad>comparación con datos nuevos de YouTube. Actualizadas: [[absadev]]
 lectura del embudo), `wiki/index.md`.
 
 ## [2026-09-09] update | Batch propuesto (no grabado) — 7 shorts + 1 podcast de "patrones agénticos" — blackicelabs, fitexe
+
 El usuario pidió el contenido de 7 videos y un episodio de podcast sobre el
 ángulo de patrones agénticos con Claude en FitExe. Se diseñaron los 7 títulos
 (specs antes que código, la corrección de arquitectura del 04-sep, cómo
@@ -2741,6 +2790,7 @@ medido, el de OpenSpec). Actualizadas: [[estrategia-contenido-absadev]],
 `wiki/index.md`.
 
 ## [2026-09-09] ingest | Primer export de Studio con impresiones/CTR — blackicelabs
+
 El usuario bajó y pegó el primer export nativo de YouTube Studio con las
 columnas de impresiones y CTR por video, guardado en
 `raw/blackicelabs/absadev-youtube-studio-2026-09-09/`. Corrido con
@@ -2757,6 +2807,7 @@ los 28 días exactos para una lectura precisa. Actualizadas: [[absadev]]
 (sección de empaquetado del séptimo snapshot), `wiki/index.md`.
 
 ## [2026-09-09] ingest | Export de Studio filtrado a 28 días — cierra el hueco de empaquetado — blackicelabs
+
 El usuario volvió a exportar Studio, esta vez filtrado a la ventana exacta
 12-ago → 08-sep, guardado en
 `raw/blackicelabs/absadev-youtube-studio-2026-09-09-28d/`. CTR de canal:
@@ -2774,6 +2825,7 @@ Actualizadas: [[absadev]] (sección de empaquetado reescrita con el dato
 exacto, fuente añadida), `wiki/index.md`.
 
 ## [2026-09-10] ingest | Episodio 269 de DevTalles — "Patrones de diseño agénticos" — swe, blackicelabs, fitexe
+
 El usuario pegó una transcripción con timestamps del episodio 269 de
 [[devtalles]], guardada en
 `raw/blackicelabs/devtalles-269-patrones-agenticos-2026-09-10.md`, como
@@ -2795,6 +2847,7 @@ terminología real. Actualizadas: [[devtalles]], [[fitexe]],
 [[patrones-diseno-agenticos]].
 
 ## [2026-09-10] update | Corrección de atribución — no citar DevTalles, el origen es un curso en Slalom — blackicelabs, swe, freelance
+
 El usuario pidió explícitamente que el episodio de podcast sobre patrones
 agénticos **no mencione a DevTalles** en cámara: quiere el contenido de su
 propia autoría. El origen real de haber aprendido esto es **un curso que
@@ -2808,6 +2861,7 @@ referencia. Actualizadas: [[devtalles]], [[slalom]],
 [[estrategia-contenido-absadev]], `wiki/index.md`.
 
 ## [2026-09-17] ingest | Catálogo YouTube absa.garcia post-poda — blackicelabs
+
 El usuario pegó el listado de "Contenido del canal" de YouTube Studio y
 declaró haber borrado videos. El catálogo pasó de ~498 a ~141 videos
 (paginador: "1–50 de unas 141"); solo se capturaron ~90 filas antes de que
@@ -2820,6 +2874,7 @@ que siguen generando ingresos"), no por tema. Guardado el export en
 [[absa-garcia]], `wiki/index.md`.
 
 ## [2026-09-17] ingest | Nuevo posicionamiento de relanzamiento — blackicelabs
+
 El usuario dio la bio/banner con la que relanza el canal absa.garcia:
 minimalismo, felicidad, productividad, la vida, running, angustia
 existencial, comer, y darle vueltas a todo. Amplía el rumbo running/vida
@@ -2828,6 +2883,7 @@ del 2026-07-22 con temas nuevos (minimalismo conecta con
 registrados). Sin datos de desempeño todavía. Actualizada: [[absa-garcia]].
 
 ## [2026-09-21] ingest | Ensayo de Joel Spolsky ("Things You Should Never Do") — blackicelabs
+
 El usuario pegó un resumen del ensayo clásico de Spolsky sobre por qué
 reescribir código desde cero es casi siempre el error estratégico más
 caro (caso Netscape 6.0, Borland, Word/"Pyramid"). Se creó la página de
@@ -2846,6 +2902,7 @@ Actualizadas: [[estrategia-contenido-absadev]], [[sistema-mp-app]],
 `wiki/index.md`.
 
 ## [2026-09-22] ingest | Serie 11 reescrita con Gemini — blackicelabs
+
 El usuario generó una segunda versión de los 6 guiones con Gemini
 (formato TikTok con timing por beat, gancho en los primeros 3s, B-roll
 marcado, CTA de fricción) y la prefirió sobre la v1 escrita el día
@@ -2861,6 +2918,7 @@ grabar — y dos cifras retóricas (el "triple" de esfuerzo de lectura en
 no citables. Actualizada: [[estrategia-contenido-absadev]].
 
 ## [2026-09-22] query | Guiones v2 formateados para Obsidian, video por video — blackicelabs
+
 El usuario pidió que los 6 guiones quedaran "bonitos" y navegables como
 vault de Obsidian, cada video en su propia nota. Se creó
 [[serie11-nunca-reescribas-desde-cero]] como índice de la serie más 6
@@ -2874,6 +2932,7 @@ Actualizadas: [[nunca-reescribas-desde-cero]], [[sistema-mp-app]],
 `wiki/index.md`.
 
 ## [2026-09-28] ingest | Episodio 026 — Mi flujo freelance con Claude (transcript 9x16) — blackicelabs, freelance, swe
+
 Transcript guardado en
 `raw/blackicelabs/episodio-026-flujo-freelance-claude-transcript-2026-09-28.md`.
 Creada [[episodio-026-flujo-freelance-claude]] con el paquete de
@@ -2885,6 +2944,7 @@ la duración sale del rango 8-10 min por tercera vez seguida. Actualizada
 usuario (+32 en 40 días desde 471, sin desglose).
 
 ## [2026-09-28] query | 7 clips del episodio 026 — blackicelabs, freelance
+
 Criterio nuevo pedido por el usuario: clips que dejen algo aprendido o
 generen polémica, no solo confesión (criterio del 024). Añadidos a
 [[episodio-026-flujo-freelance-claude]] con timestamps sobre el
@@ -2894,6 +2954,7 @@ planta), y se propone no publicar antes del 7-oct para no traslapar el
 lote del 024.
 
 ## [2026-09-28] query | Captions, títulos y tags de los 7 clips del 026 — blackicelabs
+
 Añadidos a [[episodio-026-flujo-freelance-claude]]: título de Short,
 caption con CTA de comentario y línea fija de redirección al episodio
 completo (YouTube "Video relacionado" + link en perfil), tags base y
@@ -2903,12 +2964,14 @@ medible, Shorts→largo es la conversión más débil medida, cero datos de
 monetización.
 
 ## [2026-09-28] query | Captions por plataforma de los 7 clips del 026 — blackicelabs
+
 21 captions (YouTube Shorts, TikTok, Instagram) añadidos a
 [[episodio-026-flujo-freelance-claude]]. YouTube apunta al Video
 relacionado y al comentario fijado con Spotify; TikTok e Instagram a
 "link en perfil/bio". Instagram lleva además un CTA de guardar/compartir.
 
 ## [2026-09-28] query | Miniaturas verticales de los 7 clips del 026 — blackicelabs
+
 14 PNG 1080×1920 (7 con fondo + 7 transparentes para montar sobre un
 frame del video) generados con HTML + Chrome headless, guardados fuera
 del repo en ~/Downloads/black-ice-labs-026-miniaturas/. Tabla de textos
@@ -2916,6 +2979,7 @@ y nota de "paleta no oficial" añadidas a
 [[episodio-026-flujo-freelance-claude]].
 
 ## [2026-10-05] create | Episodio 028 — Patrones agénticos (guion) — blackicelabs
+
 Guion nuevo en [[episodio-028-patrones-agenticos]] (solo, 12-15 min,
 tema y duración elegidos por el usuario). Es la pieza de podcast del batch del
 09-sep, reescrita sobre [[patrones-diseno-agenticos]] y [[fitexe]]; se
@@ -2923,12 +2987,14 @@ diferencia del 026 (flujo vs. mecanismo). Enlace añadido desde la página de
 patrones. Huecos `[RELLENAR]` para que el usuario complete con datos reales.
 
 ## [2026-10-05] ingest | Absa con Café — lista de episodios — blackicelabs
+
 Fuente nueva `raw/blackicelabs/absa-con-cafe-episodios-2026-10-05.md` (dashboard
 pegado por el usuario). Añadida la tabla de 4 episodios y su lectura (cadencia de
 ~3 meses y luego un hueco de 403 días, 295 días dormido, el 001 con el 42% de los plays) a la sección
-de *Absa con Café* en [[absa-garcia]]. Índice actualizado. No contradice nada previo.
+de _Absa con Café_ en [[absa-garcia]]. Índice actualizado. No contradice nada previo.
 
 ## [2026-10-05] create | Absa con Café regresa + guion del 005 — blackicelabs
+
 El usuario decide regresar el show: primer episodio en 2 semanas (~19-oct),
 solo, mínimo 1/mes. Revierte el "no ahora" del 25-ago; queda anotado con fecha
 en [[absa-garcia]], [[patron-de-terminacion]] y [[objetivos-vida-2026-2027]], sin
@@ -2936,6 +3002,7 @@ borrar la decisión anterior. Guion nuevo en [[absa-con-cafe-005-regreso]]
 (continuación del 004, materia prima del journal del 08-sep, huecos `[RELLENAR]`).
 
 ## [2026-10-06] query | Descripción y tags del episodio 028 — blackicelabs
+
 Paquete de publicación (descripción para YouTube y Spotify y 28 tags que suman 473 caracteres)
 añadido a [[episodio-028-patrones-agenticos]] sobre el run of show final.
 Registradas las dos respuestas que el guion final da a los `[RELLENAR]` (la pregunta
@@ -2943,17 +3010,20 @@ de cancelación/lista de espera, y que migraciones y pagos van con aprobación).
 Capítulos pendientes de ajustar al corte real.
 
 ## [2026-10-06] create | Episodio "junior sin IA": guion y paquete de publicación — blackicelabs
+
 Página nueva [[episodio-junior-sin-ia]] (candidato D del pool de
 [[estrategia-contenido-absadev]]) con descripción para YouTube y Spotify y 22 tags que suman 461 caracteres.
 Anotados: el número 028 choca con [[episodio-028-patrones-agenticos]]; el incidente
 del bloque 5 no tiene fuente en el wiki; la cifra del "5x más rápido" va contra la tesis del episodio.
 
 ## [2026-10-06] query | Absa con Café 005 grabado + paquete de publicación — blackicelabs
+
 El usuario grabó el 005, 13 días antes del objetivo del 19-oct. Se añadieron a
 [[absa-con-cafe-005-regreso]] los títulos (3 para YouTube, 2 para Spotify), las dos descripciones y 22 tags (395
 caracteres). Sin transcript, el paquete se limita a lo que casi seguro se dijo y no lleva capítulos.
 
 ## [2026-10-07] ingest | Episodio 027 "junior sin IA": transcript 9x16 y 7 clips — blackicelabs
+
 Fuente nueva `raw/blackicelabs/episodio-027-junior-sin-ia-clips-9x16-2026-10-07.csv`.
 Añadidos a [[episodio-junior-sin-ia]] los 7 clips, con el criterio del 026 (aprendido o
 polémica), sus timestamps, la pregunta para comentarios, las correcciones de subtítulos y
@@ -2961,12 +3031,14 @@ los descartes. Anotado que salió como 027, que el incidente del pool no se grab
 aún lo promete, y que el lote va después del lote del 026.
 
 ## [2026-10-07] ingest | Episodio 028 — transcript 9x16 y 7 clips — blackicelabs
+
 Fuente nueva `raw/blackicelabs/episodio-028-patrones-agenticos-clips-9x16-2026-10-07.csv`.
 En [[episodio-028-patrones-agenticos]]: duración real de 17:30, el punto 4 (multiagente) no se grabó, por lo que la
 descripción del 06-oct queda desfasada (se proponen capítulos nuevos), y una tabla de 7 clips con suplentes y descartados.
 Anotado que ya hay tres lotes de clips en cola (026, 028 y junior). Índice actualizado.
 
 ## [2026-10-07] ingest | Snapshot YouTube API + export TikTok 60 días; resultado de los clips del 024 — blackicelabs
+
 Fuentes nuevas: `raw/blackicelabs/absadev-youtube-api-2026-10-07.md` (sacada con los
 módulos del skill youtube-analytics; `yt_report.py` truena con `KeyError: 'duration'`) y
 `raw/blackicelabs/absadev-tiktok-2026-10-07/`. Snapshot nuevo en [[absadev]]. Resultado en
@@ -2978,6 +3050,7 @@ una nota de corrección junto a la lectura del 2026-09-09 en [[absadev]] y en
 [[estrategia-contenido-absadev]], sin borrar lo original. Pendiente: confirmar cuáles fueron.
 
 ## [2026-10-07] ingest | Reporte de YouTube corregido: la racha real es 33 videos en 28 días — blackicelabs
+
 Se corrigieron dos bugs de `yt_report.py` (repo `wa-agent`): el `KeyError` con videos sin
 duración, y la racha, que contaba los privados programados y cortaba en 25 uploads. La salida
 corregida está en `raw/blackicelabs/absadev-yt-report-2026-10-07.txt`: **33 públicos en 28
@@ -2985,6 +3058,7 @@ días (~8.3/semana)**, 2.4 veces el techo de la condición de refutación del 19
 toda la ventana. Anotado en el snapshot del 2026-10-07 de [[absadev]].
 
 ## [2026-10-07] ingest | Promoción de TikTok, seguidores y primera línea base de Instagram — blackicelabs
+
 Fuentes nuevas: `raw/blackicelabs/absadev-tiktok-promocion-y-seguidores-2026-10-07.md` (dicho
 por el usuario) y `raw/blackicelabs/absadev-instagram-insights-2026-10-07.md`. En [[absadev]]:
 TikTok en 5,197, pero ~600 de los +662 en 60 días fueron pagados (~1,200 MXN), así que el
@@ -2993,14 +3067,16 @@ base (1,936 seguidores). En [[objetivos-vida-2026-2027]]: el 5K se cruzó con pa
 dice que en noviembre "solo tiene boda" (el maratón queda sin confirmar).
 
 ## [2026-10-07] ingest | Los 2 TikToks promocionados, confirmados — blackicelabs
+
 Fuente: `raw/blackicelabs/absadev-tiktok-videos-promocionados-2026-10-07.md`. Fueron "¿Qué
 habilidades…?" y "Acepté el trabajo que no quería", los dos en los que se apoyaba la lectura
 del 2026-09-09. Las notas de corrección en [[absadev]] y [[estrategia-contenido-absadev]]
-pasan de pendientes a confirmadas, sin borrar lo original. *Identidad > utilidad* vuelve a
+pasan de pendientes a confirmadas, sin borrar lo original. _Identidad > utilidad_ vuelve a
 ser hipótesis abierta. En [[episodio-junior-sin-ia]], los clips para YouTube pasan del 1+5
 al 1 (identidad) vs 7 (argumento).
 
 ## [2026-10-07] query | Serie de noviembre "FitExe con IA" + calendario — blackicelabs, fitexe
+
 Partiendo del TikTok de OpenSpec (el mejor resultado orgánico: 0.37% de comentarios), se diseñó en
 [[estrategia-contenido-absadev]] una serie de 8 shorts (Serie 7 aplicada a FitExe, 4 de identidad y 4
 de utilidad) y el calendario del 2 al 27-nov con 4 clips de podcast: 12 shorts, 3 por semana. Al
@@ -3008,13 +3084,15 @@ revisar el repo apareció que el ciclo completo de OpenSpec ya existía (archive
 en [[fitexe]] junto a lo que la página daba como pendiente. El episodio 7 depende del OK de Emilio.
 
 ## [2026-10-07] query | Serie "FitExe con IA": cambia el episodio 7 — blackicelabs, fitexe
-El usuario avisó que *"Tenemos un gimnasio pagándonos"* ya está publicado (YouTube, 11-ago). En
-[[estrategia-contenido-absadev]] se reemplazó por *"Así se ve de verdad construir una app con trabajo
-de tiempo completo"*, sacado del `git log` de `app_fitexe`: 127 commits en 14 meses, meses de 1 a 25,
+
+El usuario avisó que _"Tenemos un gimnasio pagándonos"_ ya está publicado (YouTube, 11-ago). En
+[[estrategia-contenido-absadev]] se reemplazó por _"Así se ve de verdad construir una app con trabajo
+de tiempo completo"_, sacado del `git log` de `app_fitexe`: 127 commits en 14 meses, meses de 1 a 25,
 y el 52% de noche. Se anotó qué no puede afirmar el guion: que son commits, no horas, y que no hay
 causalidad con la IA.
 
 ## [2026-10-07] create | Serie FitExe con IA (8 guiones) + pool de comparaciones + clips y títulos del 027/028 — blackicelabs, fitexe, swe
+
 Página nueva [[serie-fitexe-con-ia]] con los 8 guiones en formato de beats, cada uno sobre un
 artefacto real de `app_fitexe` o `fitexe-contracts`; marca con [RELLENAR] lo que no tiene fuente. En
 [[estrategia-contenido-absadev]], un pool de 6 comparaciones móviles para el podcast en la línea de
@@ -3024,6 +3102,7 @@ stats del mismo día), los capítulos reales del 027, y los 2 clips de cada uno 
 pregunta.
 
 ## [2026-10-07] create | Guiones de las 6 comparaciones móviles del podcast — blackicelabs, fitexe, swe
+
 Página nueva [[podcast-comparaciones-moviles-guiones]] con los episodios A–F (hook, intro, 5 rondas y
 cierre, formato del skill del podcast), cada ronda anclada en un artefacto de `app_fitexe` o
 `fitexe-contracts`. Lo que no tiene fuente va como ✏️ RELLENAR y los datos externos como ⚠️ VERIFICAR
@@ -3031,27 +3110,32 @@ cierre, formato del skill del podcast), cada ronda anclada en un artefacto de `a
 desde el pool en [[estrategia-contenido-absadev]]. También se pasó a Apple Notes, una nota por episodio.
 
 ## [2026-10-11] ingest | Idea de app de notch para Mac (Umbral + MiniTools + deseos del usuario) — swe, blackicelabs, reflections
+
 Fuente nueva en `raw/reflections/app-notch-idea-2026-10-11.md`. Página nueva [[app-notch-macos]]: las dos
 referencias, los 6 módulos pedidos con su viabilidad (Claude Code, reunión, ToDo y café sí; Teams parcial; iPhone no),
 MVP sugerido para diciembre. Enlazada desde [[segunda-app-candidatas]] (no cuenta como segunda app),
 [[patron-de-terminacion]] (le falta estructura) y [[minimalismo-digital]].
 
 ## [2026-10-14] update | Captions por red de los 4 clips de noviembre (027 #1 y #7, 028 #3 y #5) — blackicelabs
+
 Sección nueva "Captions por red" en [[episodio-junior-sin-ia]] y [[episodio-028-patrones-agenticos]]: TikTok,
 Instagram (con cross-post a Facebook) y YouTube Shorts, con texto en pantalla, 2 CTA (comentario + share),
 el episodio largo como video relacionado y horarios por red (YouTube extrapolado de TikTok, sin dato propio).
 Sin fuente nueva en `raw/`: todo sale del feedback ya registrado en [[absadev]] y [[estrategia-contenido-absadev]].
 
 ## [2026-10-14] update | Captions de los 5 clips de reserva del 027 (#2–#6) — blackicelabs
+
 Completados los 7 captions por red en [[episodio-junior-sin-ia]]. Los #2–#6 quedan sin fecha porque
 entrar en noviembre rebasa las 3/semana. El del #3 cita el 50%/90% como cifra que circula, sin afirmarla.
 
 ## [2026-10-14] update | Captions de los 5 clips de reserva del 028 (#1, #2, #4, #6, #7) — blackicelabs
+
 Completados los 7 captions por red en [[episodio-028-patrones-agenticos]], sin fecha. Quedan marcados los
 cruces: el #1 repite la historia del reel del 04-sep y del short del 15-oct, el #4 se empalma con el
 #6 del [[episodio-junior-sin-ia]], y el #6 con el #3 de [[serie-fitexe-con-ia]] (Stripe).
 
 ## [2026-10-15] ingest | YouTube Studio "Ask Studio": diagnóstico del short /compact y lectura del canal — blackicelabs
+
 Fuente nueva en `raw/blackicelabs/youtube-ask-studio-feedback-2026-10-15.md`, con confianza baja porque es una IA de la
 plataforma y no un export. En [[episodio-028-patrones-agenticos]]: el resultado del clip #7 (~54 vistas, 65 s). El video
 publicado no respeta el corte planeado. En [[absadev]]: 7,885 subs, 889K vistas de vida y una discrepancia sobre el
@@ -3059,6 +3143,7 @@ origen de los subs (Ask Studio contra la API del 07-oct). En [[estrategia-conten
 líneas que ya existían, el CTA de subs rechazado para noviembre y una regla de corte de clips nueva.
 
 ## [2026-10-15] ingest | Ask Studio: Shorts 15-sep → 12-oct y largos de 90 días — blackicelabs
+
 Fuente nueva en `raw/blackicelabs/youtube-ask-studio-shorts-y-largos-2026-10-15.md`, con confianza alta porque cuadra con
 la API del 07-oct. Snapshot nuevo en [[absadev]] (short 0.22 contra largo 3.7 subs por cada 1,000; CTR del largo bajo la
 línea del canal), y con eso se resuelve la discrepancia de la mañana. Sexta lectura del embudo en
@@ -3066,6 +3151,7 @@ línea del canal), y con eso se resuelve la discrepancia de la mañana. Sexta le
 motor", junto a los textos originales. Los 7 clips asentados quedan en [[episodio-024-carrera-de-la-rata]].
 
 ## [2026-10-15] ingest | Ask Studio: CTR por fuente, Shorts → largo, retención, audiencia — blackicelabs
+
 Fuente nueva en `raw/blackicelabs/youtube-ask-studio-trafico-retencion-audiencia-2026-10-15.md`. Corrige la sexta lectura
 de esta mañana: el CTR del largo en Browse está bien, lo que falta son impresiones (Búsqueda 1–2%, Shorts 0). Las correcciones
 quedan anotadas junto a los textos originales en [[absadev]] y [[estrategia-contenido-absadev]] (séptima lectura). Primer
@@ -3073,11 +3159,13 @@ dato de edad del canal (35% tiene 45+). Resultados de retención en [[episodio-0
 [[episodio-026-flujo-freelance-claude]].
 
 ## [2026-10-15] decision | La medición de noviembre se hace entre shorts — blackicelabs
+
 El usuario aprueba el cambio. En [[estrategia-contenido-absadev]] ("Cómo se mide"), el criterio del 07-oct (SPV del canal
 ≥ 1.7) queda tachado pero visible. El nuevo compara los 8 shorts de [[serie-fitexe-con-ia]] en sus primeros 7 días (% eligió
 verlo y subs por cada 1,000), identidad contra utilidad, contra la referencia de 52% y 0.47. La lectura pasa del 2-dic al 4-dic.
 
 ## [2026-10-15] create | Batch de noviembre: 12 shorts en lugar de la Serie FitExe — blackicelabs, swe, freelance
+
 Página nueva [[batch-noviembre-2026-shorts]]. El usuario reemplazó por completo la [[serie-fitexe-con-ia]], que no se grabó, y
 confirmó que los 2 shorts que dieron subs eran humor de oficina. Hay tres ramas de 4 (humor de 13–18 s sin voz, identidad y
 utilidad), con guiones por beats sacados de citas reales del 026, 027 y 028, más la app de notch. Los clips de reserva salen del
@@ -3086,26 +3174,30 @@ También se pasó a Apple Notes: 12 notas en la carpeta "Notes", una por short y
 texto (falta volver a escribirla a mano para que la carpeta inteligente las tome).
 
 ## [2026-10-15] update | Batch de largos: las comparaciones A–F con ajustes v2 — blackicelabs, swe, fitexe
+
 Sección v2 en [[podcast-comparaciones-moviles-guiones]]: aperturas nuevas de 30 s que responden la búsqueda, intro de podcast
 fuera de YouTube, capítulos, CTA de "la siguiente comparación", títulos finales, calendario de 2 por mes del 9-dic al 17-feb y
 medición por % de Búsqueda. Las rondas v1 no se tocan. La decisión y la aritmética quedan en [[estrategia-contenido-absadev]].
 Queda pendiente el handle (absa.ai contra absa.dev).
 
 ## [2026-10-15] update | Largos: grabar todo por adelantado — blackicelabs
+
 El usuario corrige el plan: no hace falta grabar para mantener la constancia, y prefiere tener colchón para estresarse menos.
 En [[podcast-comparaciones-moviles-guiones]], C, E, A y B pasan a una sola sesión ~25-oct, y la edición se separa en bloques
 antes de cada publicación. La versión anterior queda en un bloque plegado. Si octubre se aprieta antes del maratón, el primero
 que se cae es D.
 
 ## [2026-10-15] create | Guiones completos de C, E, A, B y D para la sesión del 25-oct — blackicelabs, fitexe, swe
+
 Página nueva [[comparaciones-moviles-guiones-sesion-25-oct]] con los guiones en texto hablado y la v2 aplicada. Quedan resueltos
 con búsqueda web los ⚠️ VERIFICAR: Apple 3.1.3(e) y Google Play (las membresías de gimnasio son servicio físico), Supabase sin push
 propio, Flutter web en canvas y watchOS sin soporte oficial. El dato de Stripe MX queda para confirmar. Del repo se agregan 130
 commits al 13-oct y que el portal en React empezó antes que la app (31-may contra 22-jul-2025). Siguen pendientes los ✏️ y el handle.
-También se pasó a Apple Notes: 5 notas en la carpeta "Notes" ("Sesión 25-oct · N de 5"), en orden de grabación. "Podcast  Black Ice labs" es
+También se pasó a Apple Notes: 5 notas en la carpeta "Notes" ("Sesión 25-oct · N de 5"), en orden de grabación. "Podcast Black Ice labs" es
 carpeta inteligente, así que no se pudo crear ahí, y falta saber su etiqueta.
 
 ## [2026-10-19] ingest | Finanzas Barre 2026 (Baika) + propuesta Grow Studio — finance
+
 Fuentes nuevas en `raw/finance/`: el Excel `finanzas-barre-baika-2026.xlsx` (feb–jul), dos capturas de la propuesta y su
 transcripción `grow-studio-propuesta-2026-10-19.md`. Páginas nuevas: [[baika-barre]] (estado de resultados, ingresos por canal,
 precios vigentes, caída de ocupación y margen de 6% en julio) y [[grow-studio]] (menú, proyección de 114.8k y revisión: pide ~2.3x la venta
@@ -3113,39 +3205,47 @@ directa real, no trae costos, 7 huecos del modelo y un escenario alternativo de 
 Los nombres de personas del Excel no se pasaron al wiki.
 
 ## [2026-10-19] ingest | Grow Studio — gastos estimados mensuales — finance
+
 Nueva fuente `raw/finance/grow-studio-gastos-estimados-2026-10-19.md` (+ png): 80,705/mes. Se actualiza [[grow-studio]] con la tabla de
 costos contra [[baika-barre]] (+20–30k al mes), los escenarios pesimista/base/plan (−14.7k / ≈0 / +34k) y los costos que faltan en el estimado
 (Stripe, impuestos, mantenimiento, recuperación de la inversión). El hueco 1 ("no hay costos") queda anotado como cerrado el mismo día, sin borrarlo.
 
 ## [2026-10-19] ingest | Grow Studio — capacidad por clase — finance
+
 Nueva fuente `raw/finance/grow-studio-capacidad-2026-10-19.md` (dicho por el usuario: 12 tapetes por clase). [[grow-studio]] gana la sección
 "Capacidad y ocupación": ~828 lugares al mes; el equilibrio pide ~54% de ocupación y el plan ~77%; ~6.5 asistentes por clase para que se pague.
 
 ## [2026-10-19] correct | Grow Studio — tarifa real de coaches — finance
+
 El usuario corrige la tarifa inferida (~420 por clase): es **250 y 375 si la clase se llena** (`raw/finance/grow-studio-tarifa-coaches-2026-10-19.md`).
 Se rehace "Capacidad y ocupación" en [[grow-studio]]: la nómina alcanza para ~100–116 clases al mes, el plan pide ~50% de ocupación (no ~77%) y
 una clase se paga con ~4.3 clientas (no ~6.5). Las cifras viejas quedan anotadas como superadas. En [[baika-barre]] se aclara que los renglones de nómina no son por clase.
 
 ## [2026-10-20] ingest | Chat de Grow Studio — comisiones y pronto pago — finance
+
 Fuente nueva: `raw/finance/grow-studio-chat-pronto-pago-2026-10-19.md`. [[grow-studio]] gana la sección "Comisiones y pronto pago": una socia absorbe hoy
 las comisiones de tarjeta (Baika nunca las contó, lo que confirma el hueco 3), la meta inmediata es salir tablas y se evalúa el pronto pago propuesto
 por el usuario. Conclusión: como descuento resta; al estilo Totalplay (precio de lista más alto) cubre comisiones; solo para membresías. En el wiki van iniciales, no nombres.
 
 ## [2026-10-20] ingest | Chat de Grow Studio — seguimiento de pronto pago — finance
+
 Fuente nueva: `raw/finance/grow-studio-chat-pronto-pago-2026-10-20.md`. En [[grow-studio]]: D. agrega las comisiones a los gastos operativos, y M. plantea que
 la liquidez justifica perder margen. La evaluación le da razón en el principio, pero propone otro instrumento: prepago de varios meses en vez de descuento mensual.
 
 ## [2026-10-20] analysis | Grow Studio — menú de paquetes v2 — finance
+
 En [[grow-studio]] se agrega "Menú propuesto v2", a pedido del usuario: el precio publicado es con tarjeta y la transferencia paga ~4% menos;
 Limitless con pronto pago estilo Totalplay (2,799 / 2,599); prepago de 3 meses; Founders con cupo de 20 y cobro por adelantado; Power 20 pasa a 60 días; Pulse baja a 740.
 Es análisis sin validar (confianza baja).
 
 ## [2026-10-23] ingest | YouTube — Month in Review de septiembre (Absadev) — blackicelabs
+
 Fuente nueva: `raw/blackicelabs/absadev-youtube-month-in-review-2026-09.md`. [[absadev]] gana un snapshot de septiembre: 6,507 vistas (3,681 de Shorts),
 6,947 minutos (~116 h, primer dato de minutos), 24 subs y 36 videos. Choca ×2.7 con la API del 07-oct; queda abierta como discrepancia, sin mezclar las series.
 El hueco de monetización del 25-ago sigue abierto: subs cubiertos, horas no al ritmo actual, y el estado real del YPP queda por confirmar en Studio.
 
 ## [2026-10-26] query | Miniaturas verticales de los clips del 027 (junior sin IA) y del 028 (patrones agénticos) — blackicelabs
+
 28 PNG 1080×1920 (7 por episodio, con fondo y transparentes) con el
 mismo diseño que el 026, guardados fuera del repo en
 ~/Downloads/black-ice-labs-027-miniaturas/ y -028-miniaturas/. Tabla
@@ -3154,232 +3254,294 @@ de textos añadida a [[episodio-junior-sin-ia]] y
 noviembre (027: #1 y #7; 028: #3 y #5).
 
 ## [2026-10-26] ingest | Chat de Teams con Daniel y "Genaro" — reflections
+
 Fuente nueva: `raw/reflections/chat-daniel-genaro-2026-10-26.md` (8 bloques pegados más uno posterior; truncado a los 50k caracteres; números de orden SAP del cliente redactados).
 Páginas nuevas: [[valor-se-muda-a-lo-escaso]] (la tesis, los 7 patrones, el método y los problemas candidatos) y [[corte-ventas-agencias-autos]] (el caso del suegro, sin validar).
 Actualizadas: [[daniel]] (Genaro, mismo cliente), [[pattern-recognition-professions]] y [[end-of-the-app-store]] (extensiones). La trayectoria desde febrero es reconstrucción de un LLM y queda marcada como no verificada.
 
 ## [2026-10-26] ingest | Chat de Teams con Daniel y Genaro, parte 2 (tarde y noche) — reflections
+
 Fuente nueva: `raw/reflections/chat-daniel-genaro-2026-10-26-parte-2.md`. Página nueva: [[que-llegue-entendido]] (el "no entendí" disfrazado, el co-host, guardar ≠ entregar, el perfil del usuario deducido por un LLM).
 Actualizadas: [[patron-de-terminacion]] ("lo haré" y el plan como avance, compatible con la regla de estructura), [[second-brain-epistemic-design]] (guardar ≠ entregar), [[daniel]], [[valor-se-muda-a-lo-escaso]].
 
 ## [2026-10-26] ingest | Katie Steckly — 5 hábitos de contenido (resumen) — blackicelabs
+
 Fuente nueva: `raw/blackicelabs/katie-steckly-5-habitos-contenido-2026-10-26.md` (resumen de otra herramienta, confianza baja). En [[estrategia-contenido-absadev]], cada hábito contra los datos del canal:
 el cross-post idéntico choca con la decisión 1 vs 7 del 027, y "regrabar del guion en vertical" se propone como alternativa a los clips recortados (0 subs). Se agrega también "róbale a otro oficio" de Daniel.
 
 ## [2026-10-29] ingest | Chat de Teams con Daniel, Genaro y Karen (21 → 23 sep) — reflections, swe
+
 Fuente nueva: `raw/reflections/chat-daniel-genaro-2026-09-21-al-23.md`. **Muy parcial**: el paste se cortó a los 50k caracteres y solo trae 21–23 sep de un export de 3090 mensajes. ID de conversación e IP redactados.
 Páginas nuevas: [[prs-a-la-primera]] (crítica de OpenSpec, el framework alternativo de Genaro y el contrapunto de Karen) y [[taco-agente-teams]] (por qué no arrancaba el agente del usuario).
 Actualizadas: [[daniel]] (Karen, Genaro como reviewer, "mi hoy empezó el viernes", ingenieros como product people), [[nunca-reescribas-desde-cero]] (migración a Redux), [[patrones-diseno-agenticos]], [[fitexe]], [[vibecoding-y-spec-driven-design]]. Quedan fuera: los picks de NFL (2/4, de Genaro), la plática del equipo sobre colegas del cliente, y los 13 km del 20-sep (mejor tomarlos de Strava).
 
 ## [2026-10-29] ingest | Chat de Teams con Daniel y Genaro — export completo (21-sep → 29-oct) — reflections, swe, blackicelabs, finance
+
 Fuente nueva: `raw/reflections/chat-daniel-genaro-export-completo-2026-10-29.md` (3,090 mensajes; copia de ~/Downloads con el ID de conversación, la IP, los números SAP y la org de SFDC redactados). Cubre lo que el paste truncado no traía. Se traslapa con los raw del 26-oct, ya ingeridos.
 Páginas nuevas: [[ingles-de-trabajo]] y [[ponche-artesanal-papa]].
 Actualizadas: [[prs-a-la-primera]] (el ciclo real, la skill del usuario, evals), [[taco-agente-teams]], [[slalom]] (recorte Q1 2027, confianza baja), [[daniel]], [[valor-se-muda-a-lo-escaso]], [[estrategia-contenido-absadev]] y [[absadev]] (snapshot vía el Taco de WhatsApp).
 Fuera a propósito: la plática del equipo sobre colegas con nombre, los detalles técnicos del cliente por card (números de card, PR y caso), las recomendaciones de LLM local (sin probar), el viaje a Seattle, las apuestas, y el pipeline de voz del 21-oct (era parte de una broma generada por IA, no un hecho).
 
-
 ## [2026-11-02] ingest | Anuncio "NoviembreSprint26" (sprint de monetización de YouTube) — blackicelabs
+
 Fuente nueva: `raw/blackicelabs/youtube-noviembresprint26-2026-11-02.md` (pegado sin remitente, canal destinatario ni requisitos de elegibilidad; confianza media). No se le hizo página propia porque es un evento de 30 días.
 Actualizadas: [[absadev]] (la condición de 6 videos ya se cumple con el batch; la de 2 funciones de monetización depende del YPP, que sigue sin confirmar; choca con "comunidad primero"), [[batch-noviembre-2026-shorts]] (riesgo de que Shopping contamine la lectura H/I/U del 4-dic) y [[objetivos-vida-2026-2027]] (la pregunta 4 ya tiene fecha).
 
 ## [2026-11-03] decisión | Los 7 clips del 028 a TikTok/IG — blackicelabs
+
 Fuente: conversación. El usuario publica los 7 clips, no solo #3 y #5. Captions: los del 14-oct, sin cambios.
 Actualizadas: [[episodio-028-patrones-agenticos]] y [[batch-noviembre-2026-shorts]]. Se marca el choque con la nota del 15-oct, que los sacaba del calendario, y que tres clips repiten shorts nativos (#1↔H2, #3↔U4, #7↔U1).
 Pendiente: los títulos del 027 que el usuario cambió en YouTube no están en el wiki.
 
 ## [2026-11-08] decisión | Oferta de sociedad en Grow (100k por 30%) y valuación — finance
+
 Fuente: conversación. Se confirma que Sofi es la esposa, que Dafne es dueña de Baika y de Grow, y que Grow no hereda clientas (solo equipo y algunas coaches). Dafne lo valúa en 400k con base en Baika.
 Actualizadas: [[grow-studio]] (sección nueva de oferta y valuación: activos frente al historial de Baika; el 30% implica 233k), [[sofi]] (queda cerrada la relación que estaba sin confirmar) y [[baika-barre]] (dueña y "nunca sacó un peso").
 Agregado el mismo día: el trabajo de Sofi (maestra en la UAG de 7 a 15 y terapia de piso pélvico a ~600 por sesión, máximo 3 por semana) y la comparación de pago por hora contra Grow, en [[sofi]].
 
 ## [2026-11-10] ingest | Strava — historial completo (oct 2024 → nov 2026) — fitness
+
 Fuente nueva: `raw/fitness/strava-historial-completo-2026-11-10/` (941 actividades vía MCP de Strava; complementa el export de mar→ago 2026, sin traslape).
 Página nueva: [[historial-running-2024-2026]] (290 carreras, 1,772.9 km en 25 meses; la curva completa, comparación solo de exterior, huecos, medios maratones previos, equipo).
 Actualizadas: [[medio-maraton-atlas-2026]] (el 6-sep Strava solo tiene 9.23 km a 6:49; corrección: no hubiera sido su primer medio), [[objetivos-carrera-2026-2027]] (8-nov fue un relevo de 9.99 km; la tirada más larga era 21.49 km y no 12.02; el 2:15 pasa a "en el filo"), [[bloque-entrenamiento-running-2026]] (fue la recuperación de una regresión; el plan de 7:18 no se puede verificar), [[patron-de-terminacion]], [[objetivos-vida-2026-2027]], [[absa-garcia]].
 Contradicciones marcadas, sin borrar: "distancia más larga de su vida" y "tirada máxima 12.02 km" eran ciertas solo para el export anterior. Queda abierto: si corrió el Atlas, qué fue Anaheim y el plan del coach (Xavier).
 
 ## [2026-11-10] decisión | Respuestas sobre el Atlas y Anaheim — fitness
+
 Fuente: conversación. El 6-sep la lluvia no lo dejó llegar a la salida del Atlas y corrió 9 km por su cuenta. Los 21.49 km de Anaheim del 1-feb fueron el Medio Maratón de Disney 2026, su único medio; el segundo "pegado" no lo corrió.
 Actualizadas: [[medio-maraton-atlas-2026]] (preguntas cerradas y sección de cierre), [[historial-running-2024-2026]], [[objetivos-carrera-2026-2027]].
 
 ## [2026-11-10] decisión | Medio Maratón de Guadalajara: sigue la meta, fecha 2027-02-21 — fitness
+
 Fuente: conversación. El usuario confirma la meta y corrige la fecha que el wiki suponía (28-feb, por ser el último domingo de febrero) a **2027-02-21**.
 Actualizadas: [[objetivos-carrera-2026-2027]] (recalculo con 105 días: pide ≈3.1–4.4 min/mes contra ≈2.8 demostrados), [[composicion-corporal-2026]] y [[objetivos-vida-2026-2027]] (nota de fecha). Las menciones viejas al 28-feb se quedan como se escribieron.
 
 ## [2026-11-10] decisión | Peso y grasa actuales: 93.3 kg / 25.3% — fitness
+
 Fuente: conversación (sin pliegues ni masa muscular; no consta si es medición de la nutrióloga o báscula). Se registra fuera de la serie medida.
 Actualizadas: [[composicion-corporal-2026]] (−2.3 kg de grasa y +0.6 de masa libre de grasa en 84 días, pero a menos de la mitad del ritmo anterior; las proyecciones al 20% del 25-ago ya no se cumplen), [[objetivos-vida-2026-2027]] (el objetivo 4 deja de estar en tendencia) y [[objetivos-carrera-2026-2027]] (≈90.5 kg el día de la carrera).
 Agregado el mismo día: el usuario subraya que viene de 36%. Se añade a [[composicion-corporal-2026]] el cuadro completo (−10.6 pts y −12.5 kg de grasa desde el 27-mar, +5.2 kg de masa libre de grasa) para que el frenado no se lea fuera de contexto.
 
 ## [2026-11-10] ingest | The Science of Running (Steve Magness, 2014) — books, fitness
+
 Fuente nueva: `raw/books/The Science of Running: How to find your limit and train to maximize your performance.md` (subrayados de Kindle). Ángulo de compresión: el Medio de GDL del 21-feb-2027 y la pregunta de bajar masa muscular.
 Páginas nuevas: [[the-science-of-running]] y [[fuerza-sin-hipertrofia-corredor]].
 Actualizadas: [[objetivos-carrera-2026-2027]] (**decisión: la meta pasa a 2:20**, en tendencia; plan propuesto para revisar con el coach), [[composicion-corporal-2026]] (objetivo nuevo de bajar masa muscular), [[plan-alimenticio-mp-2026]], [[stress-rest-growth-equation]], [[maximo-rendimiento]] y [[haz-cosas-dificiles]] (mismo autor, no se cuenta como convergencia).
 Pendiente: la fecha del 20% de grasa.
 
 ## [2026-11-10] ingest | Strava — zonas y FC de dos rodajes + plan del Medio GDL 2027 — fitness
+
 Fuente nueva: `raw/fitness/strava-fc-zonas-y-rodajes-2026-11-10.md` (zonas de Strava y FC por minuto de los rodajes del 3-nov, exterior, y del 4-nov, caminadora).
 Página nueva: [[plan-medio-gdl-2027]] (propuesta para la meta de 2:20 sobre la estructura que ya tiene con su coach: martes en pista, miércoles y jueves en caminadora porque corre de 3 a 6 pm, larga en exterior; fuerza, pliometría, zona 2 y día de carrera). Copiada a Apple Notas como "Plan Medio GDL 2027 — 2:20". Pendiente de revisión con Xavier.
 Agregado el mismo día: dos notas más en Apple Notas para usar en el gimnasio, "Lunes — Fuerza A (pesada)" y "Viernes — Fuerza B (potencia + pliometría)", con calentamiento, series, descansos y la progresión de [[plan-medio-gdl-2027]]. No agregan contenido nuevo al wiki.
 
 ## [2026-11-13] mantenimiento | Retiro de un dominio de proyecto cerrado — a pedido del usuario
+
 Por decisión explícita del usuario se borraron 5 páginas (la empresa, el estudio, la ficha del usuario como cofundador, la del otro cofundador y la del tamaño de mercado), el dominio salió de `CLAUDE.md`, y se limpiaron sus menciones en ~45 páginas de libros/conceptos, en `index.md`, en tres reportes de lint y en entradas anteriores de este log (excepción deliberada a la regla append-only, autorizada por el usuario).
 Los enlaces a la ficha del usuario ahora dicen "el usuario" en texto plano. `raw/` no se tocó: la fuente original sigue ahí y el historial de git conserva todo lo borrado.
 
 ## [2026-11-14] ingest | Hackatón México 2026: sitio y reglas — swe, blackicelabs, reflections
+
 Fuente nueva: `raw/swe/hackaton-mexico-2026-sitio-y-reglas-2026-11-14.md` (portada y /reglas de hackatonmexico.com, reglas actualizadas el 4-nov; capturadas vía WebFetch). Primera fuente en `raw/swe/`. El usuario decide participar ese mismo día.
 Página nueva: [[hackaton-mexico-2026]] (calendario, requisito de cobro CoDi real en producción, criterios, premios y bounties, giros; preguntas abiertas: equipo, persona con actividad empresarial, idea, semanas alrededor de la boda).
 Actualizadas (backlinks): [[patron-de-terminacion]], [[boda-2026]] (el 28-nov cae a la mitad del periodo), [[app-notch-macos]] (choque con el MVP de diciembre).
 
 ## [2026-11-14] ingest | Ley de Economía Digital y Circular 9/2026 de Banxico — finance, swe
+
 Fuentes nuevas: `raw/finance/banxico-circular-9-2026-dof-2026-06-17.pdf` (DOF, oficial, leída completa) y `raw/finance/ley-economia-digital-y-circular-9-2026-investigacion-2026-11-14.md` (prensa y blogs vía búsqueda web, confianza media).
 Página nueva: [[pagos-digitales-mexico-2026]]. Corrige el supuesto del usuario: la ley entró en vigor el 5-nov; lo del 14-dic es la circular de Banxico (bancos, no comercios).
 Actualizadas: [[hackaton-mexico-2026]] (aclaración de las "nuevas reglas de CoDi"; Daniel entra al equipo y propone el ponche), [[ponche-artesanal-papa]] (candidato del hackatón; choque del QR por sabor con "cero tareas nuevas en el puesto").
 
 ## [2026-11-14] decisión | El papá cobra con Mercado Pago porque es lo que les dieron a los artesanos — reflections, finance
+
 Fuente: conversación. De ahí sale la idea de usar el API de pey (corregido el mismo día: Claude había escrito "API de Mercado Pago").
 Actualizada: [[ponche-artesanal-papa]]. Abierto: quién se lo dio y qué producto es (Point, QR o link).
 
 ## [2026-11-14] ingest | Documentación del API de pey (portada) — swe
+
 Fuente nueva: `raw/swe/pey-docs-resumen-2026-11-14.md`. El papá tiene terminal de Mercado Pago, y el usuario propone usar su CLABE de Mercado Pago como destino de los cobros de pey.
 Actualizadas: [[ponche-artesanal-papa]] y [[hackaton-mexico-2026]]. Abierto: ¿pey acepta CLABE de Mercado Pago? ¿El papá tiene actividad empresarial?
 
 ## [2026-11-18] ingest | Episodio 029 — Supabase vs Firebase: transcript y 7 clips verticales — blackicelabs
+
 Fuente nueva: `raw/blackicelabs/episodio-029-supabase-vs-firebase-transcript-2026-11-18.md` (Whisper local con tiempos por palabra, sobre `podcast terminado/029.mp4`).
 Página nueva: [[episodio-029-supabase-vs-firebase]]. Tiene los 7 clips 1080×1920 con captions, cortados con las reglas del 028 y del batch de noviembre (hook en pantalla, entrar con sujeto y salir con una afirmación, cada término explicado en una línea), sus captions por red y el fact-check de Google Play (pago único de US$25).
 Los MP4 viven en `media/clips/029/`. Se agregó `media/` a `.gitignore` para no versionar video. Backlink en [[blackicelabs-podcast]].
 
 ## [2026-11-18] update | Miniaturas de los 7 clips del 029 — blackicelabs
+
 Se hicieron las portadas 1080×1920 con la paleta morada del ícono de Final Cut Pro (pedido del usuario), en tres versiones (con cara, con fondo y transparente), en `media/clips/029/miniaturas/`. Sección nueva en [[episodio-029-supabase-vs-firebase]].
 
 ## [2026-11-19] update | Títulos, descripciones y captions por red de los 7 clips del 029 — blackicelabs
+
 Se reemplazó la versión corta del 18-nov (Obsidian había convertido sus hashtags en encabezados) por los textos de YouTube Shorts (título, descripción y comentario fijado), TikTok e Instagram, en bloques de código. El título del episodio largo queda como propuesta hasta que el usuario lo confirme. Ver [[episodio-029-supabase-vs-firebase]].
 
 ## [2026-11-19] ingest | YouTube: API 28d (20-oct → 16-nov) + Ask Studio "últimos 28 días" — blackicelabs
+
 Fuentes nuevas: `raw/blackicelabs/absadev-yt-report-2026-11-19.txt` y `raw/blackicelabs/youtube-ask-studio-28d-2026-11-19.md`. Snapshot nuevo en [[absadev]] con la tabla de los 31 videos: ~31 en 28 días; 0 netos por API contra +11 de Ask Studio (sin resolver); los extras dan vistas sin subs; Sugeridos sigue en 0.0%.
 En [[estrategia-contenido-absadev]], nota sobre el cambio en la definición de vista de Shorts del 16-nov, que afecta la lectura del 4-dic (propuesta pendiente del usuario).
 Herramienta: se corrigió `per_video` en `wa-agent/skills/youtube-analytics`. Ordenaba por subs y se quedaba con los primeros 50, así que cortaba al azar los videos con 0 subs (se perdía "Nvidia", con 1,287 vistas). Ahora consulta por ID todos los videos de la ventana, y la sección 1 del reporte los lista completos.
 
 ## [2026-11-22] ingest | Hackatón México 2026 — segunda captura del sitio (delta) — swe
+
 Fuente nueva: `raw/swe/hackaton-mexico-2026-sitio-delta-2026-11-22.md`, con portada completa (incluye #por-que-ahora), /ideas, /blog y la estructura de /reglas. Lo nuevo: el pitch "pagos sin comisión", el jurado (Pey, AI Builders, Mau Barón), los mentores, Utopía como organizador, 20 ideas sugeridas y los ganadores de los encuentros del 7 y el 14-nov. El Documento de Premios y los bounties siguen sin publicarse.
 Corrección de fuente: las reglas tienen 18 secciones. La captura del 14-nov se saltó "Definiciones" y recorrió los números; el texto no cambió y sigue fechado al 4-nov.
 Actualizadas: [[hackaton-mexico-2026]] (secciones nuevas y preguntas abiertas 6–7) y [[ponche-artesanal-papa]] (Abarpay ya ganó con un POS CoDi; la diferencia estaría en el sabor y el cuadre).
 
 ## [2026-11-23] ingest | Carrusel @absa.ai: 6 servidores MCP nuevos — blackicelabs, swe
+
 Fuentes nuevas: `raw/blackicelabs/medium-10-latest-mcp-servers-2026-11-14.md` (artículo pegado por el usuario, confianza baja) y `raw/blackicelabs/mcp-servers-nuevos-verificacion-github-2026-11-23.md` (API de GitHub y README de los 10 repos).
 Página nueva: [[carrusel-mcp-nuevos]], con el contenido de las 9 slides, el caption y lo que se dejó fuera. Dos errores del artículo quedan anotados: Poki ya no es MCP y Three-Live no es producto oficial de Google. El usuario confirma que se subirá a redes; falta la fecha y los números.
 Actualizada: [[estrategia-contenido-absadev]] (nota sobre el primer carrusel en formato lista).
 
 ## [2026-11-24] ingest | Diagnóstico de marketing Ponche San Gabriel (oct-2026) + auditoría pública del sitio — freelance
+
 Fuentes nuevas: `raw/freelance/diagnostico-marketing-ponche-san-gabriel-2026-10.pdf` (deck de 15 páginas, programa de exportación a LA de Zapopan, EAB y HB 360°) y `raw/freelance/ponchesangabriel-auditoria-publica-2026-11-24.md` (REST API pública, solo lectura).
 Página nueva: [[diagnostico-marketing-ponche-san-gabriel]]. Actualizada: [[ponche-artesanal-papa]] (marca, 300 L/mes, el dolor de medición confirmado por un tercero, choque con la hoja de cálculo y discrepancia de presentaciones: 1.5 L contra 1 L/500 ml).
 Trabajo en el sitio: cambio de OpenSpec en `~/Documents/Proyects/ponche_san_gabriel_web/`. No hay MCP de WordPress configurado; nada del sitio se ha modificado.
 
 ## [2026-11-24] decision | Sitio de Ponche San Gabriel: REST API ahora, MCP después — freelance
+
 El usuario prefería el MCP de WordPress. La verificación mostró que el MCP Adapter 0.7.2 pide WordPress ≥ 6.9 (el sitio está en 6.8.13) y que las abilities de producto de WooCommerce piden WooCommerce 11.3 sobre WordPress 7.0 (el sitio tiene 9.8.7). Además, el MCP no cubre páginas, medios ni redirecciones. Decisión: aplicar el diagnóstico por REST API con Application Password, y dejar la actualización y el MCP como un cambio de OpenSpec aparte. Ver [[diagnostico-marketing-ponche-san-gabriel]].
 
 ## [2026-11-24] update | ponchesangabriel.com: primeros cambios en vivo y la causa del salto al cargar — freelance
+
 - Acceso por REST API: el usuario es admin. Respaldo JSON en `ponche_san_gabriel_web/backups/2026-11-24/`. Yoast es Free, así que las redirecciones 301 necesitarán el plugin Redirection.
 - PageSpeed (medido por el usuario): la portada da 97 en móvil y 100 en escritorio, con CLS 0. **La tienda da 78, con CLS 0.56 en móvil y 0.60 en escritorio.** Ahí estaba el problema del diagnóstico. La causa es que el Critical CSS de LiteSpeed no incluye la cuadrícula de WooCommerce. El usuario lo corrige en wp-admin.
 - Primer cambio en vivo: los 8 productos en "Uncategorized" pasan a las categorías de sus hermanos, y se crea la categoría "Mezcal artesanal" para los productos 293 y 324. La plantilla de nombres para la decisión del papá queda en `propuestas/nombres-productos.md`. Ver [[diagnostico-marketing-ponche-san-gabriel]].
 
 ## [2026-11-24] update | ponchesangabriel.com: nombre "Licor de agave" aplicado — freelance
+
 Respuestas del papá: el producto se llama "Licor de agave" (lo vende como ponche y la etiqueta dice el sabor), el mazapán es de 780 g y **no existe botella de 1.5 L**. Esto resuelve la discrepancia de [[ponche-artesanal-papa]].
 En vivo: 11 productos renombrados, slugs limpios con 301 (las hace WordPress, sin plugin), categoría "Licor de agave" única y "Ponche" borrada. Pendiente: las frases de las descripciones que mencionan el mezcal como ingrediente, el tamaño del mezcal 293, las fotos, la página en inglés y la de mayoreo. Ver [[diagnostico-marketing-ponche-san-gabriel]].
 
 ## [2026-11-24] update | ponchesangabriel.com: páginas "For importers" y "Mayoreo" publicadas — freelance
+
 Las dos se hicieron en Elementor (con el estilo de la portada), se publicaron y quedaron enlazadas en el menú principal. Mayoreo muestra "A cotizar" en lugar de precios: decisión del usuario, el precio se entrega por cotización vía WhatsApp. La página para importadores solo usa datos del diagnóstico (no incluye grado de alcohol, FDA, precios ni la palabra "mezcal").
 Lección técnica: si se escribe `_elementor_data` por REST, Elementor no regenera su CSS. Hay que llamar `DELETE /wp-json/elementor/v1/cache` (el script `scripts/elementor_pages.py` ya lo hace). Ver [[diagnostico-marketing-ponche-san-gabriel]].
 
 ## [2026-11-24] update | ponchesangabriel.com: "todo es licor de agave" — freelance
+
 El papá confirmó que la base de los licores de fruta es licor de agave, no mezcal. Se reescribieron las frases que describían el mezcal como ingrediente ("ahumado del mezcal", "mezcal de agave", "alma del mezcal"): 11 descripciones de producto, el SEO de Yoast de cada una y 3 textos de la portada. "Mezcal" queda solo en los 2 productos que sí son mezcal artesanal. Ver [[diagnostico-marketing-ponche-san-gabriel]].
 
 ## [2026-11-24] ingest | App nueva Sistema MP — informe de investigación y conversación del 2026-11-12 — freelance
+
 Fuentes nuevas (raw, sin tocar): `raw/freelance/app-nueva-sistema-mp-reporte-investigacion-2026-11-12.txt` (informe de IA, íntegro) y `raw/freelance/app-nueva-sistema-mp-conversacion-2026-11-12.md` (lo que dijo el usuario, separado de la evaluación y las propuestas de Claude).
 Páginas nuevas: [[app-nueva-sistema-mp]], [[motor-dietocalculo-mp]], [[escaner-corporal-optico-validacion]], [[sincronizacion-healthkit-health-connect]], [[sistema-mp-vs-avena-vs-avocado]]. Actualizadas: [[sistema-mp-app]], [[margarita-posada]], [[plan-alimenticio-mp-2026]].
 Ángulo de compresión asumido (no se preguntó): qué decidir y construir para cotizar un MVP; quedaron fuera la fisiología del sueño y la bibliografía. Hallazgo para confirmar con Margarita: el candado de 30 kcal/kg MLG marcaría su propio plan como insuficiente (derivación). Sin datos de pacientes en el wiki; la base de producción no se tocó.
 
 ## [2026-11-27] ingest | Serie de carruseles "27 trucos de Claude Code" y su calendario — blackicelabs, swe
+
 Fuentes nuevas: `raw/blackicelabs/medium-27-trucos-claude-code-2026-06-04.md` (artículo pegado por el usuario, confianza baja) y `raw/blackicelabs/claude-code-27-trucos-verificacion-docs-2026-11-27.md` (doc oficial de Claude Code).
 Página nueva: [[carrusel-claude-code-27-trucos]], con 3 partes en paleta monocromática, correcciones al artículo, captions y calendario. El usuario fija la publicación: parte 1 el domingo 29-nov, parte 2 el lunes 30-nov y parte 3 el martes 1-dic. Queda anotado programarlas antes de la boda del 28-nov.
 
 ## [2026-12-03] ingest | Carrusel "App de iOS de $10K al mes" y su fecha — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-app-ios-10k-2027-2026-11-17.md` (artículo pegado por el usuario, confianza baja).
 Página nueva: [[carrusel-app-ios-10k]], con la estructura, los ajustes al artículo (la cuenta hecha por nosotros, sin "iOS 18", sin prometer resultados), el caption y lo pendiente. El usuario fija la publicación para el jueves 4-dic-2026.
 
 ## [2026-12-03] ingest | Carrusel @absa.ai "iOS en 2030", publicado — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-ios-2030-predicciones-2026-11-10.md` (artículo de opinión pegado por el usuario el 2-dic, confianza baja).
 Página nueva: [[carrusel-ios-2030]], con las 9 slides, las decisiones al adaptar el artículo (no se cita y las anécdotas no se atribuyen al usuario), el caption y la paleta tomada del último logo. El usuario confirma que **se publicó el 2026-12-03 en Instagram, TikTok y YouTube**; faltan los números.
 Actualizada: [[estrategia-contenido-absadev]] (nota: primer carrusel de opinión y con paleta nueva; tema y diseño cambian a la vez).
 
 ## [2026-12-03] ingest | Carrusel "10 repos de GitHub geniales" y su fecha — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-10-repos-github-geniales-2026-11-30.md` (artículo pegado por el usuario el 2-dic, confianza media tras verificar los repos).
 Página nueva: [[carrusel-github-10-repos]], con la estructura en formato lista, la verificación en GitHub (Sunshine cambió de ruta), el caption y lo pendiente. El usuario fija la publicación para el **sábado 5-dic-2026 en las 3 redes**.
 
 ## [2026-12-03] ingest | Carrusel "10 habilidades para antes de 2027" y su fecha — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-10-skills-antes-2027-2026-11-28.md` (artículo pegado por el usuario el 2-dic, confianza baja).
 Página nueva: [[carrusel-habilidades-10-2027]], con la estructura en 3 bloques, los cursos verificados ("THINK" no existe, quitado), el caption y el parecido con el carrusel de "5 habilidades de IA" del 24-nov. El usuario fija la publicación para el **lunes 7-dic-2026**.
 
 ## [2026-12-03] ingest | Carrusel @absa.ai "Skills, no agentes", publicado — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-anthropic-skills-no-agentes-2026-11-30.md` (artículo de Nick Babich pegado por el usuario, confianza media; la charla de Anthropic y el comando de Skill Creator se verificaron por búsqueda).
 Página nueva: [[carrusel-skills-no-agentes]], con las 9 slides, la paleta Premiere/Obsidian, lo que quedó fuera, el caption y lo pendiente. El usuario confirma que **se publicó en redes el 2026-12-03**, el mismo día que [[carrusel-ios-2030]].
 Actualizada: [[estrategia-contenido-absadev]] (nota: dos carruseles el mismo día, ambos con paleta nueva).
 
 ## [2026-12-10] ingest | Carrusel "8 repos de GitHub para lo aburrido del trabajo" — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-8-repos-github-tareas-aburridas-2026-12-04.md` (artículo pegado por el usuario el 10-dic, confianza media tras verificar los 9 repos y sus comandos en GitHub).
 Página nueva: [[carrusel-github-8-repos-aburrido]], con la estructura de lista, la verificación (Browser Use cambió de versión fijada), el caption y lo pendiente. Sin fecha de publicación todavía.
 
 ## [2026-12-10] ingest | Carrusel "Nano Banana 3 para los assets de tu app" — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-nano-banana-3-product-designers-2026-12-09.md` (artículo para product designers que pegó el usuario el 10-dic, confianza media; el modelo, la CLI, la skill y los precios se verificaron en la doc de Google y en GitHub).
 Página nueva: [[carrusel-nano-banana-3-devs]], reenfocada a developers por pedido del usuario. Lleva la verificación (no hay free tier, la CLI está en beta, el comando de la skill viene de la CLI y no de npx), el aviso de que cambian dos variables y el caption. Sin fecha de publicación.
 
 ## [2026-12-10] ingest | Carrusel "¿Solo sobreviven Rust, Go y C++?" — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-only-rust-go-cpp-survive-2026-12-05.md` (artículo de opinión pegado por el usuario el 10-dic, confianza baja; la tesis se contrastó con Octoverse 2025, Stack Overflow 2026 y el blog de seguridad de Google).
 Página nueva: [[carrusel-rust-go-cpp]], con el ángulo de debate (no repetir la tesis como hecho), las afirmaciones del artículo que se dejaron fuera, la verificación, el caption y lo pendiente. Sin fecha de publicación.
 
 ## [2026-12-13] ingest | Cinco consejos de Daniel para el canal (chat del 12-dic) — blackicelabs, reflections
+
 Raw nuevo `raw/blackicelabs/chat-daniel-feedback-canal-2026-12-12.md`. Sección nueva en [[estrategia-contenido-absadev]] con los 5 puntos contra lo ya registrado: el 2 y el 5 lo confirman, el 1 y el 4 son nuevos, y el 3 (chamba gringa) choca con las tres señales de agosto. Se anota así y no se resuelve.
 Actualizados [[daniel]] (el prefijo 😎 apunta a otra persona de IA, no confirmado), [[patron-de-terminacion]] (la regla aplicada a series) e [[ingles-de-trabajo]] (las frases del standup como material).
 
 ## [2026-12-14] decision | La chamba gringa vuelve como prueba de 3 shorts en tono confesión — blackicelabs
+
 Creada [[prueba-chamba-gringa-desde-adentro]] con 3 guiones en beats, armados con frases reales de [[ingles-de-trabajo]]. Los detalles personales que no constan quedan como `[RELLENAR]`.
 Decisión registrada en [[estrategia-contenido-absadev]]. Siguen pendientes el youtuber que te invite y las playlists por temporada.
 
 ## [2026-12-17] ingest | Carrusel "¿Flutter está muerto? Ni cerca." — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-why-i-keep-choosing-flutter-2026-12-08.pdf` (artículo de opinión de Medium, 8-dic, confianza media).
 Página nueva: [[carrusel-flutter-sigo-eligiendo]], con la estructura, el caption y el choque con el carrusel Flutter vs Nativo del 7-dic. Es el primero con la paleta de Claude Code (terracota), que pidió el usuario. Sin fecha de publicación.
 
 ## [2026-12-17] ingest | Carrusel "iOS 27.3: Siri por fin hace cosas" — blackicelabs
+
 Fuente nueva: `raw/blackicelabs/medium-ios-27-3-17-novedades-2026-12-15.pdf` (reseña de Medium de iOS 27.3, ~15-dic, confianza media), contrastada con las notas de versión de Apple y MacRumors/9to5Mac.
 Página nueva: [[carrusel-ios-27-3]], con la estructura, el caption y lo que falta verificar (multiplicadores de iCloud+). Es el primero con paleta Apple, que pidió el usuario. Sin fecha de publicación.
 
 ## [2026-12-17] ingest | Carrusel "¿No sabes nada de evals? No hace falta." — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-ai-evals-full-course-2026-12-06.pdf` (guía de Medium de 43 min, 6-dic, confianza media) + búsqueda web sobre qué hace que un carrusel se guarde (confianza baja).
 Página nueva: [[carrusel-ai-evals]], con la estructura en formato chuleta pensada para guardados, lo que se dejó fuera del artículo (posible parte 2), el caption y la relación con [[prs-a-la-primera]]. Sin fecha de publicación.
 
 ## [2026-12-17] decision | El carrusel de iOS 27.3 se publica el 2026-12-18 — blackicelabs
+
 [[carrusel-ios-27-3]] ya tiene fecha: mañana, en redes sociales. Antes se confirmaron los multiplicadores de iCloud+ de la slide 5 en la página de soporte de Apple (2x/5x/10x/20x), y se agregó lo que aplica por región: México sí tiene el acceso extra.
 
 ## [2026-12-17] ingest | Carrusel "¿No sabes qué es un harness? No hace falta." (Harness²) — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/medium-recursive-agent-harness2-2026-11-15.pdf` (artículo de Medium, 15-nov, confianza media), contrastado con el paper arXiv 2610.14224 y el README de google-research/harness2.
 Página nueva: [[carrusel-harness2]], con lo verificado, lo que se descartó del artículo ("10x", "99%"), la estructura sin slide de instalación y el caption. **Se publica el 2026-12-19.**
 
 ## [2026-12-17] ingest | Video "Deja de subir Shorts…" (Juanchivox) + serie de evals — blackicelabs, swe
+
 Fuente nueva: `raw/blackicelabs/youtube-juanchivox-shorts-1000-vistas-2026-12-07.md` (metadatos y transcripción automática traducida al inglés, confianza baja).
 Páginas nuevas: [[anatomia-del-short]] (patrones reutilizables y checklist, cruzados con los datos del canal) y [[serie-evals]] (5 shorts en formato journey). Actualizados [[carrusel-ai-evals]] (publicación fijada el 18-dic; el usuario dijo sábado y cae en viernes) y [[estrategia-contenido-absadev]] (sección nueva).
 
 ## [2026-12-20] query | Guiones de los videos que sugiere el feedback de Daniel — blackicelabs
+
 Página nueva [[guiones-feedback-daniel-dic-2026]]: L1 "2026 en un video" (beats con datos fechados del wiki), C4–C6 (dependen de la prueba de [[prueba-chamba-gringa-desde-adentro]]), M1 (clip del [[episodio-027-side-project]], sin cifras) y la escaleta del episodio 026 con invitado.
 La boda del 28-nov queda por confirmar: el wiki no registra cómo salió.
 
 ## [2026-12-21] tooling | Skills de posicionamiento en redes — blackicelabs
+
 Se agregaron 14 skills a `.claude/skills/`, copiadas de video-agent-lab: `publicar-video` (propia, es la entrada) y 13 de terceros, MIT, solo guías de texto (social-media-skills/skills, AgriciDaniel/claude-youtube, sergebulaev/instagram-skills).
 Los carruseles siguen con `carrusel-absa-ai`. No se crearon ni cambiaron páginas del wiki.
 
 ## [2026-12-21] ingest | Números de YouTube, 21-nov → 18-dic: los carruseles traen el 98% de las vistas — blackicelabs
+
 Fuente nueva: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt` (YouTube Analytics API).
 Snapshot nuevo en [[absadev]] (347,602 vistas, +449 subs netos, 8,390 en total), sección nueva en [[estrategia-contenido-absadev]] con las vistas por post, y resultado en [[carrusel-github-10-repos]]. Los subs no se pueden atribuir a los posts con certeza. Falta saber si hubo promoción pagada.
 
 ## [2026-12-21] ingest | Carrusel "Certificación Claude Developer: 8 temas que sí vienen" — blackicelabs, swe
+
 Fuentes nuevas: `raw/blackicelabs/claude-certified-developer-exam-guide-v1.0-2026-07.pdf` (guía oficial) y `raw/blackicelabs/claude-certified-developer-verificacion-2026-12-21.md`.
 Página nueva: [[carrusel-certificacion-claude-developer]], con la estructura, lo que se dejó fuera (porcentajes y número de preguntas, por la v1.1 sin confirmar), la respuesta de la slide 8 y el caption. Sin fecha de publicación.
+
+## [2026-12-22] ingest | Feedback de YouTube Gemini / Ask Studio (28d al 21-dic) — blackicelabs
+
+Fuente nueva: `raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md` (pegado por el usuario; confianza baja en interpretación/recomendaciones de IA, alta en cifras globales que cuadran con la API del 21-dic).
+Actualizadas: [[absadev]] (snapshot 28d al 21-dic: 409,897 vistas, 516.5 h, +492 subs, 398,619 usuarios nuevos pero **0.34% recurrentes**, Búsqueda +703%; controles de fuente: la cita de tokens/arquitectura ya estaba en el reporte del 19-nov, el texto dice "Absalon Garcia" pero los IDs son de @Absadev, y hay discrepancia por confirmar sobre si el carrusel de certificación de Claude ya se publicó), [[estrategia-contenido-absadev]] (cruce de las 3 recomendaciones de Gemini contra el backlog + 4 líneas priorizadas para enero 2027 + alerta de foco de [[patron-de-terminacion]]), [[carrusel-claude-code-27-trucos]], [[carrusel-rust-go-cpp]], [[carrusel-certificacion-claude-developer]] y [[podcast-comparaciones-moviles-guiones]].
+
+## [2026-12-22] ingest | YouTube Analytics API (`yt_report.py`) + YouTube Studio Publicaciones (programadas, publicadas y métricas) — blackicelabs
+
+Fuentes nuevas: `raw/blackicelabs/absadev-yt-report-2026-12-22.txt` (API asentada 22-nov → 19-dic + desglose por `creatorContentType` y 38 posts) y `raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md` (YouTube Studio: 13 posts programados 22-dic → 2-ene-2027, 37 publicados 21-nov → 21-dic y Estadísticas → Publicaciones 24-nov → 21-dic).
+Actualizadas: [[absadev]] (8,410 subs, +452 netos API, **+427 subs confirmados directos de Publicaciones**, 403,937 impresiones, 2,866 likes, 42 coment. en 37 posts, **YPP/monetización confirmada en MXN 36.50 / 28d**, 0 videos programados vs. 13 posts programados), [[estrategia-contenido-absadev]] (embudo AARRR, pruebas de formato y calendario completo de los 13 carruseles programados con alerta por el día doble del 2-ene-2027), y las 15 páginas `wiki/entities/carrusel-*.md` (fechas confirmadas, impresiones, likes, comentarios y resolución de la discrepancia de [[carrusel-certificacion-claude-developer]]). Además se sincronizaron los 13 posts programados en el calendario `Absa.AI` de Apple Calendar.
