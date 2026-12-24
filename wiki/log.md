@@ -3561,3 +3561,7 @@ Actualizadas: [[absadev]] (primer desglose completo de monetización: $40.20 MXN
 ## [2026-12-24] ingest | 4 ideas de video de Ask Studio — blackicelabs
 Fuente nueva: `raw/blackicelabs/youtube-ask-studio-ideas-videos-2026-12-24.md` (pegado por el usuario; confianza baja, sugerencias generadas por IA).
 Actualizada: [[estrategia-contenido-absadev]] (cruce y priorización de las 4 ideas contra el backlog, [[prs-a-la-primera]], [[comparaciones-moviles-guiones-sesion-25-oct]], ingresos de nov-2026 y foco de [[patron-de-terminacion]]; top candidatas: Tests adversariales en Claude Code y Guion D recortado a Stripe vs pagos in-app).
+
+## [2026-12-24] ingest | Ask Studio 28d de Absa Garcia + rechazo a San Gabriel — blackicelabs
+Fuente nueva: `raw/blackicelabs/absa-garcia-youtube-ask-studio-28d-2026-12-24.md` (pegado por el usuario; cifras de primera parte de YouTube Studio y recomendaciones de IA de confianza baja).
+Actualizada: [[absa-garcia]] (snapshot 28d: 2,336 vistas, 99.6 h, −2 subs, 0 largos nuevos, 73.8% vistas / 98.7% horas desde catálogo legado de San Gabriel; Short `7LuwTORMHqA` de recién casado/cafetera Ninja lidera con 363 vistas; rechazo explícito a las recomendaciones de San Gabriel para forjar historia propia).
