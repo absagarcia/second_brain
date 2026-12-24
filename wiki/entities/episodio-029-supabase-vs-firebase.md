@@ -3,8 +3,12 @@ title: "Episodio 029 — Supabase vs Firebase: cuál usar y cuándo"
 type: entity
 domain: [blackicelabs, fitexe, swe]
 created: 2026-11-18
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md (Ask Studio ingresos nov-2026 — confirma título/ID del largo y $4.53 MXN en su mes de estreno)
+    fact_date: 2026-11-30
+    ingest_date: 2026-12-24
+    confidence: medium
   - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: resultados de los 7 clips c1–c7 publicados del 25-nov al 7-dic)
     fact_date: 2026-12-21
     ingest_date: 2026-12-22
@@ -95,6 +99,8 @@ sentido se respeta, pero son _frankenbites_: si alguien coteja con el episodio, 
 Con el patrón del 028: la primera línea sin jerga, cada término explicado, una pregunta, un CTA para compartir y el episodio completo. Horarios del 028: TikTok a las 21:00, Instagram a las 9:00 (con cross-post a Facebook) y Shorts a las 20:00.
 
 ⚠️ **El título del episodio largo en YouTube** todavía no está en el wiki. Aquí va como propuesta (_Supabase vs Firebase | Black Ice Labs 029_): cámbialo por el real antes de programar, y liga el episodio como _video relacionado_ en cada Short.
+
+> **Confirmado 2026-12-24:** título publicado en YouTube — _Supabase vs Firebase para Flutter: por qué mi app usa los dos_ (ID `jmhxyr75fuU`, nov-2026).
 
 #### Clip 1 — Supabase o Firebase
 
@@ -474,6 +480,12 @@ Fuente: `raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md` (YouTube 
 | c7 · Mi error con Firebase        | 2026-12-07 | `j24qkJf9MF8` |      165 (29) |       18.5% |     86.2% |     3 |    0 |      0 | MXN 0.05 |
 
 **Total lote:** **1,648 vistas** (377 interesadas), **mediana 25.8%** se quedaron para mirar, **+2 suscriptores**, 1–2 comentarios y **MXN 0.72**. Pese a la edición reforzada (hooks escritos, tarjetas, SFX y fact-check), **no superaron el techo de ~25–29% de los clips recortados** (frente a 51.2%–63.9% en los Shorts grabados a propósito en diciembre). Cierra la hipótesis: en YouTube Shorts no conviene subir recortes del podcast.
+
+## Resultado del episodio largo en ingresos (noviembre 2026) — ⚠️ dato de vida corta
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md`.
+
+En su mes de estreno fue el **#2 video en ingresos de todo el canal** con **\$4.53 MXN (11% del total mensual)** — **6.3× más ingresos** que sus 7 clips verticales juntos (**\$0.72 MXN** acumulados del 25-nov al 21-dic). Refuerza con dinero el mismo veredicto que la retención: el retorno está en el episodio largo, no en recortar clips para Shorts.
 
 ## Related
 

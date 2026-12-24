@@ -3,8 +3,16 @@ title: Absadev
 type: entity
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md (Ask Studio / Gemini de YouTube Studio, reporte de ingresos de noviembre 2026 vs. octubre 2026)
+    fact_date: 2026-11-30
+    ingest_date: 2026-12-24
+    confidence: medium   # cifras de primera parte (ingresos, RPM, fuentes, top 3, país y dispositivo) dentro de un resumen generado por IA; la sugerencia táctica final es síntesis de IA (baja)
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md (Ask Studio / Gemini de YouTube Studio, "últimos 28 días" al 2026-12-23)
+    fact_date: 2026-12-23
+    ingest_date: 2026-12-24
+    confidence: low   # síntesis e ideas generadas por IA de la plataforma (recicla por 4.ª vez la cita de tokens UgxGBcmq5ai5HOYCiQN4AaABAg y recomienda alargar ogPOCpDd57s omitiendo su 20% de retención y 0 subs); las cifras globales y por pieza son de primera parte
   - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Contenido → Shorts + Estadísticas → Shorts 28d y 90d con "Se quedaron para mirar %", vistas interesadas e ingresos)
     fact_date: 2026-12-21
     ingest_date: 2026-12-22
@@ -1531,6 +1539,69 @@ Fuente: `raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md` (`Conteni
 El diagnóstico estratégico (_regla de dos puertas_ en Shorts y puente carrusel ↔ Short) está en [[estrategia-contenido-absadev]].
 
 **Vida de este dato:** corta en las cifras de 28d/90d (`CSeuEbVhSwM` solo tiene 24 h y es evaluable el 2027-01-07); la brecha de ~25% vs. >51% entre clips recortados y Shorts grabados a propósito ya suma 3 episodios (024, 027/028 y 029) y es un patrón de **vida media-larga**.
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-24: Ask Studio / Gemini, 28d al 23-dic)
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md` (ventana móvil de 28 días ~26-nov → 23-dic-2026, corrida +2 días respecto al corte de Ask Studio del 22-dic). Todos los snapshots anteriores se conservan intactos.
+
+| Métrica                                | Ask Studio (28d al 23-dic)                                                    | Ask Studio (28d al 21-dic) |
+| -------------------------------------- | ----------------------------------------------------------------------------- | -------------------------- |
+| Vistas totales                         | **452,765** (+2,656%; rango típico 9,200–16,500)                              | 409,897 (+42,868 móvil)    |
+| Horas de reproducción                  | **563.5 h** (+716%; rango típico 70–140 h)                                    | 516.5 h (+47.0 h)          |
+| Suscriptores netos                     | **+533** (+1,341% vs. +37 previos; SPV implícito ~1.18)                       | +492 (+41 netos móvil)     |
+| Contenido publicado                    | **45** (+15% vs. 39; típico 14–26) = **33 comunidad + 12 Shorts, 0 largos**   | 46 (incl. 13 Shorts)       |
+| Feed de Shorts / consumo corto         | **434,306 vistas (95.9%)** · **98.5%** del consumo en publicaciones cortas    | 403,341 (98.4%)            |
+| Búsqueda de YouTube                    | **16,865 vistas (+740%)**                                                     | +703% (13,512 en API 21-d) |
+| Videos largos de catálogo              | **−33.5%** en vistas (sin estrenos largos este mes)                           | 1,097 vistas · 21.8 h      |
+| Usuarios nuevos                        | **428,095 vistas (94.6%)**                                                    | 398,619 nuevos (0.34% rec.)|
+
+**Piezas actualizadas en este reporte:**
+
+- **`CSeuEbVhSwM`** (_Certificación Claude Developer: me da miedo no pasarla_, 21-dic): **729 vistas** y **61.9% se quedaron para mirar** (~72 h; sube desde 199 en Modo Avanzado / 290 en `/videos/short` y 63.9% el 22-dic). Sin dato actualizado de subs ni % reproducido en este reporte.
+- **`ogPOCpDd57s`** (_Siendo freelancer, teniendo mi trabajo, y acelerando procesos tqm Gemini_): **939 vistas** (+2 desde el 22-dic) y **54.2% se quedaron para mirar** (54.1% el 22-dic).
+- **`KqK1rMaZxQQ`** (_Flutter vs React Native 2026: La Verdad sobre Rendimiento y Salarios_): **6.24 horas** (vs. 6.3 h el 22-dic), sigue liderando horas por pieza en largo.
+
+**Cita nueva registrada:** _"Con flutter tienes todo lo necesario y no se rompe tan seguido como con react native"_ (junto con el grupo de IDs enlazados: `UgxGBcmq5ai5HOYCiQN4AaABAg`, `Ugw6rAr37BvZnU_bw5Z4AaABAg`, `UgxiUJ11-QF9O_OUP4p4AaABAg`).
+
+**Controles de fuente y discrepancias:**
+
+- ⚠️ **Cuarta aparición de la misma cita de tokens (`UgxGBcmq5ai5HOYCiQN4AaABAg`):** ya figuraba en los cortes del 15-oct, 19-nov y 22-dic; no es comentario nuevo de esta semana y confirma que el volumen de comentarios recientes en videos sigue siendo bajo.
+- ⚠️ **Punto ciego de Ask Studio en `ogPOCpDd57s`:** lo recomienda como semilla de video largo por su 54.2% de "se quedaron", pero el corte directo de Studio Shorts del 22-dic (`raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md`) demostró que cayó a **20.0% reproducido (0:12 de 1:02) y 0 subs** (falla la Puerta 2).
+- ⚠️ **Asimetría de conteo desde el 16-nov-2026:** los 28 días actuales corren enteros bajo la regla nueva, mientras que el periodo previo de comparación (~29-oct → 25-nov) solo tuvo ~10 días con esa regla, lo que sigue inflando parcialmente el salto porcentual (+2,656%).
+- **Sin dato en este corte:** total exacto de suscriptores del canal, subs y % reproducido actualizados de `CSeuEbVhSwM`, % exacto de recurrentes, y métricas de TikTok/Instagram.
+
+El cruce estratégico queda en [[estrategia-contenido-absadev]] y el seguimiento de `CSeuEbVhSwM` en [[carrusel-certificacion-claude-developer]].
+
+**Vida de este dato:** corta (ventana móvil de 28 días).
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (ingresos noviembre 2026, Ask Studio — ingerido 2026-12-24)
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md` (corte mensual calendario nov-2026 vs. oct-2026; **primer desglose completo de monetización del canal** por fuente, RPM, video, país y dispositivo).
+
+| Métrica                    | Noviembre 2026                                                                  | Octubre 2026 / Δ MoM                                |
+| -------------------------- | ------------------------------------------------------------------------------- | --------------------------------------------------- |
+| Ingresos totales           | **\$40.20 MXN**                                                                 | \$37.48 MXN (**+7%**)                               |
+| — Publicidad               | **\$27.37 MXN** (68%)                                                           | **−10%** (Feed de Shorts **+172%**, cayó pág. rep.) |
+| — YouTube Premium          | **\$12.82 MXN** (32%)                                                           | **+80%**                                            |
+| Vistas / Horas / **RPM**   | Vistas **+125%** · Horas **+2%** · **RPM \$4.90 MXN**                           | RPM previo **\$8.69 MXN** (**−44%**)                |
+| Contenido publicado        | **25** (1 largo + 24 Shorts)                                                    | **19** (2 largos + 17 Shorts)                       |
+
+_Contexto de serie mensual:_ jul-2026 ~MX\$33.02 / 28.53 → oct-2026 **MX\$37.48** → nov-2026 **MX\$40.20** → 24-nov–21-dic **MX\$36.50** (Studio Contenido).
+
+**Top 3 videos en ingresos de noviembre (35% del total = \$14.23 MXN — distribución estable en catálogo largo):**
+
+1. _Flutter + Claude: Mi Flujo de Trabajo para Entregar Apps en Tiempo Récord_ (`zYvvLj-4iN4`, abr-2026): **\$5.31 MXN (13%)**
+2. _Supabase vs Firebase para Flutter: por qué mi app usa los dos_ (`jmhxyr75fuU`, nov-2026 — [[episodio-029-supabase-vs-firebase]]): **\$4.53 MXN (11%)**
+3. _Flutter vs React Native 2026: La Verdad sobre Rendimiento y Salarios_ (`KqK1rMaZxQQ`, feb-2026): **\$4.39 MXN (11%)**
+
+**Geografía y dispositivos (rendimiento desproporcionado por vista):**
+
+- **Geografía:** España **25%** de ingresos con **14%** de vistas (~1.8×) · México **23%** con **20%** (~1.15×) · **Estados Unidos 17% con solo 3% de vistas (~5.7×)** — estos tres suman 65% de los ingresos con 37% de las vistas.
+- **Dispositivos:** móvil **92%** vistas → **66%** ingresos · **computadora 6% vistas → 29% ingresos** (~4.8× respecto al total, ~6.7× el ingreso por vista frente a móvil).
+
+**Relación con el Objetivo #9 ([[objetivos-vida-2026-2027]]):** con \$40.20 MXN/mes el canal está en **~20%** del hito intermedio de 200 MXN/mes (**4%** de los 1,000 MXN/mes).
+
+**Vida útil:** **corta** para montos y RPM de nov-2026; **media-larga** para la estructura económica (escritorio 6%→29%, EE.UU. 3%→17%, España 14%→25%, YouTube Premium ~1/3, y largos evergreen Flutter+IA/backend como verdadero motor de ingresos).
 
 ## Related
 

@@ -3,8 +3,20 @@ title: Estrategia de contenido — Absadev
 type: concept
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-ideas-videos-2026-12-24.md (Ask Studio / Gemini de YouTube Studio, 4 ideas de videos nuevos)
+    fact_date: 2026-12-24
+    ingest_date: 2026-12-24
+    confidence: low   # síntesis e ideas generadas por IA de la plataforma; las referencias a comentarios de audiencia no están verificadas comentario por comentario contra raw
+  - path: raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md (Ask Studio ingresos nov-2026 — primer desglose completo de monetización)
+    fact_date: 2026-11-30
+    ingest_date: 2026-12-24
+    confidence: medium
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md (Ask Studio / Gemini de YouTube Studio, "últimos 28 días" al 2026-12-23)
+    fact_date: 2026-12-23
+    ingest_date: 2026-12-24
+    confidence: low   # interpretación y recomendaciones generadas por IA de la plataforma; cifras globales y por pieza de primera parte
   - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Contenido → Shorts + Estadísticas → Shorts 28d y 90d)
     fact_date: 2026-12-21
     ingest_date: 2026-12-22
@@ -3360,3 +3372,46 @@ Fuente: `raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md` (cifras c
 **Calendario:** todos los Shorts publicados faltantes desde el 24-sep hasta el 21-dic se sincronizaron al calendario `Absa.AI` en Apple Calendar (sin duplicar los ya registrados en octubre–noviembre).
 
 **Vigencia:** los porcentajes por Short son de **vida corta**; la regla de _dos puertas_ (`≥50% se quedaron` + `≥60% reproducido` o confesión) y el cierre definitivo contra clips recortados en YouTube Shorts son principios de **vida media-larga**.
+
+## [2026-12-24] Seguimiento Ask Studio (28d al 23-dic): `CSeuEbVhSwM` sostiene gancho al escalar y filtro sobre `ogPOCpDd57s`
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md` (cifras globales y controles en [[absadev]]). Solo se registra el delta incremental frente al corte del 22-dic:
+
+- **Momentum y caída del largo:** en +48 h la ventana móvil sumó +42.9K vistas (**452,765**), +47 h (**563.5 h**), +41 subs netos (**+533**) y Búsqueda llegó a **16,865 vistas (+740%)**; en paralelo, **los largos de catálogo bajaron −33.5%** por 0 estrenos largos en el mes (y 0 videos programados). Refuerza publicar **1 largo de búsqueda en enero** (_Flutter vs React Native 2027_) sin abrir frentes nuevos.
+- **El puente carrusel ↔ Short confesión pasa su primera prueba de escala (⚠️ sigue n = 1, ~72 h):** `CSeuEbVhSwM` creció a **729 vistas** conservando **61.9% se quedaron para mirar** (Puerta 1 muy por encima del umbral de 50%). Sigue pendiente confirmar Puerta 2 (% reproducido y subs acumulados) en Studio el **2027-01-07**.
+- **Corrección a la recomendación #1 de Ask Studio (`ogPOCpDd57s`):** Ask Studio propone convertir `ogPOCpDd57s` en video largo mirando solo la Puerta 1 (54.2% se quedaron), pero nuestro corte directo de Studio Shorts del 22-dic ya probó que **falló la Puerta 2 (20.0% reproducido, 12 s, 0 subs)**. Mantener la regla de dos puertas: priorizar como largos/series los temas validados en ambas puertas (`EyWKHQxEDDQ`, _Flutter vs RN 2027_, y `CSeuEbVhSwM` solo si confirma retención/subs y si el usuario decide presentar el examen para no repetir el caso Swift).
+- **Búsqueda y comentarios:** las keywords sugeridas (`Claude Code`, `Firebase`, `Supabase`, `arquitectura Flutter`) confirman la regla de títulos buscables ya vigente; la cita de tokens (`UgxGBcmq5ai5HOYCiQN4AaABAg`) lleva 4 reciclajes desde octubre y no es señal fresca, mientras que el comentario nuevo sobre Flutter vs React Native sí respalda el largo ancla de enero.
+
+**Desde qué ángulo comprimí:** solo el delta frente al 22-dic y la aplicación del filtro de dos puertas sobre las recomendaciones de IA.
+
+**Vigencia:** **vida corta** para las métricas de 28d; **vida media** para el filtro de dos puertas frente a recomendaciones superficiales de IA.
+
+## [2026-12-24] Economía real del canal (ingresos nov-2026): el largo técnico en computadora sostiene el dinero
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md` (cifras completas en [[absadev]]).
+
+- **Desacoplamiento confirmado entre crecimiento y dinero:** Publicaciones/carruseles y Shorts traen alcance y subs (+427 subs en Posts, vistas +125% en nov), pero **diluyen el RPM** (\$8.69 → \$4.90 MXN, −44%; Posts rinden ~MX\$0.03/1k). El dinero real viene del **catálogo largo evergreen de Flutter + IA / backend** (`zYvvLj-4iN4`, `jmhxyr75fuU`, `KqK1rMaZxQQ` = 35% de ingresos) visto en **computadora (6% vistas → 29% ingresos)**, **YouTube Premium (32%, +80%)**, **España (14%→25%)** y **EE.UU. (3%→17%)**.
+- **Doble confirmación contra recortar clips del podcast:** en [[episodio-029-supabase-vs-firebase]], el largo generó **\$4.53 MXN** en noviembre contra **\$0.72 MXN** de los 7 clips juntos (**6.3× más**), sumándose al cierre por retención (25.8% vs. >51%).
+- **Cautela sobre la táctica de Ask Studio ("Shorts → largo"):** el **tema y formato** (largos técnicos de flujos reales con Flutter + Claude o Firebase/Supabase) están 100% validados por los datos; sin embargo, el **mecanismo** de empujar audiencia desde Shorts hacia largos midió **0 vistas** el 15-oct (aún pendiente de probar con video relacionado + CTA explícito). Hoy los largos monetizan por **Búsqueda y catálogo evergreen en escritorio**, no por arrastre desde Shorts.
+- **Implicación para el Objetivo #9 ([[objetivos-vida-2026-2027]], 200 → 1,000 MXN/mes):** con MX\$36.50–40.20/mes el canal está en ~20% del primer escalón; mover AdSense/Premium exige publicar **1–2 largos técnicos buscables al mes** (empezando en enero por _Flutter vs React Native 2027_ + un largo de flujo real _Flutter + Claude Code / ahorro de tokens y arquitectura_), no más volumen de Shorts ni carruseles.
+
+**Desde qué ángulo comprimí:** crucé la estructura de ingresos/RPM de noviembre con la estrategia de formatos, la regla de dos puertas y el Objetivo #9.
+
+**Vigencia:** **vida corta** para montos de noviembre; **vida media-larga** para la estructura desktop/Premium/EE.UU./España y la tesis de largos evergreen.
+
+## [2026-12-24] Cuatro ideas de video de Ask Studio: cruce contra el backlog y priorización
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-ideas-videos-2026-12-24.md` (Ask Studio / Gemini de YouTube Studio; confianza baja: son ideas generadas por IA, no demanda verificada comentario por comentario en `raw/`).
+
+| Idea de Ask Studio | Cruce con el wiki y datos del canal | Prioridad / acción |
+| --- | --- | --- |
+| **1. Cómo monetizar una app en Flutter con suscripciones y anuncios sin morir en el intento** | Ya tiene guion escrito: **D (_Stripe vs pagos in-app_)** en [[comparaciones-moviles-guiones-sesion-25-oct]] (previsto ~feb-2027) + `M1` en [[guiones-feedback-daniel-dic-2026]]. Alineado con los largos evergreen de Flutter que sostienen ingresos ([[absadev]]). | **Alta (con recorte).** Quitar **anuncios** (no hay experiencia real documentada en [[fitexe]]; rompería "habla de lo que te pasa") y separar **notificaciones con la app cerrada** a un Short de Serie 4 (en FitExe sí existe Firebase Messaging). Requiere OK de [[carlos-emilio-blanco]] para hablar de cobro/negocio de FitExe y mantener la regla de [[daniel]] (enseñar a cobrar, nunca presumir). |
+| **2. Cómo hacer que tu app creada con IA no parezca hecha por IA** | Conecta con el #1 en ingresos de nov-2026 (`zYvvLj-4iN4`, _Flutter + Claude_, \$5.31 MXN), el carrusel _"Design system en 20 minutos"_ (18,854 vistas), y `docs/ui-guidelines.md` / atomic design de [[fitexe]]. Sin guion aún. | **Media.** Excelente candidato para **2.º largo de Q1 (feb/mar)** aterrizado a design system y componentes reales en Flutter + Claude Code (evitando humo estético genérico). |
+| **3. Tests adversariales en Claude Code para que la IA no apruebe código roto** | Ya tiene evidencia vivida y documentada en [[prs-a-la-primera]] (el límite de `verify` revisándose contra su propia prosa, mocks que dan falsos verdes y *mutation testing* / *break checks*). Conecta con [[carrusel-claude-code-27-trucos]] (55.5K vistas) y [[carrusel-ai-evals]] / [[serie-evals]], nace de una recomendación de la comunidad (Serie 4), encaja con el eje "sin humo" validado por `EyWKHQxEDDQ` (+3 subs, 4.85 SPV) y apunta al largo técnico en computadora que monetiza mejor. | **#1 — Mejor idea nueva.** No requiere permiso externo y se **fusiona** con la línea #2 de "arquitectura y calidad con Claude Code" del 22-dic en vez de abrir un frente adicional ([[patron-de-terminacion]]). |
+| **4. De cero a la App Store con Flutter usando Claude Code paso a paso** | Alto costo de producción para el presupuesto de 4–6 h/semana (riesgo de quedar a medias por [[patron-de-terminacion]], como el caso Swift), formato tutorial genérico y hoy [[fitexe]] distribuye vía Firebase App Distribution / `fastforge` sin un lanzamiento activo a App Store registrado. | **Baja / posponer.** Solo grabarla si coincide con subir una app real propia. |
+
+**Lectura táctica:** no desplazar el largo ancla de enero (**_Flutter vs React Native 2027_**, ya guionizado, ante la caída de −33.5% en catálogo largo). Para el siguiente largo, elegir entre **Idea 3 (Tests adversariales en Claude Code)** o **Idea 1 recortada (Guion D: Stripe vs pagos in-app)** y sostener el techo de 1–2 largos técnicos al mes sin multiplicar frentes.
+
+**Desde qué ángulo comprimí:** crucé las cuatro sugerencias de IA contra la evidencia vivida en el wiki, la estructura real de ingresos en escritorio de noviembre, los guiones ya escritos y las restricciones de foco ([[patron-de-terminacion]], 4–6 h/semana).
+
+**Vigencia:** **vida corta** para las ideas/intereses sugeridos por IA; **vida media-larga** para los criterios de filtro (experiencia vivida, presupuesto 4–6 h/sem, foco de [[patron-de-terminacion]] y largos técnicos en escritorio).

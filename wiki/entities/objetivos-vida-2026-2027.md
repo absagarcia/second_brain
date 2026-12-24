@@ -3,8 +3,12 @@ title: Objetivos de vida 2026-2027
 type: entity
 domain: [finance, fitness, blackicelabs, swe, fitexe, books, reflections]
 created: 2026-08-25
-updated: 2026-11-10
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md (Ask Studio ingresos nov-2026: cierra Pregunta 4/YPP y actualiza estado del Obj. 9)
+    fact_date: 2026-11-30
+    ingest_date: 2026-12-24
+    confidence: medium
   - path: raw/fitness/strava-historial-completo-2026-11-10/
     fact_date: 2024-10-27 → 2026-11-10
     ingest_date: 2026-11-10
@@ -464,3 +468,9 @@ el filo, ver [[objetivos-carrera-2026-2027]].
 > pérdida de grasa se frenó a menos de la mitad desde agosto (≈−0.7 pts/mes) y a ese ritmo
 > llega a ≈24% el 31-dic y al 20% hacia fines de junio de 2027. **Deja de estar en tendencia:
 > ya no es el único objetivo verificado en camino.** Ver [[composicion-corporal-2026]].
+
+## [2026-12-24] Pregunta 4 cerrada (YPP confirmado) y estado de los objetivos 7 y 9
+
+- **Pregunta 4 cerrada (monetización / YPP):** el canal **sí está dentro del YPP**, confirmado primero el 22-dic en Studio (`MXN 36.50` en 24-nov → 21-dic) y desglosado hoy en el reporte de noviembre (**MX\$40.20** vs. **MX\$37.48** en octubre; 68% publicidad / 32% YouTube Premium; ver [[absadev]]).
+- **Objetivo 9 (200 → 1,000 MXN/mes de YouTube):** con la serie medida (jul ~MX\$28.5–33.0 → oct MX\$37.48 → nov MX\$40.20 → 24-nov–21-dic MX\$36.50), el canal está en **~20% del hito intermedio de 200 MXN/mes** (4% de los 1,000 MXN). Los carruseles y Shorts no mueven esta meta (RPM bajó de \$8.69 a \$4.90 MXN); solo la mueven los videos largos técnicos vistos en computadora.
+- **Objetivo 7 (8K → 10K subs YouTube):** el hito intermedio de **8K ya se cruzó** (**8,410 subs** confirmados por API el 22-dic, con +533 netos en la ventana móvil al 23-dic vía carruseles en Publicaciones; faltan ~1,550–1,590 para 10K).

@@ -3,8 +3,12 @@ title: "Carrusel @absa.ai — Certificación Claude Developer: 8 temas que sí v
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md (Ask Studio / Gemini, 28d al 23-dic — actualiza CSeuEbVhSwM a 729 vistas y 61.9% se quedaron)
+    fact_date: 2026-12-23
+    ingest_date: 2026-12-24
+    confidence: low   # cifra de primera parte del Short dentro de un resumen generado por IA
   - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Shorts — `CSeuEbVhSwM` con 63.9% se quedaron y +4 subs en 24 h)
     fact_date: 2026-12-21
     ingest_date: 2026-12-22
@@ -67,6 +71,8 @@ Certificación Claude Developer 🤯 Los 8 temas que vienen en el examen, explic
 >
 > - **Carrusel (YouTube Posts):** **832 impresiones**, **30 me gusta** (1.1% tasa de like en Modo Avanzado al 21-dic) y **1 comentario** (en la prueba de respuesta A/B/C/D). Reevaluar a los 7 días (~28-dic).
 > - **Short acompañante (`CSeuEbVhSwM`, _"Certificación Claude Developer: me da miedo no pasarla"_, 1:04, publicado 21-dic 20:00):** **290 vistas** en `/videos/short` (199 en Modo Avanzado al 21-dic, 122 vistas interesadas), **63.9% se quedaron para mirar** (el más alto de cualquier Short nuevo del trimestre), 42.8% reproducido (0:27), 6 likes y **+4 suscriptores** en 24 h (SPV ~20.1; ventana completa de 14 días evaluable el 2027-01-07). Primera señal (n = 1) del puente carrusel + Short en tono confesión.
+>
+> **Actualización 2026-12-24 (~72 h, Ask Studio — ⚠️ vida corta, ventana incompleta):** `CSeuEbVhSwM` subió de 199/290 vistas (22-dic) a **729 vistas** manteniendo **61.9% se quedaron para mirar** (solo −2 pp desde el 63.9% de las primeras 24 h al multiplicar ×2.5–3.7 su alcance). Ask Studio no reporta suscriptores acumulados ni % reproducido, ni actualiza las cifras del carrusel (`Ugkxg3P9Jp5Wu3JNqB6W97PzpIBwOeEDINjT`). Mantener evaluación asentada a 7 días para el carrusel (~28-dic) y a 14 días para el Short (**2027-01-07**).
 
 - Confirmar la v1.1 en el Partner Academy con la cuenta del trabajo.
 - Registrar resultados asentados a los 7 días (~28-dic), en especial comentarios con letra (A/B/C/D) y si hubo promoción pagada.
