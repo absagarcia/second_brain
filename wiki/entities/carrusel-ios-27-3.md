@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — iOS 27.3: Siri por fin hace cosas"
 type: entity
 domain: [blackicelabs]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, ventana 2026-11-22 → 2026-12-19)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-ios-27-3-17-novedades-2026-12-15.pdf
     fact_date: 2026-12-15   # "1 day ago" en el PDF; iOS 27.3 salió el 2026-12-14
     ingest_date: 2026-12-17
@@ -73,8 +81,13 @@ oficial, gratis y open source), la audiencia es **usuario de iPhone, no dev**, y
 (Apple). Si funciona, no se va a poder separar qué lo causó. Además es alcance prestado casi seguro: vive de
 la novedad de la actualización, así que conviene publicarlo pronto.
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el viernes 2026-12-18** según lo planeado (ID `Ugkxghfdq1MdqTg3X_XYrvKD2_f939n_3rVp`).
+- **Primeras cifras (3 días, ventana incompleta):** **5,718 impresiones** (Studio al 21-dic), **1,398 vistas** (API al 19-dic), **33 me gusta** (0.4% tasa) y **0 comentarios**. Reevaluar a los 7 días (~25-dic).
+
 ## Pendiente
 
-- [ ] Captura de resultados del 2026-12-18 en `raw/blackicelabs/`, y anotar si hubo promoción pagada.
+- [ ] A los 7 días (~25-dic): datos asentados de YouTube Posts, TikTok e Instagram y anotar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-ios-2030]] · [[carrusel-app-ios-10k]]

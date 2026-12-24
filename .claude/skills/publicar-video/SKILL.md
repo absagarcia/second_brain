@@ -20,7 +20,7 @@ Canal: Absadev (dev en español de México, tono directo). Metas: 10K en YouTube
 4. **Hashtags:** 3 a 5, exactos. `ig-hashtag-strategist`. El tamaño de cada uno se verifica en la app; aquí no se puede.
 5. **Comentario fijado:** una pregunta que conteste cualquiera, no solo quien ya sabe.
 6. Si el video vive en video-agent-lab, guardar todo en su `notas.md`, "Paquete de publicación".
-7. **¿Sirve también como publicación de imágenes?** Entre el 21-nov y el 18-dic de 2026 las publicaciones dieron 341,540 vistas en YouTube y los Shorts 4,909. El carrusel se hace con `carrusel-absa-ai` (plantilla fija y su propio caption: manda ella). `carousel-writer` y `tiktok-photo-mode` solo para revisar el gancho y el orden.
+7. **¿Sirve también como publicación de imágenes?** Entre el 21-nov y el 18-dic de 2026 las publicaciones dieron 341,540 vistas en YouTube y los Shorts 4,909. El carrusel se hace con `carrusel-absa-ai` (plantilla visual fija; el caption, hashtags, SEO y comentario fijado se generan por defecto con las skills de este flujo por plataforma). `carousel-writer`, `hook-writer` y `tiktok-photo-mode` sirven para revisar el gancho y el orden.
 
 ## Qué ignorar de las skills de terceros
 

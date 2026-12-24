@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — 10 repos de GitHub geniales"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-03
-updated: 2026-12-21
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, ventana 2026-11-22 → 2026-12-19)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, ventana 2026-11-21 → 2026-12-18)
     fact_date: 2026-12-18
     ingest_date: 2026-12-21
@@ -61,14 +69,14 @@ Pero también cambia la estructura (lista en vez de una herramienta con instalac
 comparación limpia. Es la primera vez que se publica el mismo día en las 3 redes con fecha fijada de antemano.
 Contexto: [[estrategia-contenido-absadev]].
 
-## Resultado en YouTube Posts (2026-12-21) — ⚠️ dato de vida corta
+## Resultado en YouTube Posts (2026-12-21 / 2026-12-22) — ⚠️ dato de vida corta
 
-**89,841 vistas** al 18-dic, el post más visto de los 31 de la ventana. Sin likes, guardados ni comentarios: la API no los da para posts. Comparación en [[estrategia-contenido-absadev]].
+- **2026-12-21 (API 21-nov → 18-dic):** **89,841 vistas**, el post más visto de los 31 de la ventana. Sin likes, guardados ni comentarios en la API.
+- **2026-12-22 (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** publicado el **domingo 2026-12-06** (un día después del 5-dic planeado arriba; ID `UgkxeFAwU0013Tow3AO02HECmu3SzuIHd0fJ`). **92,179 vistas** (API; **93,539 vistas y 103.5 h** en Studio Contenido), **68,530 impresiones** (17.0% del total de Posts), **499 me gusta** (496 en 28d; 0.4% tasa), **2 comentarios** y **MXN 2.75** de ingreso estimado (~MX$0.03 por cada 1,000 vistas). Sigue siendo el #1 absoluto en alcance y likes del canal. Comparación en [[estrategia-contenido-absadev]].
 
 ## Pendiente
 
-- [ ] Publicar el sábado 5-dic-2026 en TikTok, Instagram y YouTube Posts.
-- [ ] Captura de resultados (TikTok: vistas, guardados, shares, seguidores; Instagram; YouTube: likes e
-  impresiones) en `raw/blackicelabs/`, y si hubo promoción pagada.
+- [x] Publicado en YouTube Posts el 2026-12-06.
+- [ ] Datos de TikTok e Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-mcp-nuevos]] · [[carrusel-app-ios-10k]]

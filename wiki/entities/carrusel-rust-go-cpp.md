@@ -3,8 +3,24 @@ title: "Carrusel @absa.ai — ¿Solo sobreviven Rust, Go y C++?"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, 21-nov → 18-dic)
+    fact_date: 2026-12-18
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md (Ask Studio / Gemini, 28d al 21-dic)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: low
   - path: raw/blackicelabs/medium-only-rust-go-cpp-survive-2026-12-05.md
     fact_date: 2026-12-05
     ingest_date: 2026-12-10
@@ -76,9 +92,18 @@ herramienta oficial y gratis, pero **con la paleta morada original**, así que s
 respecto a la fórmula de AWS. El gancho polémico puede generar comentarios; la audiencia mayoritariamente
 no dev puede no reconocer los lenguajes, por eso la slide 3 explica compilado vs interpretado.
 
+## Resultados (2026-12-21 / 2026-12-22 — YouTube Posts)
+
+*Vida de estas cifras: corta.*
+
+- **Ya publicado — fecha confirmada el 2026-12-13** (ID `UgkxelONMX3c-GvEDLeXkKEUroo6T85iifu-`; actualiza el estado "sin publicar" del 10-dic, que se conserva arriba).
+- **Métricas en YouTube (API 22-nov → 19-dic + Studio 24-nov → 21-dic):** **21,971 vistas** (API; 21,045 al 18-dic), **18,684 impresiones**, **119 me gusta** (0.4% tasa) y **21 comentarios** — **#1 absoluto en comentarios del canal en la ventana** (la mitad exacta de los 42 comentarios acumulados en los 37 posts del mes). Confirma que el ángulo de debate con datos dispara Activation mucho mejor que las listas de herramientas.
+- **Ask Studio / Gemini (22-dic):** lo señala como uno de los 3 temas que detonaron el tráfico en el feed de Shorts y la Búsqueda (+703%), y recomienda grabar una versión en Short/video largo para convertir audiencia nueva en recurrente. Ver [[estrategia-contenido-absadev]].
+- Siguen faltando guardados y datos de TikTok/IG.
+
 ## Pendiente
 
-- [ ] Confirmar las cifras de Stack Overflow 2026 en la página oficial antes de publicar.
-- [ ] Fecha de publicación y captura de resultados en `raw/blackicelabs/`, y anotar si hubo promoción pagada.
+- [ ] Confirmar las cifras de Stack Overflow 2026 en la página oficial antes de grabar la versión en video.
+- [ ] Datos de TikTok/IG y anotar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-ios-2030]] · [[carrusel-nano-banana-3-devs]]

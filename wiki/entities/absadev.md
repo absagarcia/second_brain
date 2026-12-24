@@ -3,8 +3,32 @@ title: Absadev
 type: entity
 domain: [blackicelabs]
 created: 2026-07-16
-updated: 2026-12-21
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md (Ask Studio / Gemini de YouTube Studio, reporte de ingresos de noviembre 2026 vs. octubre 2026)
+    fact_date: 2026-11-30
+    ingest_date: 2026-12-24
+    confidence: medium   # cifras de primera parte (ingresos, RPM, fuentes, top 3, país y dispositivo) dentro de un resumen generado por IA; la sugerencia táctica final es síntesis de IA (baja)
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md (Ask Studio / Gemini de YouTube Studio, "últimos 28 días" al 2026-12-23)
+    fact_date: 2026-12-23
+    ingest_date: 2026-12-24
+    confidence: low   # síntesis e ideas generadas por IA de la plataforma (recicla por 4.ª vez la cita de tokens UgxGBcmq5ai5HOYCiQN4AaABAg y recomienda alargar ogPOCpDd57s omitiendo su 20% de retención y 0 subs); las cifras globales y por pieza son de primera parte
+  - path: raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md (YouTube Studio: Contenido → Shorts + Estadísticas → Shorts 28d y 90d con "Se quedaron para mirar %", vistas interesadas e ingresos)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high   # primera parte directo de YouTube Studio; cierra % eligió verlo en Shorts desde el 15-oct y confirma 0 Shorts programados
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (yt_report.py + desglose por creatorContentType vía YouTube Analytics API v2, ventana 2026-11-22 → 2026-12-19)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high   # API de primera parte; incluye desglose por tipo y 38 posts
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones — 13 programadas + 37 publicadas — y Estadísticas → Publicaciones 24-nov → 21-dic)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high   # primera parte directo de YouTube Studio; cierra atribución de subs, likes/comentarios de posts e ingresos estimados
+  - path: raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md (Ask Studio / Gemini de YouTube Studio, "últimos 28 días" al 2026-12-21)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: low   # síntesis e ideas generadas por IA de la plataforma (recicla una cita ya reportada el 19-nov); las cifras globales son de primera parte y cuadran en dirección con la API del 21-dic
   - path: raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt (YouTube Analytics API v2, ventana 2026-11-21 → 2026-12-18)
     fact_date: 2026-12-18
     ingest_date: 2026-12-21
@@ -121,7 +145,7 @@ Personal dev-content brand of the user (a full-stack dev). Umbrella brand from w
 social-media work) derives. Spanish-language, LatAm audience.
 
 - YouTube: **@Absadev** — <https://www.youtube.com/@Absadev>
-- TikTok: **absa.dev** — bio *"Documentando mi camino de Dev a AI Engineer"*
+- TikTok: **absa.dev** — bio _"Documentando mi camino de Dev a AI Engineer"_
 
 ## Creator profile (what drives the content)
 
@@ -132,10 +156,10 @@ social-media work) derives. Spanish-language, LatAm audience.
 - **Loves mobile apps / Flutter** ("me mama") — his happy place. **Wants
   to learn Swift.**
   > **Corrección 2026-08-18 — la promesa de Swift, tercer estado.** Lo declarado
-  > el 23-jul (*"voy a aprender Swift"*) sigue sin cumplirse: al mes, el usuario
+  > el 23-jul (_"voy a aprender Swift"_) sigue sin cumplirse: al mes, el usuario
   > reporta que **no lo estudió como quería porque otras prioridades ganaron**, y
   > cambió el guion del video para decirlo en cámara. No se borra lo anterior:
-  > (1) 23-jul se anunció, (2) 9-ago se re-enmarcó a *"una semana **con** Swift"*
+  > (1) 23-jul se anunció, (2) 9-ago se re-enmarcó a _"una semana **con** Swift"_
   > para salvar la fecha, (3) 18-ago se declara detenido. **"Quiere aprender
   > Swift" es un deseo declarado, no una actividad en curso** — y así debe leerse
   > en cualquier página que lo cite. Contenido de vida corta: sujeto a cambiar en
@@ -148,7 +172,7 @@ social-media work) derives. Spanish-language, LatAm audience.
   truly consistent** — see [[estrategia-contenido-absadev]] for why this
   is treated as the #1 lever, not the algorithm.
 - **Most-himself content = comparisons.** He specifically loves doing
-  things like *"Flutter vs React Native"* — and that video was in his
+  things like _"Flutter vs React Native"_ — and that video was in his
   YouTube top-3 by views. Enjoyment and performance coincide there.
 
 ## Goal
@@ -171,9 +195,9 @@ TikTok/Reels; sustainable time budget **4-6 h/week**.
 - 3,926 views — flagged **below the channel's own norm of 14,900–24,000
   views / 28 days** (a slump, not a baseline)
 - 75.6 h watch time; **$33.02** estimated revenue
-- Top recent videos: *"Hoy Argentina le gana a…"* (284 — **off-niche,
-  soccer, not dev**), *"Ya estoy haciendo la tesis…"* (118),
-  *"Flutter vs React Native 20…"* (26)
+- Top recent videos: _"Hoy Argentina le gana a…"_ (284 — **off-niche,
+  soccer, not dev**), _"Ya estoy haciendo la tesis…"_ (118),
+  _"Flutter vs React Native 20…"_ (26)
 
 **TikTok absa.dev (last 60 days):**
 
@@ -181,7 +205,7 @@ TikTok/Reels; sustainable time budget **4-6 h/week**.
 - 34.5K video views (**−56.8%**), 238 profile views, 964 likes,
   **1 comment (−98.8%)**, 147 shares, $0 rewards
 - The single most telling number: **1 comment / 60 days** → the bottleneck
-  is *conversation*, not reach.
+  is _conversation_, not reach.
 
 ## Stats snapshot — ⚠️ SHORT-LIVED DATA (as of 2026-07-28, week 1 of the streak)
 
@@ -194,20 +218,20 @@ time (flat), **MX$28.53** revenue (↓ from $33.02).
 
 **The three videos of batch #1** (published 23 / 25 / 27 jul, every 2 days):
 
-| Video | YouTube | TikTok (2 days earlier) |
-| --- | --- | --- |
-| React Native vs Flutter en 2026 | 183 views, 4 likes, **0 comments** | 670 plays, 40 likes, 0 comments |
-| Amo Flutter… y aun así voy a aprender Swift | 200 views, 2 likes, **2 comments** | 732 plays, 55 likes, **9 comments** |
-| El error de los devs latinos al hablar inglés | **686 views, 20 likes, 5 comments**, 43.3% avg viewed, ranking 4 of 10 | 699 plays, 42 likes, 3 comments |
+| Video                                         | YouTube                                                                | TikTok (2 days earlier)             |
+| --------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------- |
+| React Native vs Flutter en 2026               | 183 views, 4 likes, **0 comments**                                     | 670 plays, 40 likes, 0 comments     |
+| Amo Flutter… y aun así voy a aprender Swift   | 200 views, 2 likes, **2 comments**                                     | 732 plays, 55 likes, **9 comments** |
+| El error de los devs latinos al hablar inglés | **686 views, 20 likes, 5 comments**, 43.3% avg viewed, ranking 4 of 10 | 699 plays, 42 likes, 3 comments     |
 
 **TikTok absa.dev (19–25 jul):** 4K post views (+6.7%), 148 likes (**+70.1%**),
 2 comments (−50%), 3 shares (+50%), 28 profile views (−9.7%), **−2 followers**,
 $0 rewards.
 
-⚠️ **Discrepancy recorded, not reconciled:** TikTok's weekly card says *2
-comments*, but the three videos themselves show 0 + 9 + 3 = 12; and its
-assistant says *"views dropped 11 percent"* while the Métricas clave card says
-*+6.7%*. Different windows or different counting inside TikTok's own UI. Where
+⚠️ **Discrepancy recorded, not reconciled:** TikTok's weekly card says _2
+comments_, but the three videos themselves show 0 + 9 + 3 = 12; and its
+assistant says _"views dropped 11 percent"_ while the Métricas clave card says
+_+6.7%_. Different windows or different counting inside TikTok's own UI. Where
 they conflict, the **per-video numbers** are the ones used below.
 
 > ⚠️ **Tercera inconsistencia de la misma semana, registrada el 2026-08-10.** El
@@ -230,7 +254,7 @@ they conflict, the **per-video numbers** are the ones used below.
 1. **The comment drought broke.** Baseline was **1 comment / 60 days** on
    TikTok — the single number that defined the diagnosis. Week 1: **~19 comments
    across the two platforms**, including 9 on one TikTok. That is the
-   *Activation* leak in [[estrategia-contenido-absadev]]'s AARRR table moving for
+   _Activation_ leak in [[estrategia-contenido-absadev]]'s AARRR table moving for
    the first time. It is also the one metric he can influence directly.
 2. **Retention has not moved.** +8 subs on 4.8K views. Expected at one week —
    noted so the comment win doesn't get read as a subs win.
@@ -245,16 +269,16 @@ they conflict, the **per-video numbers** are the ones used below.
 
 ## Audience finding — the TikTok audience is not a dev audience (2026-07-28)
 
-TikTok's *"Creadores que tus espectadores también miraron"*: **Kale Anderson**
+TikTok's _"Creadores que tus espectadores también miraron"_: **Kale Anderson**
 (3.4M), **Rafa Carbajal** (3M), **apple** (10M), **Klar** (373K fintech) — plus
-a co-viewed post on *"cómo pronunciar correctamente la T en inglés"*. **Not one
+a co-viewed post on _"cómo pronunciar correctamente la T en inglés"_. **Not one
 dev creator on the list.**
 
 Two readings, both worth holding: the audience inherited from 9 years of mixed
 content is general-interest/English-learning/fintech, **not** the dev audience
 the strategy assumes — which would explain flat reach on pure-tech comparisons
 and the pull of the English-at-work angle. Independent support for the
-positioning: *dev × inglés* is the overlap where the existing audience and the
+positioning: _dev × inglés_ is the overlap where the existing audience and the
 intended one actually meet.
 
 ## Stats snapshot — ⚠️ SHORT-LIVED DATA (ventana 2026-07-11 → 2026-08-07)
@@ -270,18 +294,18 @@ intended one actually meet.
 
 **Canal (@absadev, ventana de 28 días):**
 
-| Métrica | Valor | vs. periodo anterior |
-| --- | ---: | --- |
-| Suscriptores totales | **7,850** | ↓ desde 7,861 (28-jul) |
-| Altas / bajas | **+17 / −16 = +1 neto** | +8 neto el 28-jul |
-| **SPV** (subs netos / 1.000 vistas) | **0.21** | 1.67 (28-jul), 1.78 (16-jul) |
-| Vistas | 4,670 | +39% |
-| Minutos vistos | 4,615 | |
-| Duración media | 1m 40s (27.3%) | |
-| Comentarios | **8** | +33% |
-| Shares | 10 | |
-| Videos publicados | **20** | |
-| Catálogo total | 898 videos | |
+| Métrica                             |                   Valor | vs. periodo anterior         |
+| ----------------------------------- | ----------------------: | ---------------------------- |
+| Suscriptores totales                |               **7,850** | ↓ desde 7,861 (28-jul)       |
+| Altas / bajas                       | **+17 / −16 = +1 neto** | +8 neto el 28-jul            |
+| **SPV** (subs netos / 1.000 vistas) |                **0.21** | 1.67 (28-jul), 1.78 (16-jul) |
+| Vistas                              |                   4,670 | +39%                         |
+| Minutos vistos                      |                   4,615 |                              |
+| Duración media                      |          1m 40s (27.3%) |                              |
+| Comentarios                         |                   **8** | +33%                         |
+| Shares                              |                      10 |                              |
+| Videos publicados                   |                  **20** |                              |
+| Catálogo total                      |              898 videos |                              |
 
 **Fuentes de tráfico:** Feed de Shorts 46% · Búsqueda YouTube **33.4%** ·
 Sugeridos + Browse **8.8%** · Suscripciones 5% · resto <3% c/u.
@@ -291,7 +315,7 @@ Sugeridos + Browse **8.8%** · Suscripciones 5% · resto <3% c/u.
 1. **La conversión se cayó, y las bajas son la historia.** 17 altas contra 16
    bajas. El SPV de **0.21** ya no cae cerca de las referencias de este canal
    (1.67 / 1.78) sino cerca de la de [[absa-garcia]] (0.11), que es el caso
-   catastrófico. El muro de *Retention* no solo no se movió: el canal ahora
+   catastrófico. El muro de _Retention_ no solo no se movió: el canal ahora
    también pierde a quien ya estaba. Los subs totales bajaron 11 desde el 28-jul.
 2. **El ritmo se salió del plan.** 20 videos en 28 días ≈ 5/semana, contra la
    cadencia adoptada el 28-jul (batch de 4 cada 2 días ≈ 3.5/semana, 14 en la
@@ -301,22 +325,23 @@ Sugeridos + Browse **8.8%** · Suscripciones 5% · resto <3% c/u.
    más" — y el modo histórico de fallo es abandonar por agotamiento.
 3. **Alcance y conversión van al revés** (comparación a misma edad, 14 días):
 
-   | Video | Vistas | SPV | Coment. |
-   | --- | ---: | ---: | ---: |
-   | Amo Flutter… voy a aprender Swift | 211 | **9.48** | 1 |
-   | Ya estoy haciendo la tesis | 182 | **5.49** | 2 |
-   | La garantía de Xiaomi tarda mucho | 890 | 1.12 | 3 |
-   | **El error de los devs latinos al hablar inglés** | **732** | **0.00** | 1 |
-   | React Native vs Flutter 2026 | 191 | 0.00 | 0 |
+   | Video                                             |  Vistas |      SPV | Coment. |
+   | ------------------------------------------------- | ------: | -------: | ------: |
+   | Amo Flutter… voy a aprender Swift                 |     211 | **9.48** |       1 |
+   | Ya estoy haciendo la tesis                        |     182 | **5.49** |       2 |
+   | La garantía de Xiaomi tarda mucho                 |     890 |     1.12 |       3 |
+   | **El error de los devs latinos al hablar inglés** | **732** | **0.00** |       1 |
+   | React Native vs Flutter 2026                      |     191 |     0.00 |       0 |
 
    Los que convierten son los **personales/journey** (mitad pikacodes); los que
    traen alcance no dejan suscriptor. Ver la corrección registrada en
    [[estrategia-contenido-absadev]] sobre el video de inglés.
    ⚠️ **n = 1-2 por categoría**, por debajo del umbral de ~5 para concluir sobre
    un formato. Señal que contradice la lectura previa, no refutación.
+
 4. **Los comentarios no sostuvieron el repunte.** 8 en 28 días sobre 20 videos =
    **0.4 por video**. La semana 1 había marcado ~19 en 7 días entre ambas
-   plataformas. *Activation* sigue siendo la etapa que se mueve, pero no se
+   plataformas. _Activation_ sigue siendo la etapa que se mueve, pero no se
    consolidó.
 5. **El contenido fuera de nicho sigue publicándose** — corrección #1 del
    16-jul, aún sin aplicar. Argentina-Inglaterra (289 vistas, 0 SPV) y los dos de
@@ -347,9 +372,9 @@ de la ventana todavía no tienen 14 días cumplidos y quedan sin juzgar.
 > ⚠️ **Caveats del export, antes de leer nada:**
 >
 > 1. **Los CSV no traen año.** Para las series diarias es inequívoco (2026), pero
->    en `Content.csv` la columna *Post time* dice "April 3", "September 14",
+>    en `Content.csv` la columna _Post time_ dice "April 3", "September 14",
 >    "December 6", "March 25" — de años anteriores, sin decir cuál. Los IDs de
->    video lo acotan (el de *GM* es de 2023), pero **las fechas de los videos
+>    video lo acotan (el de _GM_ es de 2023), pero **las fechas de los videos
 >    antiguos quedan sin año confirmado.**
 > 2. **`Content.csv` trae 15 videos, no el catálogo.** Es una selección de TikTok
 >    (mezcla top histórico + publicaciones recientes). No sirve para promedios
@@ -362,13 +387,13 @@ de la ventana todavía no tienen 14 días cumplidos y quedan sin juzgar.
 **Volumen (Overview, 60 días):** 32,349 vistas · 271 vistas de perfil · 914 likes
 · 33 comentarios · 78 shares.
 
-| Métrica | 10-jun → 09-jul | 10-jul → 08-ago | Δ |
-| --- | ---: | ---: | --- |
-| Vistas/día | 397 | **681** | **+72%** |
-| Comentarios | **−6** (netos) | **39** | ⬆️ |
-| Shares por 1.000 vistas | 5.37 | **0.69** | **−87%** |
-| Vistas de perfil | 70 | 201 | +187% |
-| Engagement (L+C+S / vistas) | 2.74% | 3.42% | +25% |
+| Métrica                     | 10-jun → 09-jul | 10-jul → 08-ago | Δ        |
+| --------------------------- | --------------: | --------------: | -------- |
+| Vistas/día                  |             397 |         **681** | **+72%** |
+| Comentarios                 |  **−6** (netos) |          **39** | ⬆️       |
+| Shares por 1.000 vistas     |            5.37 |        **0.69** | **−87%** |
+| Vistas de perfil            |              70 |             201 | +187%    |
+| Engagement (L+C+S / vistas) |           2.74% |           3.42% | +25%     |
 
 **Seguidores (02 → 08-ago):** 4,524 → **4,535** = **+11 en 7 días** (~1.6/día).
 
@@ -387,36 +412,36 @@ de recurrentes **subió a lo largo de la ventana**: ~16% el 02–03 ago, 43% el
 
 **Videos (`Content.csv`, acumulado de por vida, ordenado por vistas):**
 
-| Vistas | Likes | Com. | Sh. | Eng. | Publicado | Video |
-| ---: | ---: | ---: | ---: | ---: | --- | --- |
-| **139,473** | 759 | 14 | 45 | 0.59% | 3 abr (≈2023) | ¿Qué significa GM? (cripto/web3) |
-| 10,072 | 244 | 5 | 4 | 2.51% | 14 sep | ¿El iPad ya sirve para programar? |
-| 7,865 | 228 | 6 | 8 | 3.08% | 12 may | Café Juan de Chapultepec (vibecodear) |
-| 6,601 | 162 | 13 | 28 | 3.08% | 11 jul | Cafetería en GDL para home office |
-| 5,904 | 172 | 1 | 1 | 2.95% | 6 dic | iPad para gestionar un negocio |
-| 2,573 | 57 | 2 | 1 | 2.33% | 25 mar | MacBook para firmar apps iOS |
-| 970 | 17 | 3 | 0 | 2.06% | 4 abr | Anuncio serie clean architecture |
-| **809** | 57 | **9** | 1 | **8.28%** | 23 jul | Amo Flutter… y aun así aprenderé Swift |
-| 774 | 44 | 3 | 0 | 6.07% | 25 jul | La salsa en las juntas en inglés |
-| 610 | 26 | 4 | 1 | 5.08% | 6 ago | Me llegó mi sudadera de creador |
-| 565 | 31 | 0 | 0 | 5.49% | 31 jul | Chamba Gringa #2 — pedir ayuda |
-| 553 | 38 | 2 | 0 | 7.23% | 29 jul | Chamba Gringa #1 — 3 frases |
-| 447 | 31 | 1 | 3 | 7.83% | 5 ago | Swift: ¿curso de paga o gratis? |
-| **348** | 30 | 4 | 0 | **9.77%** | 3 ago | Chamba Gringa #3 — la daily |
-| 345 | 24 | 3 | 0 | 7.83% | 7 ago | 9 años haciendo contenido (flagship) |
+|      Vistas | Likes |  Com. | Sh. |      Eng. | Publicado     | Video                                  |
+| ----------: | ----: | ----: | --: | --------: | ------------- | -------------------------------------- |
+| **139,473** |   759 |    14 |  45 |     0.59% | 3 abr (≈2023) | ¿Qué significa GM? (cripto/web3)       |
+|      10,072 |   244 |     5 |   4 |     2.51% | 14 sep        | ¿El iPad ya sirve para programar?      |
+|       7,865 |   228 |     6 |   8 |     3.08% | 12 may        | Café Juan de Chapultepec (vibecodear)  |
+|       6,601 |   162 |    13 |  28 |     3.08% | 11 jul        | Cafetería en GDL para home office      |
+|       5,904 |   172 |     1 |   1 |     2.95% | 6 dic         | iPad para gestionar un negocio         |
+|       2,573 |    57 |     2 |   1 |     2.33% | 25 mar        | MacBook para firmar apps iOS           |
+|         970 |    17 |     3 |   0 |     2.06% | 4 abr         | Anuncio serie clean architecture       |
+|     **809** |    57 | **9** |   1 | **8.28%** | 23 jul        | Amo Flutter… y aun así aprenderé Swift |
+|         774 |    44 |     3 |   0 |     6.07% | 25 jul        | La salsa en las juntas en inglés       |
+|         610 |    26 |     4 |   1 |     5.08% | 6 ago         | Me llegó mi sudadera de creador        |
+|         565 |    31 |     0 |   0 |     5.49% | 31 jul        | Chamba Gringa #2 — pedir ayuda         |
+|         553 |    38 |     2 |   0 |     7.23% | 29 jul        | Chamba Gringa #1 — 3 frases            |
+|         447 |    31 |     1 |   3 |     7.83% | 5 ago         | Swift: ¿curso de paga o gratis?        |
+|     **348** |    30 |     4 |   0 | **9.77%** | 3 ago         | Chamba Gringa #3 — la daily            |
+|         345 |    24 |     3 |   0 |     7.83% | 7 ago         | 9 años haciendo contenido (flagship)   |
 
 ### Lo que dice este export
 
 1. **TikTok convierte ~7.6× mejor que YouTube ahora mismo.** +11 seguidores sobre
    6,865 vistas (02–08 ago) = **1.60 seguidores por 1.000 vistas**; excluyendo el
    pico del 03-ago sube a 2.86. El SPV de YouTube en la ventana paralela es
-   **0.21**. El muro de *Retention* documentado arriba **es un muro de YouTube**,
+   **0.21**. El muro de _Retention_ documentado arriba **es un muro de YouTube**,
    no del creador: la misma persona, los mismos videos recortados, y una
    plataforma sí retiene. ⚠️ Un follow de TikTok no vale lo mismo que una
    suscripción de YouTube (fricción mucho menor), así que la comparación es de
    dirección, no de equivalencia — pero la diferencia es de un orden de magnitud
    y la estrategia tiene a YouTube como plataforma casa.
-2. **En TikTok, *Activation* sí se consolidó.** 1 comentario en 60 días era la
+2. **En TikTok, _Activation_ sí se consolidó.** 1 comentario en 60 días era la
    línea base del 16-jul. Ahora: **39 comentarios en 30 días** (10-jul → 08-ago),
    sostenidos, no un pico de una semana. Esto **contradice** la lectura del mismo
    día sobre YouTube ("Activation no consolidó", 8 comentarios / 28 días). Las dos
@@ -431,13 +456,13 @@ de recurrentes **subió a lo largo de la ventana**: ~16% el 02–03 ago, 43% el
    pequeños rinden **5–10% de engagement**; los grandes, 0.59–3%. Es el mismo
    patrón que la API de YouTube encontró entre alcance y SPV, ahora en otra
    plataforma y con otra métrica. Deja de ser una casualidad de n bajo.
-5. **Los shares se desplomaron −87% por vista** (5.37 → 0.69 por 1.000). *Referral*
+5. **Los shares se desplomaron −87% por vista** (5.37 → 0.69 por 1.000). _Referral_
    estaba marcado ✅ sano con 147 shares el 16-jul; los tres videos de Chamba
    Gringa tienen **0, 0 y 0 shares**. Nadie reenvía el contenido nuevo. Es una
    regresión que ninguna lectura anterior había detectado, y en TikTok el share es
    el vector de distribución.
 6. **El pico del 03-ago (3,284 vistas, 2,434 espectadores nuevos) no es del video
-   de ese día.** Ese día publicó *Chamba Gringa #3*, que lleva **348 vistas de por
+   de ese día.** Ese día publicó _Chamba Gringa #3_, que lleva **348 vistas de por
    vida**. ⚠️ **Inferencia, no dato del export:** el pico viene de catálogo antiguo
    resurgiendo, no de publicar. TikTok no expone el desglose por video/día en este
    export, así que no se puede confirmar cuál.
@@ -470,7 +495,7 @@ que ya están arriba. Dos cosas que cambian cómo leer esta página:
    de ranking: la duración media (1m 40s = 27.3%)**, junto con los likes. Los
    suscriptores, comentarios y shares — las métricas sobre las que se construyó
    toda la lectura AARRR — **no aparecen en la lista.** El SPV sigue siendo el
-   indicador correcto del *objetivo* (comunidad), pero no es lo que decide el
+   indicador correcto del _objetivo_ (comunidad), pero no es lo que decide el
    alcance. El 27.3% es el candidato de la doctrina para explicar el
    **8.8% de Sugeridos+Browse**.
 2. **El 33.4% de Búsqueda es el dato más explotable de esta página.** YouTube
@@ -478,7 +503,7 @@ que ya están arriba. Dos cosas que cambian cómo leer esta página:
    los títulos deberían llevar la consulta buscable delante del número de serie.
    Ver el punto 5 en [[estrategia-contenido-absadev]].
 
-⚠️ Y sube la prioridad del **export de Studio**: el *% que eligió verlo* (CTR) es
+⚠️ Y sube la prioridad del **export de Studio**: el _% que eligió verlo_ (CTR) es
 señal de ranking confirmada para Shorts, y sigue siendo el único número capaz de
 separar "falla por empaquetado" de "falla por distribución".
 
@@ -515,14 +540,16 @@ que aún no se había grabado.
 **Lo que esto destapa sobre el expediente, no sobre el canal:** hasta hoy esta
 página tenía snapshot de YouTube por API y export nativo de TikTok, y **no
 mencionaba Instagram ni una sola vez**. La estrategia trata Reels como destino de
-*repurpose* ("un esfuerzo, tres plataformas") y nada más. La plataforma sin un
+_repurpose_ ("un esfuerzo, tres plataformas") y nada más. La plataforma sin un
 solo dato registrado es la que produjo la primera entrada real de audiencia hacia
 el contenido.
 
 No cambia ningún número —no hay números que cambiar— pero **sí cambia qué medir
 después**: no existe línea base de Instagram (alcance, seguidores, franja
 horaria, ni conversión a perfil), así que los horarios de publicación del batch
+
 # 5 en esa plataforma están puestos por default, no por medición. Petición de dato
+
 pendiente, del mismo tipo que el export de Studio abierto desde el 10-ago.
 
 ⚠️ Es **un solo DM**. Basta para nombrar el hueco de medición; no basta para
@@ -530,9 +557,9 @@ concluir que Instagram convierte mejor que las otras dos.
 
 ## Long-form: a proven format already exists (2026-07-22)
 
-The user has run interview podcasts since 2020 — *Café con Absa* reached
+The user has run interview podcasts since 2020 — _Café con Absa_ reached
 **Listen Score 29 (top 10% of all podcasts)** before Spotify closed it,
-and *Coffee and Code* applied the same coffee-interview format
+and _Coffee and Code_ applied the same coffee-interview format
 specifically to software development. See [[absa-garcia]] for the full
 podcast history.
 
@@ -545,17 +572,17 @@ not a skill to acquire, it's a dormant one** — 27+ episodes of evidence.
 > formato dormido desde 2023: se detuvo hace 63 días. Y es un **banco de
 > guiones ya escritos y ya dichos en voz alta** sobre los mismos pilares de
 > este canal, con datos de qué tema funcionó.
-It also doubles as the "one collaboration" growth lever in
-[[estrategia-contenido-absadev]]'s 90-day plan, since every guest brings
-their own audience. Candidate direction for Absadev's long-form, pending
-the CSV data before committing.
+> It also doubles as the "one collaboration" growth lever in
+> [[estrategia-contenido-absadev]]'s 90-day plan, since every guest brings
+> their own audience. Candidate direction for Absadev's long-form, pending
+> the CSV data before committing.
 
 ## Primer feedback cualitativo de un espectador no-dev (2026-08-19)
 
 Un amigo del padre del usuario — **médico, 60+ años** — ve los shorts y dice
 sentirse **perdido**: no sabe de IA. Es el primer testimonio directo de un
 espectador registrado en esta página, y **confirma desde fuera** el hallazgo del
-export de TikTok del 10-ago (*el motor de alcance de la cuenta es no-dev*), que
+export de TikTok del 10-ago (_el motor de alcance de la cuenta es no-dev_), que
 hasta ahora era una inferencia sobre agregados.
 
 ⚠️ **Es n = 1 y es prueba ruidosa:** se sabe de esta persona porque tiene acceso
@@ -579,10 +606,10 @@ batch #7.
 le pasa en vez de hablar sobre aprender**. Converge con la tabla de SPV de la
 ventana del 10-ago (confesión 9.48 / tesis 5.49 contra 0.00 en los tips) **sin
 haber visto esos números**, y con la promesa de Swift documentada arriba, que es
-el caso donde "hablar de aprender" convirtió altísimo *y* quedó a deber.
+el caso donde "hablar de aprender" convirtió altísimo _y_ quedó a deber.
 
 ⚠️ Es n = 1 y es opinión de un par, no de la audiencia — el eje que la medición
-sí respalda es *contar vs. enseñar* y *hecho vivido vs. promesa futura*, no
+sí respalda es _contar vs. enseñar_ y _hecho vivido vs. promesa futura_, no
 "aprender" como tema. La regla de guion que sale de esto, y su choque con el
 espectador de 60+ del 19-ago, están en [[estrategia-contenido-absadev]].
 
@@ -590,11 +617,11 @@ espectador de 60+ del 19-ago, están en [[estrategia-contenido-absadev]].
 
 De [[objetivos-vida-2026-2027]] (dictado por el usuario, 2026-08-25):
 
-| Meta | Hito intermedio | Último dato | Ritmo medido | Lectura |
-| --- | --- | --- | --- | --- |
-| 10K subs YouTube | **8K** (*"faltan como 140"*) | 7,850 (10-ago) | **−11 en 28 días** | 🔴 signo contrario |
-| 10K seguidores TikTok | **5K** (*"faltan como 430"*) | 4,535 (08-ago) | **+11 en 7 días** | 🟡 ≈ may-2027 |
-| Ingreso de YouTube | **200 MXN/mes** → 1,000 | — | monetización sin confirmar | ❓ |
+| Meta                  | Hito intermedio              | Último dato    | Ritmo medido               | Lectura            |
+| --------------------- | ---------------------------- | -------------- | -------------------------- | ------------------ |
+| 10K subs YouTube      | **8K** (_"faltan como 140"_) | 7,850 (10-ago) | **−11 en 28 días**         | 🔴 signo contrario |
+| 10K seguidores TikTok | **5K** (_"faltan como 430"_) | 4,535 (08-ago) | **+11 en 7 días**          | 🟡 ≈ may-2027      |
+| Ingreso de YouTube    | **200 MXN/mes** → 1,000      | —              | monetización sin confirmar | ❓                 |
 
 **Su percepción de dónde está es correcta** —"como 140" y "como 430" cuadran
 con los snapshots de agosto—, pero la lista no registra que **una de las dos
@@ -610,8 +637,8 @@ YouTube y la tracción está en TikTok.**
 dentro del YPP, y **en todo el expediente no hay un solo dato de monetización**
 — ni si el canal está monetizado, ni RPM, ni horas de visualización. Los 1,000
 MXN (~50 USD) al RPM típico de audiencia mexicana implicarían **decenas de
-miles de vistas mensuales sostenidas**, pero eso es *derivación mía sobre un
-RPM supuesto*, no un dato: se marca como tal y no se planifica sobre ello.
+miles de vistas mensuales sostenidas**, pero eso es _derivación mía sobre un
+RPM supuesto_, no un dato: se marca como tal y no se planifica sobre ello.
 
 ## Stats snapshot — ⚠️ SHORT-LIVED DATA (ventana 2026-07-27 → 2026-08-23, `yt_report.py`)
 
@@ -622,17 +649,17 @@ RPM supuesto*, no un dato: se marca como tal y no se planifica sobre ello.
 
 **Canal (28 días):**
 
-| Métrica | Valor | vs. periodo anterior |
-| --- | ---: | --- |
-| Suscriptores totales | **7,850** | — |
-| Altas / bajas | **+17 / −21 = −4 neto** | +1 neto (ventana 07-08→10-08) |
-| **SPV** | **−1.11** | 0.21 (10-ago), 1.67 (28-jul), 1.78 (16-jul) |
-| Vistas | **3,589** | **−26%** |
-| Comentarios | **5** | **−62%** |
-| Shares | 13 | |
-| Likes | 54 | |
-| Videos publicados | **20** | ~5/semana, sigue 43% sobre la cadencia de ~3.5/semana adoptada el 28-jul |
-| Minutos vistos | 4.395 | duración media 1m49s (26.2%) |
+| Métrica              |                   Valor | vs. periodo anterior                                                     |
+| -------------------- | ----------------------: | ------------------------------------------------------------------------ |
+| Suscriptores totales |               **7,850** | —                                                                        |
+| Altas / bajas        | **+17 / −21 = −4 neto** | +1 neto (ventana 07-08→10-08)                                            |
+| **SPV**              |               **−1.11** | 0.21 (10-ago), 1.67 (28-jul), 1.78 (16-jul)                              |
+| Vistas               |               **3,589** | **−26%**                                                                 |
+| Comentarios          |                   **5** | **−62%**                                                                 |
+| Shares               |                      13 |                                                                          |
+| Likes                |                      54 |                                                                          |
+| Videos publicados    |                  **20** | ~5/semana, sigue 43% sobre la cadencia de ~3.5/semana adoptada el 28-jul |
+| Minutos vistos       |                   4.395 | duración media 1m49s (26.2%)                                             |
 
 **Fuentes de tráfico:** Búsqueda 42.2% (1.512) · Feed de Shorts 29% (1.033) ·
 Suscripciones 9% (328) · Página del canal 4% (142) · Relacionados 4% (135) ·
@@ -690,13 +717,13 @@ el sesgo de "el video viejo gana por existir". Se corre con
 ## [2026-09-01] Primer dato de la línea "opinión contra corriente" — y lo gana la pieza que el filtro había rechazado
 
 **Publicados dos shorts en TikTok el 2026-09-01**, los dos del registro que el
-usuario eligió el 20-ago (*opinión/criterio*, no confesión). Resultado del día:
+usuario eligió el 20-ago (_opinión/criterio_, no confesión). Resultado del día:
 **+5 seguidores**, repartidos **4 / 1**.
 
-| Short | Ángulo | Seguidores ganados |
-| --- | --- | --- |
-| *"Tu inglés está bien. Tu pregunta no."* — la pregunta que pide una firma vs. la que pide averiguar | idioma / dinámica de trabajo | **4** |
-| *"OpenClaw 2: lo que prendieron y lo que dejaron apagado"* — los defaults del release | herramienta / criterio técnico | **1** |
+| Short                                                                                               | Ángulo                         | Seguidores ganados |
+| --------------------------------------------------------------------------------------------------- | ------------------------------ | ------------------ |
+| _"Tu inglés está bien. Tu pregunta no."_ — la pregunta que pide una firma vs. la que pide averiguar | idioma / dinámica de trabajo   | **4**              |
+| _"OpenClaw 2: lo que prendieron y lo que dejaron apagado"_ — los defaults del release               | herramienta / criterio técnico | **1**              |
 
 ⚠️ **Lo que este dato NO es.** No hay vistas, así que **no hay tasa** y no es
 comparable contra la referencia de **1.60 seguidores por 1.000 vistas** del
@@ -706,9 +733,9 @@ Registrado como **señal, no como medida**.
 ### El hallazgo incómodo: ganó la pieza que el propio filtro había descartado
 
 El short de 4 seguidores es **la variante de una propuesta que está en la lista
-de rechazo del 2026-08-20**: *"Me tocó una junta en inglés en la que no entendí
-ni la mitad"*, tumbada con el motivo *idioma y ambiente, no código; la chamba
-gringa sirve en code review y PRs, no en la junta*. Se grabó igual, en la
+de rechazo del 2026-08-20**: _"Me tocó una junta en inglés en la que no entendí
+ni la mitad"_, tumbada con el motivo _idioma y ambiente, no código; la chamba
+gringa sirve en code review y PRs, no en la junta_. Se grabó igual, en la
 versión que nombra la herramienta (la licencia) para hacerla pasar por el filtro.
 El que sí era íntegramente técnico —el de OpenClaw, con artefacto de
 documentación en pantalla— sacó **la cuarta parte**.
@@ -732,8 +759,8 @@ por video, junto con seguidores ganados), y si se publicaron también en Shorts,
 el cruce de embudo.
 
 **Vida de este dato:** **corta** como cifra (5 seguidores de un día), **larga**
-como pregunta: *¿el filtro "esto es de dev" optimiza identidad a costa de
-alcance, y en qué plataforma se paga ese costo?*
+como pregunta: _¿el filtro "esto es de dev" optimiza identidad a costa de
+alcance, y en qué plataforma se paga ese costo?_
 
 ## Stats snapshot — ⚠️ SHORT-LIVED DATA (ventana 2026-08-03 → 2026-08-30, `yt_report.py`)
 
@@ -761,9 +788,9 @@ desaceleración de la caída.
 
 El batch del 18-ago incluyó **"Python vs Node.js: cuál aprender primero en
 2026"** — una comparación de tecnologías, el mismo formato que en el podcast
-dio el peor resultado del catálogo cuando era sobre IAs (*Copilot vs Gemini*,
+dio el peor resultado del catálogo cuando era sobre IAs (_Copilot vs Gemini_,
 6 oyentes) y uno de los mejores cuando era evergreen/sin-jerga de noticia
-(*Node vs Python*, 22 oyentes). Publicado 18-ago, cumple sus 14 días el
+(_Node vs Python_, 22 oyentes). Publicado 18-ago, cumple sus 14 días el
 2026-09-01 — **un día después de que esta ventana cerrara (30-ago)**. Es el
 primer dato directo, en YouTube, sobre si "comparar tecnologías" convierte
 para este canal fuera del podcast. Queda pendiente para el próximo corrido.
@@ -784,11 +811,11 @@ sabe sobre cuántas semanas).
 
 **Tres videos con cifras reales, y dos cierran preguntas abiertas:**
 
-| Video | Vistas | Likes | Com. | Sh. | Identifica |
-| --- | ---: | ---: | ---: | ---: | --- |
-| "¿Qué significa GM? Good morning!" | 141,430 | 767 | 14 | 46 | el mismo video cripto de 2023 — 139,473 vistas de por vida en el export del 10-ago; +1,957 desde entonces, catálogo viejo sigue rindiendo |
-| "Última de las 7 👋 ¿Qué habilidades están pidiendo…?" | 18,267 | 1,171 | 12 | 17 | **cierra el batch #5** (7 shorts nacidos del DM de Instagram, ver arriba) — ep. 7, publicado 01-sep |
-| "Acepté el trabajo que no quería…" | 10,315 | 602 | 24 | 13 | **es "El trabajo que no quería"**, Serie 5, del batch grabado 18-ago (ver [[estrategia-contenido-absadev]]) |
+| Video                                                  |  Vistas | Likes | Com. | Sh. | Identifica                                                                                                                                |
+| ------------------------------------------------------ | ------: | ----: | ---: | --: | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| "¿Qué significa GM? Good morning!"                     | 141,430 |   767 |   14 |  46 | el mismo video cripto de 2023 — 139,473 vistas de por vida en el export del 10-ago; +1,957 desde entonces, catálogo viejo sigue rindiendo |
+| "Última de las 7 👋 ¿Qué habilidades están pidiendo…?" |  18,267 | 1,171 |   12 |  17 | **cierra el batch #5** (7 shorts nacidos del DM de Instagram, ver arriba) — ep. 7, publicado 01-sep                                       |
+| "Acepté el trabajo que no quería…"                     |  10,315 |   602 |   24 |  13 | **es "El trabajo que no quería"**, Serie 5, del batch grabado 18-ago (ver [[estrategia-contenido-absadev]])                               |
 
 **Lo que esto cierra:** hasta hoy ninguno de los dos batches (el del DM de
 Instagram, el del 18-ago) tenía un solo número de resultado en esta página.
@@ -816,8 +843,8 @@ referencia.
 > después de publicarse los dos videos de esta tabla: **3–4 sep, 22,259 vistas** (tras
 > "¿Qué habilidades…?", 2-sep) y **7–9 sep, 17,905 vistas** (tras "Acepté el trabajo que
 > no quería", 6-sep). Entre los dos son el 43% de las vistas de los 60 días. **Si esos son
-> los dos promocionados**, la conclusión de arriba —*identidad/journey por encima de
-> utilidad*— se sacó en parte de alcance comprado, que TikTok segmenta él mismo, y deja de
+> los dos promocionados**, la conclusión de arriba —_identidad/journey por encima de
+> utilidad_— se sacó en parte de alcance comprado, que TikTok segmenta él mismo, y deja de
 > ser evidencia limpia del registro. No se borra: lo de arriba es lo que se creía el
 > 2026-09-09 con lo que se sabía entonces. **Pendiente: que el usuario confirme cuáles
 > fueron.** Si no son estos dos, esta nota se retira.
@@ -837,10 +864,10 @@ referencia.
 Reportado en conversación, **sin export de plataforma**: cifras aproximadas
 ("más de", "como"), no exactas.
 
-| Video | Vistas | Seguidores nuevos | Tasa (por 1.000 vistas) | Nota |
-| --- | ---: | ---: | ---: | --- |
-| OpenSpec en FitExe (grabado 2026-09-04, ver [[fitexe]]) | **más de 2,000** | **más de 8** | **≥4.0** | "generó muchos comentarios" |
-| "Mi trabajo ideal" | **más de 1,500** (orgánico) | **≈12** | **≈8.0** | "ayudó mucho ese tráfico" — sin precisar a qué |
+| Video                                                   |                      Vistas | Seguidores nuevos | Tasa (por 1.000 vistas) | Nota                                           |
+| ------------------------------------------------------- | --------------------------: | ----------------: | ----------------------: | ---------------------------------------------- |
+| OpenSpec en FitExe (grabado 2026-09-04, ver [[fitexe]]) |            **más de 2,000** |      **más de 8** |                **≥4.0** | "generó muchos comentarios"                    |
+| "Mi trabajo ideal"                                      | **más de 1,500** (orgánico) |           **≈12** |                **≈8.0** | "ayudó mucho ese tráfico" — sin precisar a qué |
 
 Ambos superan la referencia de conversión del export nativo del 10-ago
 (**1.60 seguidores por 1.000 vistas**, 2.86 excluyendo el pico del 03-ago) —
@@ -851,7 +878,7 @@ aunque son dos videos sueltos, no una ventana medida.
 publicación, ventana de medición, ni denominador auditable — a diferencia de
 los snapshots de arriba, que vienen de CSV o de la API. Se registra como
 **señal fuerte, no como medida**, igual que el par de shorts del 2026-09-01.
-Tampoco hay video de *"mi trabajo ideal"* documentado en ningún batch anterior
+Tampoco hay video de _"mi trabajo ideal"_ documentado en ningún batch anterior
 de esta página ni de [[estrategia-contenido-absadev]]: es contenido nuevo del
 que aún no existe guion ni fecha de grabación registrados en el wiki.
 
@@ -891,10 +918,10 @@ juzgan a partir del 23–25 de septiembre. No hay SPV por video de esta ventana.
 (`raw/blackicelabs/absadev-youtube-studio-2026-09-09-28d/`): **CTR de canal 3.86% sobre 26.765
 impresiones** — casi idéntico al acumulado, el canal no tiene una anomalía de empaquetado
 sistémica. Sólo **3 videos superan las 1.000 impresiones** en la ventana (umbral de ruido de la
-skill), y **dos son catálogo viejo resurgiendo por Búsqueda**, no contenido nuevo: *"Flutter vs
-React Native 2026"* (publicado feb-2026) — 3.100 impresiones, **6.58% CTR** — y *"Flutter vs React
-Native 2025"* (sep-2025) — 1.549 impresiones, **2.32% CTR**. El único video del batch de
-ago-sep con volumen suficiente para medir es *"Cuánto cobrar por tu side project"* — 2.582
+skill), y **dos son catálogo viejo resurgiendo por Búsqueda**, no contenido nuevo: _"Flutter vs
+React Native 2026"_ (publicado feb-2026) — 3.100 impresiones, **6.58% CTR** — y _"Flutter vs React
+Native 2025"_ (sep-2025) — 1.549 impresiones, **2.32% CTR**. El único video del batch de
+ago-sep con volumen suficiente para medir es _"Cuánto cobrar por tu side project"_ — 2.582
 impresiones, **2.09% CTR**, por debajo del promedio del canal. Todo lo demás del batch reciente
 se queda bajo el umbral de ruido (<1.000 impresiones): no es que empaqueten mal, es que casi no
 se les muestran miniaturas.
@@ -964,12 +991,12 @@ confirmado con una segunda medición.
 
 ### TikTok (60 días, 07-ago → 05-oct)
 
-| Tramo | Vistas/día | Visitas al perfil/día | Comentarios |
-| --- | ---: | ---: | ---: |
-| 07–20 ago | 508 | 6.3 | 15 / 14 d |
-| 03–09 sep (picos) | 5,993 | 32.0 | 62 / 7 d |
-| 10–23 sep | 1,809 | 13.4 | 28 / 14 d |
-| 24 sep–05 oct (clips del 024) | 885 | 6.9 | **5 / 12 d** |
+| Tramo                         | Vistas/día | Visitas al perfil/día |  Comentarios |
+| ----------------------------- | ---------: | --------------------: | -----------: |
+| 07–20 ago                     |        508 |                   6.3 |    15 / 14 d |
+| 03–09 sep (picos)             |      5,993 |                  32.0 |     62 / 7 d |
+| 10–23 sep                     |      1,809 |                  13.4 |    28 / 14 d |
+| 24 sep–05 oct (clips del 024) |        885 |                   6.9 | **5 / 12 d** |
 
 - 60 días: **98,155 vistas**, 648 visitas al perfil, 123 comentarios. El export del 10-ago
   daba 32.3K en 60 días (×3), **pero hay promoción pagada mezclada** (ver la corrección en la
@@ -992,7 +1019,7 @@ confirmado con una segunda medición.
   puede variar unas decenas, pero el orden de magnitud no cambia.
 - **El hito de 5K (objetivo 8) se cruzó gracias a la promoción.** Sin ella, el canal estaría
   en ~4,600.
-- Esto explica una anomalía que quedó abierta el 9-sep: el *"seguidores netos +2407%"* del
+- Esto explica una anomalía que quedó abierta el 9-sep: el _"seguidores netos +2407%"_ del
   resumen automático de TikTok coincide con la ventana de la promoción.
 - Los 2 videos promocionados, **confirmados el mismo día**: "¿Qué habilidades…?" y "Acepté el
   trabajo que no quería", que coinciden con los picos del 3–9 sep (ver la corrección en la
@@ -1026,7 +1053,7 @@ confirmado con una segunda medición.
   es una ley.
 - **La cadencia es la variable más grande de la ventana:** a ~8.3 videos/semana, el
   techo de 3.5 se rebasó todo el mes, y vistas ×3 con SPV plano es justo lo que esa
-  condición dice que hay que vigilar: *"el plan está fallando aunque los números suban"*.
+  condición dice que hay que vigilar: _"el plan está fallando aunque los números suban"_.
 - **Ruido descartado:** la saturación de cadencia (~3.8/semana) del 024 puede explicar la
   caída de TikTok en esa ventana, pero no el 0 de YouTube, donde los shorts sueltos de la
   misma ventana sí convirtieron algo.
@@ -1057,13 +1084,13 @@ no significa que el empaque esté bien.
 **Qué confirma lo ya registrado:**
 
 - **Flutter vs React Native sigue siendo el ancla.** Ask Studio dice que los videos más vistos de la
-  historia del canal son de Flutter y que *"Flutter vs React Native 2026: La Verdad sobre Rendimiento y
-  Salarios"* juntó decenas de comentarios. Coincide con el +5 subs en 684 vistas del 07-oct y con el
+  historia del canal son de Flutter y que _"Flutter vs React Native 2026: La Verdad sobre Rendimiento y
+  Salarios"_ juntó decenas de comentarios. Coincide con el +5 subs en 684 vistas del 07-oct y con el
   pilar de Comparaciones del 16-jul.
 - **El registro de identidad ("la realidad del programador") es el que atrae suscriptores.** Ask Studio
-  menciona [[episodio-024-carrera-de-la-rata]] y el 020 *"Cómo dejé de ser un Albañil del Código"*
+  menciona [[episodio-024-carrera-de-la-rata]] y el 020 _"Cómo dejé de ser un Albañil del Código"_
   ([[blackicelabs-podcast]]).
-  - ⚠️ **Discrepancia sin resolver:** Ask Studio habla de *"suscriptores explícitos"*, que muy
+  - ⚠️ **Discrepancia sin resolver:** Ask Studio habla de _"suscriptores explícitos"_, que muy
     probablemente son comentarios del tipo "me suscribo", no el conteo neto.
   - La API del 07-oct dice otra cosa: el 024 largo hizo +3/−1 con 716 vistas, y la mitad de los subs
     de esa ventana vino del catálogo viejo de Flutter.
@@ -1073,8 +1100,8 @@ no significa que el empaque esté bien.
     con 748 vistas, el mejor de los 4 largos; sus 7 clips hicieron 0 con 4,788. Ask Studio
     tenía razón sobre el episodio, no sobre los clips.
 
-**Lo nuevo (sin cifras):** Ask Studio pone como referencia de naturalidad el short *"Lo más difícil de
-aprender en Flutter"* y "tus Shorts de entrevistas de trabajo". Ninguno de los dos tiene números en este
+**Lo nuevo (sin cifras):** Ask Studio pone como referencia de naturalidad el short _"Lo más difícil de
+aprender en Flutter"_ y "tus Shorts de entrevistas de trabajo". Ninguno de los dos tiene números en este
 wiki todavía.
 
 **Lectura estratégica (pilares, reglas de guion e ideas):** la contrasté contra la estrategia en
@@ -1089,31 +1116,31 @@ wiki todavía.
 
 ### Shorts: 17 videos, 9,083 vistas, +2 suscriptores netos
 
-| Grupo | Videos | Vistas | Subs netos | Subs / 1,000 | % eligió verlo (mediana) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Clips del 024 (layoff, Oxxo, comida, LinkedIn, lujos, aumento, subí de sueldo) | 7 | 4,788 | **0** | **0.00** | **29%** |
-| Resto de shorts | 10 | 4,295 | +2 | 0.47 | 52% |
+| Grupo                                                                          | Videos | Vistas | Subs netos | Subs / 1,000 | % eligió verlo (mediana) |
+| ------------------------------------------------------------------------------ | -----: | -----: | ---------: | -----------: | -----------------------: |
+| Clips del 024 (layoff, Oxxo, comida, LinkedIn, lujos, aumento, subí de sueldo) |      7 |  4,788 |      **0** |     **0.00** |                  **29%** |
+| Resto de shorts                                                                |     10 |  4,295 |         +2 |         0.47 |                      52% |
 
-- Los dos únicos subs vienen de *"No soportarías"* (1,145 vistas, 53% eligió verlo, 79% visto) y de
-  *"De paso te casas con el"* (1,032 vistas). Ninguno de los dos está registrado en el wiki, así que
+- Los dos únicos subs vienen de _"No soportarías"_ (1,145 vistas, 53% eligió verlo, 79% visto) y de
+  _"De paso te casas con el"_ (1,032 vistas). Ninguno de los dos está registrado en el wiki, así que
   no se sabe de qué tratan.
-- Los 3 shorts de precio de [[fitexe]] (*3 cafés*, *primer precio*, *30 clientes*, del
+- Los 3 shorts de precio de [[fitexe]] (_3 cafés_, _primer precio_, _30 clientes_, del
   [[episodio-027-side-project]]) suman **273 vistas**. Dos de ellos tienen el % eligió verlo más alto
   de la tabla (58–59%), pero casi no se distribuyeron.
-- *"Tu próximo aumento"* aparece con 231% visto: es un short muy corto que la gente repite. No es un
+- _"Tu próximo aumento"_ aparece con 231% visto: es un short muy corto que la gente repite. No es un
   error del dato.
 
 ### Videos largos: 4 videos, 2,137 vistas, +8 suscriptores netos
 
-| Video | Publicado | Impresiones | CTR | Vistas | Subs netos | Subs / 1,000 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Cuánto cobrar por tu side project | 31-ago | 2,864 | 2.03% | 312 | +1 | 3.2 |
-| La carrera de la rata | 14-sep | 5,931 | 2.83% | 748 | +3 | 4.0 |
-| ¿Alcanza el plan de $20 de Claude? (026) | 28-sep | 4,983 | **1.75%** | 452 | +2 | 4.4 |
-| Un junior no necesita aprender sin IA (027) | 12-oct | 2,572 | 2.37% | 625 | +2 | 3.2 |
+| Video                                       | Publicado | Impresiones |       CTR | Vistas | Subs netos | Subs / 1,000 |
+| ------------------------------------------- | --------- | ----------: | --------: | -----: | ---------: | -----------: |
+| Cuánto cobrar por tu side project           | 31-ago    |       2,864 |     2.03% |    312 |         +1 |          3.2 |
+| La carrera de la rata                       | 14-sep    |       5,931 |     2.83% |    748 |         +3 |          4.0 |
+| ¿Alcanza el plan de $20 de Claude? (026)    | 28-sep    |       4,983 | **1.75%** |    452 |         +2 |          4.4 |
+| Un junior no necesita aprender sin IA (027) | 12-oct    |       2,572 |     2.37% |    625 |         +2 |          3.2 |
 
 - **Los 4 están por debajo del CTR de canal del 09-sep (3.86%)**, y muy por debajo del 6.58% de
-  *"Flutter vs React Native 2026"*. Esto confirma, ahora con n=4, lo que el 09-sep era n=1: el
+  _"Flutter vs React Native 2026"_. Esto confirma, ahora con n=4, lo que el 09-sep era n=1: el
   "Cuánto cobrar" estaba en 2.09% y hoy está en 2.03%.
 - ⚠️ El 027 tiene 3 días: no está asentado. Además, YouTube cambió cómo cuenta las vistas a partir del
   27-ago. Las comparaciones contra snapshots anteriores a esa fecha llevan ese asterisco.
@@ -1131,8 +1158,8 @@ wiki todavía.
   - ⚠️ **Corregido el mismo día** (snapshot de abajo): en Browse el CTR está en 4.2–4.5%, por encima
     del canal. El CTR total bajo lo arrastran las impresiones de Sugeridos. El cuello es cuántas
     impresiones llegan, no el clic, así que **la cuenta del "~70% más vistas" de abajo ya no aplica**. Quien entra se
-  suscribe a un ritmo de 3–4 por cada 1,000 vistas, por encima del 3.0 que la tabla del §6 llama
-  "cambio de escalón". Pero solo 2–3% de quienes ven la miniatura hace clic.
+    suscribe a un ritmo de 3–4 por cada 1,000 vistas, por encima del 3.0 que la tabla del §6 llama
+    "cambio de escalón". Pero solo 2–3% de quienes ven la miniatura hace clic.
   - Subir el CTR de 2.3% a 3.9% (el promedio del canal) con las mismas impresiones serían ~70% más
     vistas largas, y eso ya convierte.
   - Es una aritmética mía, no un pronóstico.
@@ -1153,12 +1180,12 @@ wiki todavía.
 
 ### CTR por fuente: el empaque del largo no era el problema
 
-| Video | Browse: impr. / CTR | Sugeridos: impr. / CTR | Búsqueda: impr. / CTR |
-| --- | --- | --- | --- |
-| La carrera de la rata | 2,031 / **4.19%** | 3,677 / 1.93% | 32 / 6.25% |
-| ¿Alcanza el plan de $20? (026) | 912 / **4.39%** | 3,870 / 1.01% | 107 / 4.67% |
-| Un junior… (027, 3 días) | 2,367 / 2.45% | 122 / 0.00% | 36 / 2.78% |
-| Cuánto cobrar por tu side project | 863 / **4.52%** | 1,789 / 0.67% | 31 / 0.00% |
+| Video                             | Browse: impr. / CTR | Sugeridos: impr. / CTR | Búsqueda: impr. / CTR |
+| --------------------------------- | ------------------- | ---------------------- | --------------------- |
+| La carrera de la rata             | 2,031 / **4.19%**   | 3,677 / 1.93%          | 32 / 6.25%            |
+| ¿Alcanza el plan de $20? (026)    | 912 / **4.39%**     | 3,870 / 1.01%          | 107 / 4.67%           |
+| Un junior… (027, 3 días)          | 2,367 / 2.45%       | 122 / 0.00%            | 36 / 2.78%            |
+| Cuánto cobrar por tu side project | 863 / **4.52%**     | 1,789 / 0.67%          | 31 / 0.00%            |
 
 - **Hecho:** en Browse (Inicio), los 3 largos ya asentados tienen CTR de 4.2–4.5%, **por encima del
   3.86% del canal**. El CTR total sale bajo porque ~60% de las impresiones caen en Sugeridos, donde
@@ -1179,10 +1206,10 @@ wiki todavía.
 
 ### Retención del arranque (primer dato de curva del canal)
 
-| Video | Arranque | A los 30 s | Al minuto 2 | Duración media vista |
-| --- | --- | ---: | ---: | --- |
-| La rata (16:24) | con cold open | 60.4% | 37.1% | 3:48 (21.5%) |
-| $20 de Claude (13:10) | con intro de ~24 s | 59.3% | 44.1% | 3:52 (28.6%) |
+| Video                 | Arranque           | A los 30 s | Al minuto 2 | Duración media vista |
+| --------------------- | ------------------ | ---------: | ----------: | -------------------- |
+| La rata (16:24)       | con cold open      |      60.4% |       37.1% | 3:48 (21.5%)         |
+| $20 de Claude (13:10) | con intro de ~24 s |      59.3% |       44.1% | 3:52 (28.6%)         |
 
 - **Hecho:** ~40% se va antes del segundo 30 en los dos.
 - **Inferencia (débil):** **el cold open no hizo diferencia a los 30 s** (60.4 contra 59.3). Lo que se
@@ -1197,7 +1224,7 @@ wiki todavía.
 - Con las fechas se descarta el sesgo de edad: los shorts de precio de FitExe (16, 19 y 23-sep) y el de
   Swift (15-sep) son de los **más viejos** de la ventana y aun así tienen 19–109 vistas. **No es que
   sean jóvenes: YouTube no los distribuyó.**
-- *"No soportarías"* y *"De paso te casas con el"* (20-sep, 13 y 18 s) son los únicos que dieron subs.
+- _"No soportarías"_ y _"De paso te casas con el"_ (20-sep, 13 y 18 s) son los únicos que dieron subs.
   ⚠️ Ask Studio no tiene transcripción de ellos; lo de "humor de oficina / texto en pantalla" es **su
   inferencia**. El contenido real lo tiene que confirmar el usuario.
 
@@ -1229,19 +1256,19 @@ wiki todavía.
 > Fuente: `raw/blackicelabs/absadev-youtube-month-in-review-2026-09.md`, el correo "Month in Review"
 > (01 → 30-sep), pegado el 2026-10-23. Es el **primer dato de minutos vistos** del canal en el wiki.
 
-| Métrica (septiembre) | Valor |
-| --- | ---: |
-| Vistas totales | 6,507 |
-| — de Shorts | 3,681 (80 likes, 3 comentarios, 7 shares) |
-| — resto (por resta, largos) | ~2,826 |
-| Minutos vistos | 6,947 (**~116 horas**) |
-| Suscriptores nuevos | 24 |
-| Videos subidos | 36 |
-| Más visto | "No soportarías" |
+| Métrica (septiembre)        |                                     Valor |
+| --------------------------- | ----------------------------------------: |
+| Vistas totales              |                                     6,507 |
+| — de Shorts                 | 3,681 (80 likes, 3 comentarios, 7 shares) |
+| — resto (por resta, largos) |                                    ~2,826 |
+| Minutos vistos              |                    6,947 (**~116 horas**) |
+| Suscriptores nuevos         |                                        24 |
+| Videos subidos              |                                        36 |
+| Más visto                   |                          "No soportarías" |
 
 - **Hecho:** 36 videos en el mes, en línea con los 33 en 28 días que midió `yt_report.py` el 07-oct.
-  YouTube mismo agregó al correo *"remember to keep your well-being in mind and establish a sustainable
-  schedule"*. Son ~180 vistas y ~0.7 subs por video.
+  YouTube mismo agregó al correo _"remember to keep your well-being in mind and establish a sustainable
+  schedule"_. Son ~180 vistas y ~0.7 subs por video.
 - **Hecho:** "No soportarías" es el más visto del mes. Cuadra con el 15-oct, donde era uno de los dos
   únicos shorts que dieron subs.
 - ⚠️ **Discrepancia sin resolver con la API del 07-oct.** La API dio **17,621 vistas** del 07-sep al
@@ -1258,7 +1285,7 @@ wiki todavía.
   - El requisito de horas (3,000 en 12 meses, según lo que se conocía a jun-2026) **no se alcanza a este
     ritmo**: ~116 h al mes son ~1,400 al año, y en las horas del YPP no cuentan las de Shorts. Las ~116 h
     incluyen Shorts, así que las horas largas son menos.
-  - El correo enlaza un video sobre *"Changes to the YouTube Partner Program"*. Los requisitos podrían ser
+  - El correo enlaza un video sobre _"Changes to the YouTube Partner Program"_. Los requisitos podrían ser
     otros.
   - Si el canal **ya** está monetizado (la meta de "200 MXN/mes" de agosto lo sugeriría), esta cuenta no
     aplica. Es la pregunta que hay que cerrar en la pestaña "Ingresos" de Studio.
@@ -1270,17 +1297,17 @@ wiki todavía.
 Reporte que el usuario le pidió a su agente de WhatsApp y que pegó en el chat el
 29-oct. Comparado con 01 → 28-sep:
 
-| Métrica | Valor |
-| --- | --- |
-| Suscriptores | 7,880 (+18 / −11 = **+7 netos**) |
-| Vistas | 11,326 (**−31%**) |
-| Subs por cada 1,000 vistas | **0.62** (referencia sana ~1.7) |
-| Comentarios | **2** (−83%) |
-| Shares / likes | 14 / 94 |
-| Duración media vista | 1m13s (25.9%) |
-| Fuentes de vistas | feed de Shorts 60%, Búsqueda 18%, Suscripciones 13%, **Sugeridos 0.0%** |
-| Quién ve | 90% no suscritos |
-| Publicados | 17, más **15 programados** del 30-oct al 24-nov |
+| Métrica                    | Valor                                                                   |
+| -------------------------- | ----------------------------------------------------------------------- |
+| Suscriptores               | 7,880 (+18 / −11 = **+7 netos**)                                        |
+| Vistas                     | 11,326 (**−31%**)                                                       |
+| Subs por cada 1,000 vistas | **0.62** (referencia sana ~1.7)                                         |
+| Comentarios                | **2** (−83%)                                                            |
+| Shares / likes             | 14 / 94                                                                 |
+| Duración media vista       | 1m13s (25.9%)                                                           |
+| Fuentes de vistas          | feed de Shorts 60%, Búsqueda 18%, Suscripciones 13%, **Sugeridos 0.0%** |
+| Quién ve                   | 90% no suscritos                                                        |
+| Publicados                 | 17, más **15 programados** del 30-oct al 24-nov                         |
 
 - **En los primeros 14 días:** "$20 de Claude" 4.47 subs/1k, "La carrera de la rata"
   3.07, "Junior sin IA" 2.64. Los shorts de LinkedIn, Oxxo, aumento de sueldo y "día
@@ -1310,8 +1337,8 @@ controla. Es el mismo tipo de contaminación que dejó la promoción pagada en l
 Membresías y el Financiamiento de Fans son del canal entero y no tocan un short en particular, así que
 son las que menos ensucian la comparación.
 
-**Choque con la estrategia.** [[estrategia-contenido-absadev]] decidió *"primero comunidad; la
-monetización llega por otra puerta"*. El sprint propone justo lo contrario para noviembre. Decidir si
+**Choque con la estrategia.** [[estrategia-contenido-absadev]] decidió _"primero comunidad; la
+monetización llega por otra puerta"_. El sprint propone justo lo contrario para noviembre. Decidir si
 se participa le toca al usuario; el wiki no lo decide.
 
 **Vida de este dato:** muy corta. Es un evento que termina el 30-nov.
@@ -1323,17 +1350,17 @@ contra 22-sep → 19-oct) y `raw/blackicelabs/youtube-ask-studio-28d-2026-11-19.
 por el usuario). Las métricas por video se consultaron por ID hasta el 18-nov. Se les dan dos lecturas
 separadas porque no cuadran (ver abajo).
 
-| Métrica | API (20-oct → 16-nov) | Ask Studio (28d al ~17-nov) |
-| --- | --- | --- |
-| Vistas | 13,893 (+42%) | 13,680 (+19.4%) |
-| Subs | +16 / −16 = **0 netos** | **+11 netos** (vs. 8) |
-| Subs por 1,000 vistas | **0.00** | 0.80 |
-| Tiempo visto | 4,101 min (~68 h) | 66.7 h (−23.6%, debajo de su rango de 80–160) |
-| Duración media | 49 s (antes 84 s) | — |
-| Comentarios | 7 (antes 3) | — |
-| Videos publicados | 27 en la ventana; 31 públicos del 20-oct al 19-nov | 32 (antes 16) |
-| Fuentes | feed de Shorts 73%, Búsqueda 14%, Suscripciones 6%, **Sugeridos 0.0%**, Browse 1.6% | Shorts 73.3%; Búsqueda 13.9% de vistas pero **31.3% del tiempo visto** |
-| Quién ve | 88% no suscritos | — |
+| Métrica               | API (20-oct → 16-nov)                                                               | Ask Studio (28d al ~17-nov)                                            |
+| --------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Vistas                | 13,893 (+42%)                                                                       | 13,680 (+19.4%)                                                        |
+| Subs                  | +16 / −16 = **0 netos**                                                             | **+11 netos** (vs. 8)                                                  |
+| Subs por 1,000 vistas | **0.00**                                                                            | 0.80                                                                   |
+| Tiempo visto          | 4,101 min (~68 h)                                                                   | 66.7 h (−23.6%, debajo de su rango de 80–160)                          |
+| Duración media        | 49 s (antes 84 s)                                                                   | —                                                                      |
+| Comentarios           | 7 (antes 3)                                                                         | —                                                                      |
+| Videos publicados     | 27 en la ventana; 31 públicos del 20-oct al 19-nov                                  | 32 (antes 16)                                                          |
+| Fuentes               | feed de Shorts 73%, Búsqueda 14%, Suscripciones 6%, **Sugeridos 0.0%**, Browse 1.6% | Shorts 73.3%; Búsqueda 13.9% de vistas pero **31.3% del tiempo visto** |
+| Quién ve              | 88% no suscritos                                                                    | —                                                                      |
 
 **Los videos del periodo (hecho, API por video, hasta el 18-nov):**
 
@@ -1358,7 +1385,7 @@ separadas porque no cuadran (ver abajo).
 - **Inferencia (n=1):** el primer largo después de la séptima lectura ("Patrones agénticos") no repite el "el largo convierte 17 veces más" del 15-oct. Sin impresiones no se sabe si fue falta de distribución o de retención: solo se vio el 9.4%.
 - ⚠️ **Discrepancia sin resolver:** la API da **0 netos** (+16/−16) y Ask Studio **+11**, con ventanas casi iguales. No se elige entre las dos. Se suma a la discrepancia ×2.7 de septiembre entre el correo y la API.
 - ⚠️ **Cambio de medición (Ask Studio):** desde el **16-nov** una vista de Short se cuenta en cuanto empieza a reproducirse. Afecta la lectura del 4-dic (ver [[estrategia-contenido-absadev]], "Cómo se mide").
-- **Lo que Ask Studio recomienda:** más largos de Flutter/IA, y convertir comentarios en videos. **Ya estaba decidido:** el pool de comparaciones va a 2 por mes desde diciembre, y lo de los comentarios es la Serie 4. Un comentario del periodo (*"…ahora los tokens se deben gestionar mejor y pensar en arquitectura para tener eficiencia"*) ya es material para la Serie 4.
+- **Lo que Ask Studio recomienda:** más largos de Flutter/IA, y convertir comentarios en videos. **Ya estaba decidido:** el pool de comparaciones va a 2 por mes desde diciembre, y lo de los comentarios es la Serie 4. Un comentario del periodo (_"…ahora los tokens se deben gestionar mejor y pensar en arquitectura para tener eficiencia"_) ya es material para la Serie 4.
 - **No disponible:** impresiones y CTR (falta el export de Studio) y si los comentarios se contestaron.
 
 **Vida de este dato:** corta. Son 28 días de métricas, y además la definición de vista de Shorts cambió a mitad de la ventana.
@@ -1367,15 +1394,15 @@ separadas porque no cuadran (ver abajo).
 
 Fuente: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt`. Se compara contra 24-oct → 20-nov.
 
-| Métrica | 21-nov → 18-dic | Previa |
-| --- | --- | --- |
-| Vistas | **347,602** | 13,901 |
-| Subs | +503 / −54 = **+449 netos** | +38 / −22 = +16 |
-| Subs netos por 1,000 vistas | 1.29 | 1.15 |
-| Vistas de **posts** (carruseles) | **341,540** (98%) | 3,118 |
-| Vistas de Shorts | 4,909 | 8,992 |
-| Vistas de largos | 1,151 | 1,790 |
-| Likes / comentarios / shares | 79 / 1 / 4 | 109 / 6 / 10 |
+| Métrica                          | 21-nov → 18-dic             | Previa          |
+| -------------------------------- | --------------------------- | --------------- |
+| Vistas                           | **347,602**                 | 13,901          |
+| Subs                             | +503 / −54 = **+449 netos** | +38 / −22 = +16 |
+| Subs netos por 1,000 vistas      | 1.29                        | 1.15            |
+| Vistas de **posts** (carruseles) | **341,540** (98%)           | 3,118           |
+| Vistas de Shorts                 | 4,909                       | 8,992           |
+| Vistas de largos                 | 1,151                       | 1,790           |
+| Likes / comentarios / shares     | 79 / 1 / 4                  | 109 / 6 / 10    |
 
 - **Meta:** 8,390 subs, faltan 1,610. A +449 por 28 días son ~3.3 meses. No es pronóstico: depende de que el feed siga repartiendo los posts.
 - **Fuentes:** feed de Shorts 96%, búsqueda 4%. 97% no suscritos. No aparece publicidad entre las fuentes.
@@ -1393,6 +1420,188 @@ Fuente: `raw/blackicelabs/absadev-youtube-posts-2026-12-21.txt`. Se compara cont
 El detalle por post está en [[estrategia-contenido-absadev]].
 
 **Vida de este dato:** corta.
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-22: Ask Studio / Gemini, 28d al 21-dic)
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-28d-2026-12-22.md`. Ventana móvil de 28 días (~24-nov → 21-dic-2026, corrida 3 días hacia adelante respecto a la API del 21-dic). El snapshot de la API de arriba se conserva intacto.
+
+| Métrica                                | Ask Studio / Gemini (28d al 21-dic)                                                           | API 21-nov → 18-dic             |
+| -------------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------- |
+| Vistas totales                         | **409,897** (+2,435.6%; habitual 9,500–16,300)                                                | 347,602                         |
+| — Posts / carruseles en feed de Shorts | **403,341** (98.4%) · **479.4 h** (92.8%)                                                     | 341,540 (98%)                   |
+| — Formato largo                        | **1,097** vistas · **21.8 h**                                                                 | 1,151 vistas · ~23.4 h          |
+| Horas de reproducción                  | **516.5 h** (+643.0%; habitual 70–150 h)                                                      | ~444.5 h                        |
+| Suscriptores (cambio neto)             | **+492** (+1,596.6% vs. +29 previos)                                                          | +449 (+503 / −54)               |
+| Contenido publicado                    | **46 publicaciones** (+24.3% vs. 37; habitual 17–25), incluye **13 Shorts** (24-nov → 21-dic) | —                               |
+| Usuarios nuevos / recurrentes          | **398,619 nuevos** · **recurrentes = 0.34% de las vistas**                                    | 97% no suscritos                |
+| Búsqueda de YouTube                    | **+703%** (carruseles de certificación Claude, lenguajes vs. IA, trucos Claude Code)          | 13,512 vistas (12,321 de posts) |
+
+**Piezas destacadas nombradas por Ask Studio (cruzadas con la API del 21-dic):**
+
+- **Largo líder de catálogo:** _Flutter vs React Native 2026: La Verdad sobre Rendimiento y Salarios_ (`KqK1rMaZxQQ`) — **279 vistas y 6.3 h** (en API: 287 vistas y +3 subs).
+- **Short destacado #1:** _Siendo freelancer, teniendo mi trabajo, y acelerando procesos tqm Gemini_ (`ogPOCpDd57s`) — **937 vistas** (en API: 933 vistas, 9 likes, **0 subs**).
+- **Short destacado #2:** _2026 estuvo lleno de humo en IA, pero tres cambios sí se quedaron en el día a día de cualquier dev_ (`EyWKHQxEDDQ`) — **618 vistas y 34 s de duración promedio** (en API: 607 vistas, 17 likes, 1 share, **+3 subs** ≈ 4.9 subs/1k, muy por encima del 0.47 de referencia en shorts).
+
+**Lo que dice la audiencia (~90 comentarios recientes analizados por Gemini):**
+
+1. **Debate técnico activo y escepticismo sano sobre IA:** experiencias reales con Claude Code, Flutter y React Native cuestionando promesas exageradas.
+2. **Conexión con la realidad de freelancer/creador sin filtros:** parte del público sigue desde tutoriales iniciales de Flutter y valora hablar de costos, clientes y día a día.
+3. **Consultas prácticas:** arquitectura, precios y cómo pasar de proyectos independientes a productos propios.
+
+- Cita nueva registrada: _"Me gustó mucho este toque de realidad. A veces es tan agobiante darse cuenta de que, por más que hagamos, seguimos en el mismo circulo vicioso. Nuevo suscriptor!"_
+
+**Controles de fuente y discrepancias (no se borran ni se ocultan):**
+
+- **Retorno colapsado en proporción (hecho clave nuevo):** los usuarios recurrentes bajaron a **0.34% de las vistas** (contra **19.1%** en el corte del 15-oct). Los carruseles abrieron un flujo masivo de descubrimiento (398,619 nuevos), pero todavía no construyen hábito de regreso.
+- ⚠️ **Cita reciclada (no es nueva de diciembre):** la otra cita destacada del reporte (_"Muy bien video! Y justo lo que estaba buscando más en este nuevo contexto de que ahora los tokens se deben gestionar mejor y pensar en arquitectura para tener eficiencia"_) **ya aparecía textualmente** en `raw/blackicelabs/youtube-ask-studio-28d-2026-11-19.md`. Que siga entrando en los ~90 comentarios "recientes" un mes después es señal indirecta de que el volumen de comentarios en videos sigue bajo.
+- ⚠️ **Nombre del canal en el texto:** Gemini escribe _"en Absalon Garcia"_, pero los IDs de video (`KqK1rMaZxQQ`, `ogPOCpDd57s`, `EyWKHQxEDDQ`) y los volúmenes confirman que pertenece a **@Absadev**, no a [[absa-garcia]].
+- ⚠️ **Discrepancia sobre "certificación de Claude":** Gemini cita _"publicaciones sobre el examen de certificación de Claude"_ como detonantes del tráfico en Shorts y Búsqueda (+703%), pero [[carrusel-certificacion-claude-developer]] figuraba como "sin publicar" el 21-dic (solo constaba el Short `CSeuEbVhSwM` _"me da miedo no pasarla"_, subido `2026-12-22T02:00Z`). Pendiente confirmar con el usuario si el carrusel ya salió o si Gemini está agrupando el Short/otro post.
+- **Caveat de medición:** se repite el aviso del 19-nov — desde el **16-nov-2026** las vistas se cuentan al empezar a reproducirse, lo que pudo amplificar el salto.
+- **Siguen sin dato:** likes, guardados y comentarios por post; atribución confirmada de los +492 subs (la API dejó 488/503 sin tipo de contenido); y si hubo promoción pagada.
+
+El cruce de las 3 recomendaciones de Gemini con el plan de próximos videos queda en [[estrategia-contenido-absadev]].
+
+**Vida de este dato:** corta (ventana móvil de 28 días).
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-22: API `yt_report.py` 22-nov → 19-dic + YouTube Studio Publicaciones 24-nov → 21-dic)
+
+Fuentes: `raw/blackicelabs/absadev-yt-report-2026-12-22.txt` (API asentada 22-nov → 19-dic contra 25-oct → 21-nov) y `raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md` (YouTube Studio: `Contenido → Publicaciones` y `Estadísticas → Contenido → Publicaciones`, 24-nov → 21-dic). Los snapshots previos se conservan intactos.
+
+| Métrica                             |                      API (22-nov → 19-dic) | Previa API (25-oct → 21-nov) |       Studio Publicaciones / Contenido (24-nov → 21-dic) |
+| ----------------------------------- | -----------------------------------------: | ---------------------------: | -------------------------------------------------------: |
+| Suscriptores totales                |          **8,410** (faltan 1,590 para 10K) |                            — |                                                        — |
+| Subs netos (28d)                    |                      **+452** (+506 / −54) |              +22 (+45 / −23) |  **+492 total** · **+427 solo de Publicaciones (86.8%)** |
+| **SPV** (subs netos / 1,000 vistas) |      **1.25** (cerca de ref. 28-jul: 1.67) |                         1.52 |             1.20 global · ~1.06 subs / 1k impr. en Posts |
+| Vistas totales                      |                      **360,947** (+2,400%) |                       14,435 |    409,842 (Contenido) · **403,937 impresiones** (Posts) |
+| — Posts (carruseles)                | **354,667** (98.3%, 38 posts) · 25,490 min |              4,330 · 346 min | **2,866 likes** (0.4% tasa) · **42 coment.** en 37 posts |
+| — Shorts                            |                  5,141 · 832 min · +7 subs |  8,312 · 1,226 min · +6 subs |                                                        — |
+| — Largos (VOD)                      |                1,137 · 1,396 min · +9 subs |   1,792 · 2,518 min · +1 sub |                                                        — |
+| Minutos vistos / Horas              |                        27,720 min (~462 h) |            4,091 min (~68 h) |                                  **516.4 h** (Contenido) |
+| Videos publicados (Shorts/VOD)      |               **13** (10 de 13 con 0 subs) |                            — |                **37 posts publicados** (21-nov → 21-dic) |
+| Programados (colchón)               |                               **0 videos** |                            — |           **13 posts programados** (22-dic → 2-ene-2027) |
+| Ingresos estimados                  |                                          — |                            — |             **MXN 36.50** (p. ej. `10 repos` = MXN 2.75) |
+
+**Aritmética de la meta (§3 de `youtube-analytics`):** 8,410 subs → faltan **1,590** para 10,000. A `+452 netos / 28 días` son **~3.2 meses** (~1,269,702 vistas al SPV de 1.25). No es pronóstico: depende de que YouTube siga distribuyendo los carruseles en el feed de Shorts.
+
+**Fuentes de tráfico (API, 22-nov → 19-dic):** Feed de Shorts **96%** (345,412; de ellos 341,512 son posts), Búsqueda YouTube **3.9%** (14,107; 12,925 de posts), Suscripciones 549, Página del canal 269, Externo 170, Notificaciones 137. **Sugeridos sigue en 0.0%**, Browse 0.1%. 97% de las vistas son de no suscritos (350,736 vs 10,156 suscritos).
+
+**Países (API, 22-nov → 19-dic):** España **115,555**, México 51,398, Argentina 48,111, Colombia 34,571, Chile 21,818, Perú 17,288, EE. UU. 14,662. La audiencia que llegó vía carruseles cambió la geografía frente al 15-oct (cuando México era 54.5%).
+
+**Cuatro huecos abiertos que este corte cierra con datos de primera parte:**
+
+1. **Atribución de suscriptores confirmada (cerrado el hueco del 21-dic):** la API seguía dejando 490 de 506 subs ganados en `creatorContentTypeUnspecified`, pero Studio (`Estadísticas → Contenido → Publicaciones`, 24-nov → 21-dic) atribuye directamente **+427 suscriptores** a Publicaciones (**86.8%** de los +492 netos del canal). **Hecho confirmado:** los carruseles en Publicaciones son el motor real de crecimiento de suscriptores del canal (Studio no desglosa subs por post individual, solo el total).
+2. **Likes y comentarios reales de los posts (cerrado el hueco de la API):** la API reportaba 1 like y 1 comentario total, pero YouTube Studio registra **2,866 me gusta** (24-nov → 21-dic) y **42 comentarios** acumulados en los 37 posts publicados del 21-nov al 21-dic. El 50% de esos comentarios salió de un solo post de debate: [[carrusel-rust-go-cpp]] (**21 comentarios**, 119 likes, 18,684 impresiones).
+3. **Monetización / YPP confirmado (cerrado el hueco abierto desde el 2026-08-25):** Studio → Modo avanzado (`Desglose: Contenido`) muestra **MXN 36.50** en 28 días (con `10 repos de GitHub` generando **MXN 2.75** sobre 93,539 vistas ≈ MX$0.03 por cada 1,000 vistas). **El canal sí está monetizado**, pero multiplicar las vistas ×25 vía carruseles dejó el ingreso casi igual que en julio (MX$28.53–$33.02). La meta de 200 → 1,000 MXN/mes vía AdSense sigue fuera de alcance con este formato; confirma [[estrategia-contenido-absadev]] (_comunidad primero, monetización por otra puerta_).
+4. **Discrepancia sobre `Certificación Claude Developer` resuelta:** [[carrusel-certificacion-claude-developer]] **sí se publicó el 21-dic-2026** (`Ugkxg3P9Jp5Wu3JNqB6W97PzpIBwOeEDINjT`, 832 impresiones, 30 likes, 1 comentario en su primer día).
+
+**Videos (Shorts/VOD) de la ventana (API, 22-nov → 19-dic):** 13 publicados; 10 de 13 no ganaron ni un suscriptor. Solo sumaron _2026 estuvo lleno de humo en IA_ (+3 subs, 609 vistas), _Tu cliente prueba tu app sin subirla a la Play Store_ (+1, 212 vistas) y _supabase vs firebase en 20 segundos_ (+1, 130 vistas). En comparación a 14 días (edad emparejada), los largos/shorts con mejor SPV siguen siendo utilidades/debates concretos, pero el volumen sigue bajo (54–1,270 vistas). Siguen sin impresiones ni CTR por video (falta export CSV de Studio de videos).
+
+**No disponible:** suscriptores por publicación individual (Studio muestra `—` por fila), guardados de posts en YouTube, impresiones/CTR de videos/Shorts, confirmación de si hubo promoción pagada en diciembre, y métricas de TikTok/Instagram del mismo periodo.
+
+El desglose de publicaciones, pruebas de formato y el calendario completo de los 13 posts programados están en [[estrategia-contenido-absadev]].
+
+**Vida de este dato:** corta (cifras de 28 días y cola programada); el hecho de que el canal esté monetizado con RPM marginal en posts y que Publicaciones empuje el 87% de los subs es un hallazgo operativo de vida media.
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-22: YouTube Studio Shorts — 28d y 90d con "% se quedaron para mirar")
+
+Fuente: `raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md` (`Contenido → Shorts` + `Estadísticas → Contenido → Shorts` + Modo Avanzado `SHORTS`, 28d `24-nov → 21-dic` y 90d `23-sep → 21-dic`). Cierra el hueco de _"% que eligió verlo"_ en Shorts abierto desde el 15-oct.
+
+| Métrica (solo Shorts, Studio Modo Avanzado)                  |                                 Últimos 28 días (`24-nov → 21-dic`) |   Últimos 90 días (`23-sep → 21-dic`) |
+| ------------------------------------------------------------ | ------------------------------------------------------------------: | ------------------------------------: |
+| Vistas totales                                               |                                                           **5,457** |                            **24,213** |
+| Vistas interesadas (_Engaged views_)                         |                                                           **2,160** |                             **8,495** |
+| **Se quedaron para mirar** (Modo Avanzado / tarjeta resumen) |                                      **44.1%** (tarjeta: **15.5%**) |                             **38.4%** |
+| Porcentaje promedio reproducido                              |                                                           **46.5%** |                             **57.0%** |
+| Duración promedio de vistas                                  |                                                                0:22 |                                  0:22 |
+| Horas de reproducción                                        |                                                              15.2 h |                                59.9 h |
+| **Suscriptores**                                             |                                                             **+12** |                               **+23** |
+| Me gusta / Comentarios agregados                             |                                                             103 / 1 |                               309 / 8 |
+| **Ingresos estimados**                                       |                                **MXN 3.59** (~MX\$0.66 / 1k vistas) | **MXN 15.82** (~MX\$0.65 / 1k vistas) |
+| Catálogo y cola en `/videos/short`                           | ~675–705 publicados · **0 programados / 0 borradores / 0 privados** |                                     — |
+
+⚠️ **Discrepancia dentro del propio Studio (registrada sin reconciliar):** la tarjeta resumen de `Estadísticas → Contenido → Shorts` reporta `Se quedaron para mirar: 15.5%` (`Descartado: 84.5%`), mientras que `Modo Avanzado` filtrado a `SHORTS` marca `44.1%` en la fila Total (28d) y `38.4%` en 90d. Se conservan ambas; las comparaciones entre Shorts de abajo usan la columna homogénea de Modo Avanzado (`SHORTS_FEED_IMPRESSIONS_VTR`).
+
+**Fuentes de tráfico solo en Shorts (Studio, 28d):** Feed de Shorts 76.1% · Búsqueda de YouTube 13.7% · Funciones de exploración 2.8% · Notificaciones 2.6% · Canales de usuario 2.4%.
+
+**Top Shorts convertidores del trimestre (`23-sep → 21-dic`, sobre 23 subs totales en 90 días):**
+
+| Fecha      | Short                                                                            | Vistas (Int.) | Se quedaron | % Reprod. | Likes |   Subs |             SPV |
+| ---------- | -------------------------------------------------------------------------------- | ------------: | ----------: | --------: | ----: | -----: | --------------: |
+| 2026-12-21 | **Certificación Claude Developer: me da miedo no pasarla** (`CSeuEbVhSwM`, 1:04) |     199 (122) |   **63.9%** |     42.8% |     6 | **+4** | **20.1** (24 h) |
+| 2026-10-30 | **¿Contratarías a un programador junior hoy?** (`M-rsCJn9h8g`, 0:36)             |   1,299 (606) |   **51.8%** | **64.1%** |    33 | **+4** |        **3.08** |
+| 2026-12-14 | **2026 estuvo lleno de humo en IA...** (`EyWKHQxEDDQ`, 0:54)                     |     618 (311) |   **53.5%** | **63.9%** |    18 | **+3** |        **4.85** |
+| 2026-12-18 | **El paper Freehand (Microsoft Research)...** (`1XHbKgWFryQ`, 0:41)              |     612 (285) |   **53.4%** | **67.2%** |    21 | **+1** |            1.63 |
+
+- **Hecho — Por qué el #1 en vistas de diciembre no convirtió:** _Siendo freelancer, teniendo mi trabajo, y acelerando procesos tqm Gemini_ (`ogPOCpDd57s`, 8-dic) tuvo **937 vistas** y buen gancho (**54.1%** se quedaron), pero su retención cayó a **20.0% (`0:12` de `1:02`)** y cerró en **0 subs**. El empaquetado frenó el scroll; el contenido perdió a la gente en 12 segundos.
+- **Hecho — Confirmación de RPM por formato:** en 28 días, Shorts generó **MXN 3.59** (~MX\$0.66/1k vistas, ~20× más por vista que un carrusel de MX\$0.03/1k), pero con 70× menos volumen que Publicaciones; los ingresos totales del canal (MXN 36.50) siguen dominados por los largos de catálogo.
+- **Hecho — Cierre de los 7 clips del [[episodio-029-supabase-vs-firebase]] (`25-nov → 7-dic`):** 1,648 vistas totales (377 interesadas), mediana **25.8%** se quedaron (18.5%–40.0%), **+2 subs** y 1–2 comentarios. Siguen clavados en el ~25–29% de los clips del 024, frente a **51.2%–63.9%** en los 5 Shorts grabados a propósito en diciembre.
+
+El diagnóstico estratégico (_regla de dos puertas_ en Shorts y puente carrusel ↔ Short) está en [[estrategia-contenido-absadev]].
+
+**Vida de este dato:** corta en las cifras de 28d/90d (`CSeuEbVhSwM` solo tiene 24 h y es evaluable el 2027-01-07); la brecha de ~25% vs. >51% entre clips recortados y Shorts grabados a propósito ya suma 3 episodios (024, 027/028 y 029) y es un patrón de **vida media-larga**.
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (2026-12-24: Ask Studio / Gemini, 28d al 23-dic)
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-28d-2026-12-24.md` (ventana móvil de 28 días ~26-nov → 23-dic-2026, corrida +2 días respecto al corte de Ask Studio del 22-dic). Todos los snapshots anteriores se conservan intactos.
+
+| Métrica                                | Ask Studio (28d al 23-dic)                                                    | Ask Studio (28d al 21-dic) |
+| -------------------------------------- | ----------------------------------------------------------------------------- | -------------------------- |
+| Vistas totales                         | **452,765** (+2,656%; rango típico 9,200–16,500)                              | 409,897 (+42,868 móvil)    |
+| Horas de reproducción                  | **563.5 h** (+716%; rango típico 70–140 h)                                    | 516.5 h (+47.0 h)          |
+| Suscriptores netos                     | **+533** (+1,341% vs. +37 previos; SPV implícito ~1.18)                       | +492 (+41 netos móvil)     |
+| Contenido publicado                    | **45** (+15% vs. 39; típico 14–26) = **33 comunidad + 12 Shorts, 0 largos**   | 46 (incl. 13 Shorts)       |
+| Feed de Shorts / consumo corto         | **434,306 vistas (95.9%)** · **98.5%** del consumo en publicaciones cortas    | 403,341 (98.4%)            |
+| Búsqueda de YouTube                    | **16,865 vistas (+740%)**                                                     | +703% (13,512 en API 21-d) |
+| Videos largos de catálogo              | **−33.5%** en vistas (sin estrenos largos este mes)                           | 1,097 vistas · 21.8 h      |
+| Usuarios nuevos                        | **428,095 vistas (94.6%)**                                                    | 398,619 nuevos (0.34% rec.)|
+
+**Piezas actualizadas en este reporte:**
+
+- **`CSeuEbVhSwM`** (_Certificación Claude Developer: me da miedo no pasarla_, 21-dic): **729 vistas** y **61.9% se quedaron para mirar** (~72 h; sube desde 199 en Modo Avanzado / 290 en `/videos/short` y 63.9% el 22-dic). Sin dato actualizado de subs ni % reproducido en este reporte.
+- **`ogPOCpDd57s`** (_Siendo freelancer, teniendo mi trabajo, y acelerando procesos tqm Gemini_): **939 vistas** (+2 desde el 22-dic) y **54.2% se quedaron para mirar** (54.1% el 22-dic).
+- **`KqK1rMaZxQQ`** (_Flutter vs React Native 2026: La Verdad sobre Rendimiento y Salarios_): **6.24 horas** (vs. 6.3 h el 22-dic), sigue liderando horas por pieza en largo.
+
+**Cita nueva registrada:** _"Con flutter tienes todo lo necesario y no se rompe tan seguido como con react native"_ (junto con el grupo de IDs enlazados: `UgxGBcmq5ai5HOYCiQN4AaABAg`, `Ugw6rAr37BvZnU_bw5Z4AaABAg`, `UgxiUJ11-QF9O_OUP4p4AaABAg`).
+
+**Controles de fuente y discrepancias:**
+
+- ⚠️ **Cuarta aparición de la misma cita de tokens (`UgxGBcmq5ai5HOYCiQN4AaABAg`):** ya figuraba en los cortes del 15-oct, 19-nov y 22-dic; no es comentario nuevo de esta semana y confirma que el volumen de comentarios recientes en videos sigue siendo bajo.
+- ⚠️ **Punto ciego de Ask Studio en `ogPOCpDd57s`:** lo recomienda como semilla de video largo por su 54.2% de "se quedaron", pero el corte directo de Studio Shorts del 22-dic (`raw/blackicelabs/absadev-youtube-studio-shorts-2026-12-22.md`) demostró que cayó a **20.0% reproducido (0:12 de 1:02) y 0 subs** (falla la Puerta 2).
+- ⚠️ **Asimetría de conteo desde el 16-nov-2026:** los 28 días actuales corren enteros bajo la regla nueva, mientras que el periodo previo de comparación (~29-oct → 25-nov) solo tuvo ~10 días con esa regla, lo que sigue inflando parcialmente el salto porcentual (+2,656%).
+- **Sin dato en este corte:** total exacto de suscriptores del canal, subs y % reproducido actualizados de `CSeuEbVhSwM`, % exacto de recurrentes, y métricas de TikTok/Instagram.
+
+El cruce estratégico queda en [[estrategia-contenido-absadev]] y el seguimiento de `CSeuEbVhSwM` en [[carrusel-certificacion-claude-developer]].
+
+**Vida de este dato:** corta (ventana móvil de 28 días).
+
+## Stats snapshot — ⚠️ SHORT-LIVED DATA (ingresos noviembre 2026, Ask Studio — ingerido 2026-12-24)
+
+Fuente: `raw/blackicelabs/youtube-ask-studio-ingresos-nov-2026-2026-12-24.md` (corte mensual calendario nov-2026 vs. oct-2026; **primer desglose completo de monetización del canal** por fuente, RPM, video, país y dispositivo).
+
+| Métrica                    | Noviembre 2026                                                                  | Octubre 2026 / Δ MoM                                |
+| -------------------------- | ------------------------------------------------------------------------------- | --------------------------------------------------- |
+| Ingresos totales           | **\$40.20 MXN**                                                                 | \$37.48 MXN (**+7%**)                               |
+| — Publicidad               | **\$27.37 MXN** (68%)                                                           | **−10%** (Feed de Shorts **+172%**, cayó pág. rep.) |
+| — YouTube Premium          | **\$12.82 MXN** (32%)                                                           | **+80%**                                            |
+| Vistas / Horas / **RPM**   | Vistas **+125%** · Horas **+2%** · **RPM \$4.90 MXN**                           | RPM previo **\$8.69 MXN** (**−44%**)                |
+| Contenido publicado        | **25** (1 largo + 24 Shorts)                                                    | **19** (2 largos + 17 Shorts)                       |
+
+_Contexto de serie mensual:_ jul-2026 ~MX\$33.02 / 28.53 → oct-2026 **MX\$37.48** → nov-2026 **MX\$40.20** → 24-nov–21-dic **MX\$36.50** (Studio Contenido).
+
+**Top 3 videos en ingresos de noviembre (35% del total = \$14.23 MXN — distribución estable en catálogo largo):**
+
+1. _Flutter + Claude: Mi Flujo de Trabajo para Entregar Apps en Tiempo Récord_ (`zYvvLj-4iN4`, abr-2026): **\$5.31 MXN (13%)**
+2. _Supabase vs Firebase para Flutter: por qué mi app usa los dos_ (`jmhxyr75fuU`, nov-2026 — [[episodio-029-supabase-vs-firebase]]): **\$4.53 MXN (11%)**
+3. _Flutter vs React Native 2026: La Verdad sobre Rendimiento y Salarios_ (`KqK1rMaZxQQ`, feb-2026): **\$4.39 MXN (11%)**
+
+**Geografía y dispositivos (rendimiento desproporcionado por vista):**
+
+- **Geografía:** España **25%** de ingresos con **14%** de vistas (~1.8×) · México **23%** con **20%** (~1.15×) · **Estados Unidos 17% con solo 3% de vistas (~5.7×)** — estos tres suman 65% de los ingresos con 37% de las vistas.
+- **Dispositivos:** móvil **92%** vistas → **66%** ingresos · **computadora 6% vistas → 29% ingresos** (~4.8× respecto al total, ~6.7× el ingreso por vista frente a móvil).
+
+**Relación con el Objetivo #9 ([[objetivos-vida-2026-2027]]):** con \$40.20 MXN/mes el canal está en **~20%** del hito intermedio de 200 MXN/mes (**4%** de los 1,000 MXN/mes).
+
+**Vida útil:** **corta** para montos y RPM de nov-2026; **media-larga** para la estructura económica (escritorio 6%→29%, EE.UU. 3%→17%, España 14%→25%, YouTube Premium ~1/3, y largos evergreen Flutter+IA/backend como verdadero motor de ingresos).
 
 ## Related
 

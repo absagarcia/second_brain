@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — 6 servidores MCP nuevos"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-10-latest-mcp-servers-2026-11-14.md
     fact_date: 2026-11-14
     ingest_date: 2026-11-23
@@ -77,11 +85,14 @@ sin datos propios en el wiki.
 **Riesgo de alcance prestado:** son repos de las últimas semanas, así que parte del interés puede
 venir de la novedad.
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el lunes 2026-11-23** (ID `UgkxLJjFWU01_TodV_En0O8yVLbHdMz8PjZ7`).
+- **Métricas (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** **27,237 impresiones** (#5 de la ventana), **20,065 vistas** (API), **207 me gusta** (199 en 28d; #3 en likes, 0.4% tasa) y **2 comentarios**. Valida el formato lista de herramientas en YouTube Posts.
+
 ## Pendiente
 
-- [ ] Correr una vez los dos comandos de la slide 7 antes de publicar.
-- [ ] Fecha de publicación por red.
-- [ ] Captura de resultados (TikTok: vistas, guardados, shares, seguidores nuevos; YouTube: likes e
-  impresiones) en `raw/blackicelabs/`, y anotar si hubo promoción pagada.
+- [x] Fecha de publicación y resultados en YouTube Posts capturados.
+- [ ] Datos de TikTok/Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]]

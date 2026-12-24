@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — iOS en 2030: se va el tecleo, se queda el criterio
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-ios-2030-predicciones-2026-11-10.md
     fact_date: 2026-11-10
     ingest_date: 2026-12-03
@@ -74,10 +82,14 @@ para el **jueves 4-dic**, un día después. Son dos carruseles de iOS seguidos, 
 Al compararlos, el de mañana sirve de control de paleta: tienen tema parecido y colores distintos. Pero
 la audiencia del segundo ya habrá visto el primero, así que la comparación no es limpia.
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el jueves 2026-12-03** (ID `UgkxsjW8QyI7X4TBTatZ12kf6FgdXjhMqUE8`), el mismo día que [[carrusel-skills-no-agentes]].
+- **Métricas (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** **14,245 impresiones** (#12 de la ventana), **13,958 vistas** (API), **92 me gusta** (0.2% tasa) y **0 comentarios**. Superó ×15 en impresiones a [[carrusel-app-ios-10k]] (914 impr. el día siguiente con paleta morada), aunque con menor tasa de like.
+
 ## Pendiente
 
-- [ ] Captura de resultados (TikTok: vistas, guardados, shares, seguidores; Instagram: alcance, guardados, compartidos; YouTube:
-  likes e impresiones)
-  en `raw/blackicelabs/`, y si hubo promoción pagada.
+- [x] Resultados en YouTube Posts capturados.
+- [ ] Datos de TikTok/Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-app-ios-10k]] · [[carrusel-mcp-nuevos]] · [[carrusel-claude-code-27-trucos]]

@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — 10 habilidades para antes de 2027"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-10-skills-antes-2027-2026-11-28.md
     fact_date: 2026-11-28
     ingest_date: 2026-12-03
@@ -66,11 +74,14 @@ Otro carrusel **sin noticia detrás**, como [[carrusel-github-10-repos]] (5-dic)
 riesgo de "alcance prestado". Es el más alejado de dev de la serie de diciembre, pensado para la audiencia
 no-dev. Contexto: [[estrategia-contenido-absadev]].
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el lunes 2026-12-07** según lo planeado (ID `UgkxzVAQ-XJn_EIxPEUIlQwJQytT5c8FOXrO`).
+- **Métricas (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** **3,635 impresiones**, **3,093 vistas** (API), **81 me gusta** (**1.1% tasa de like**) y **0 comentarios**. Comparado con *"5 habilidades antes de 2027"* (24-nov: 4,619 impr., 60 likes, 0.6%), el tema no se gastó y casi duplicó la tasa de me gusta.
+
 ## Pendiente
 
-- [ ] Publicar el lunes 7-dic-2026 (confirmar redes).
-- [ ] Abrir n8n Academy una vez antes de publicar (soft launch).
-- [ ] Captura de resultados (TikTok: vistas, guardados, shares, seguidores; YouTube: likes e impresiones)
-  en `raw/blackicelabs/`, y si hubo promoción pagada.
+- [x] Publicado el 2026-12-07 y resultados de YouTube Posts capturados.
+- [ ] Datos de TikTok/Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-github-10-repos]] · [[carrusel-app-ios-10k]]

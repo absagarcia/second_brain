@@ -3,8 +3,16 @@ title: "Carrusel @absa.ai — Skills, no agentes (Skill Creator)"
 type: entity
 domain: [blackicelabs, swe]
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-22
 sources:
+  - path: raw/blackicelabs/absadev-youtube-studio-posts-2026-12-22.md (YouTube Studio: Contenido → Publicaciones y Estadísticas → Publicaciones)
+    fact_date: 2026-12-21
+    ingest_date: 2026-12-22
+    confidence: high
+  - path: raw/blackicelabs/absadev-yt-report-2026-12-22.txt (YouTube Analytics API v2, 22-nov → 19-dic)
+    fact_date: 2026-12-19
+    ingest_date: 2026-12-22
+    confidence: high
   - path: raw/blackicelabs/medium-anthropic-skills-no-agentes-2026-11-30.md
     fact_date: 2026-11-30
     ingest_date: 2026-12-03
@@ -78,10 +86,14 @@ Anthropic dejó de construir agentes 🤯 Ahora le enseña a su IA con "skills":
   pueden quitar alcance entre sí; si los dos salen bajos, el calendario puede ser la causa.
 - Sin noticia detrás: prueba el riesgo de **alcance prestado**, igual que [[carrusel-github-10-repos]].
 
+## Resultados en YouTube Posts (2026-12-22) — ⚠️ dato de vida corta
+
+- **Publicado el jueves 2026-12-03** en YouTube Posts (ID `Ugkxdtkdgim5tv8-grZPwDO0QVidb5yaCN0a`), el mismo día que [[carrusel-ios-2030]].
+- **Métricas (Studio 24-nov → 21-dic + API 22-nov → 19-dic):** **28,511 impresiones** (#3 de la ventana), **20,020 vistas** (API), **187 me gusta** (186 en 28d; #4 en likes, 0.4% tasa) y **0 comentarios**. Salir el mismo día que `iOS 2030` y estrenar paleta Premiere × Obsidian no frenó el alcance.
+
 ## Pendiente
 
-- [ ] Confirmar en qué redes se publicó y a qué hora (frente a [[carrusel-ios-2030]]).
-- [ ] Captura de resultados (TikTok: vistas, guardados, shares, seguidores; YouTube: likes e impresiones)
-  en `raw/blackicelabs/`, y si hubo promoción pagada.
+- [x] Resultados en YouTube Posts capturados.
+- [ ] Datos de TikTok/Instagram y confirmar si hubo promoción pagada.
 
 Relacionado: [[absadev]] · [[estrategia-contenido-absadev]] · [[carrusel-ios-2030]] · [[carrusel-claude-code-27-trucos]] · [[carrusel-github-10-repos]]

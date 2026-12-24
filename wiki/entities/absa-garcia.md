@@ -3,8 +3,16 @@ title: Absa Garcia (absa.garcia)
 type: entity
 domain: [blackicelabs]
 created: 2026-07-22
-updated: 2026-11-10
+updated: 2026-12-24
 sources:
+  - path: raw/blackicelabs/absa-garcia-youtube-ask-studio-28d-2026-12-24.md
+    fact_date: 2026-12-23
+    ingest_date: 2026-12-24
+    confidence: low  # síntesis y recomendaciones generadas por IA de YouTube Studio; cifras globales y por video de primera parte
+  - path: conversation (sesión con el usuario, 2026-12-24)
+    fact_date: 2026-12-24
+    ingest_date: 2026-12-24
+    confidence: high  # declaración directa: rechaza el nicho de San Gabriel y quiere forjar su propia historia
   - path: raw/fitness/strava-historial-completo-2026-11-10/
     fact_date: 2024-10-27 → 2026-11-10
     ingest_date: 2026-11-10
@@ -681,3 +689,31 @@ que esta página planteó en julio ("camino al medio maratón"):
 
 La pregunta aplazada de julio (¿apuesta de contenido o vida que se graba?)
 sigue aplazada. Ahora al menos tiene material medido para cualquiera de las dos.
+
+## 2026-12-24 — Snapshot Ask Studio (28 días) y rechazo definitivo a San Gabriel
+
+Fuente: `raw/blackicelabs/absa-garcia-youtube-ask-studio-28d-2026-12-24.md` (YouTube Studio / Ask Studio, canal **Absa Garcia**, ID confirmado: `UCP7nxQxjjEv-X42z_AYNJIw`).
+
+⚠️ **Vida corta** — ventana móvil de 28 días (~26-nov → 23-dic-2026). Las cifras caducan en la siguiente medición; el patrón estratégico y la decisión editorial de abajo son duraderos.
+
+| Métrica (28 d) | Valor | Comparativa / nota |
+|---|---|---|
+| Visualizaciones | **2,336** | −46.1% vs. periodo anterior; rango habitual 5,100–10,600 |
+| Tiempo de visualización | **99.6 h** | +5.6% vs. periodo anterior; rango habitual 120–160 h |
+| Suscriptores (cambio neto) | **−2** | Dos ventanas seguidas en negativo (−4 anterior → −2 actual) |
+| Contenido publicado | **4** | 1 Short + 3 publicaciones de comunidad; **0 videos largos** (vs. 2 Shorts previos) |
+| Duración media | **3m 55s** | +36.3% |
+| Visualizaciones interesadas | **1,250** | — |
+| Tráfico feed de Shorts | **−83.9%** | Causa principal de la caída de vistas |
+| Búsqueda de YouTube | **31.3%** | Primera fuente; +47.5% en tiempo de visualización |
+| Usuarios nuevos | **71.2%** | — |
+| Peso del catálogo largo de San Gabriel | **73.8% vistas / 98.7% horas** | Destacan `10E8wf89rC8` (Jose Villalvazo), `cKH1KQLo4x8` (Fiestas 2025), `ELnTwOczClA` (Fiestas 2026) |
+
+**Estreno destacado del mes:** Short *"Recién casado y lo que más uso de la mesa de regalos es la cafetera Ninja"* (`7LuwTORMHqA`), **363 visualizaciones**, pieza #1 del canal en el periodo — primera evidencia pública en el canal de la etapa post-boda / recién casado.
+
+### Lectura estratégica (larga duración)
+
+- **Mismo sesgo que el 2026-07-22:** Ask Studio optimiza el catálogo histórico (y el pico estacional de búsqueda previo a las fiestas de enero) y recomienda enlazar Shorts de estilo de vida hacia *Fiestas San Gabriel 2026* (`ELnTwOczClA`), producir contenido previo a las fiestas / Festival de la Faustina y agregar rótulos con nombres locales. Es la misma trampa de "punto de vista del compresor" documentada en julio: optimiza la métrica sin preguntar qué identidad quiere construir el creador.
+- **Rechazo explícito reiterado (2026-12-24):** al compartir el reporte, el usuario declara directamente: *"esto es de absa garcia, pero ya no quiero ser reconocido por san gabriel, quiero forjar mi propia historia"*. Queda fijado como regla del canal: **no enlazar Shorts nuevos a videos de San Gabriel** (para no contaminar el grafo de co-visionado) y **no producir nuevos videos de las fiestas de enero 2027** pese a la demanda estacional.
+- **Por qué San Gabriel sigue dominando el 98.7% del tiempo de visualización:** con **0 videos largos nuevos** y **1 solo Short** en 28 días, el catálogo heredado (conservado el 2026-09-17 únicamente por sus ingresos pasivos) domina por pura aritmética, no porque la nueva etapa haya fracasado.
+- **Huecos aún abiertos:** (1) total absoluto de suscriptores del canal, (2) cuánto ingreso mensual real genera hoy el catálogo de San Gabriel (dato necesario para decidir si mantenerlos públicos sin destacar en la portada o pasarlos a oculto/privado), y (3) si [[absa-con-cafe-005-regreso]] (grabado el 2026-10-06) se publicó efectivamente en YouTube.
